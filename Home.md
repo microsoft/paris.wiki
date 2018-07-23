@@ -138,8 +138,8 @@ The `EntityField` decorator may specify how to match the raw data to the model's
 
 ```json
 {
-    name: 'John',
-    age: 30
+    "name": "John",
+    "age": 30
 }
 ```
 
@@ -163,7 +163,7 @@ isMarried:boolean;
 ```
 
 The resulting model will have the following properties:
-```json
+```javascript
 {
     name: 'John',
     age: 30,
