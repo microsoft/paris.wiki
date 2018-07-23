@@ -5,6 +5,7 @@
 -	[Overview](#overview)
 -	[API Abstraction](#api-abstraction)
 -	[API standardization](#api-standardization)
+-   [Models](#models)
 
 <!-- /TOC -->
 
@@ -87,3 +88,43 @@ If we assume authentication is solved (a cookie might be set in advance), the ab
 For example, we'd need `getTodoLists` to get all the todo lists, `saveTodoItem` to create a todo item or update one, `deleteTodoItem` for deleting one, etc.
 
 Paris eliminates the need to define all these methods, since all CRUD operations are built into the library.
+
+
+## Models
+
+Per the Domain Driven Design definition, there are two types of models which Paris allows to define:
+
+- *Entity* - A model which has identity, it has a life in its own context. It makes sense, for example, to ask the backend for an Entity by its ID. In an SQL implementation, you'd expect to have a table for an Entity. For example, a User is an entity, since it has an ID.
+- *Value object* - A model which only exists in the context of an entity. Value objects may be sub-models of entities (or other value objects), but it doesn't make sense to request a value object from the backend on its own. Value objects are retrieved either as properties inside other models or as relations of other models.
+
+Entities and value objects are implemented in Paris using TypeScript classes, decorated by Paris' Entity or ValueObject devorators. Example:
+
+```typescript
+@Entity({
+    singularName: "User",
+    pluralName: "Users",
+    endpoint: "users"
+})
+export class User extends EntityModelBase{
+    @EntityField()
+    name:string;
+
+    @EntityField()
+    lastLogin:Login;
+}
+```
+
+The above Entity contains a sub-model named Login. Its definition is as follows:
+
+```typescript
+@ValueObject({
+    singularName: "Login",
+    pluralName: "Logins"
+})
+export class Login extends ModelBase{
+    @EntityField()
+    date:Date;
+}
+```
+
+When a User model is retrieved by Paris, data will be fetched by HTTP GET from /users, then an instance of User is created, which also includes an instance of Login in the User's `lastLogin` property.
