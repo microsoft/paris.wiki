@@ -1,1 +1,89 @@
-Welcome to the paris wiki! This is homepage
+# Paris
+
+<!-- TOC -->
+
+-	[Overview](#overview)
+-	[API Abstraction](#api-abstraction)
+-	[API standardization](#api-standardization)
+
+<!-- /TOC -->
+
+## Overview
+
+Large, multi-team projects, require a high level of collaboration and standardization, without which development can be significantly slowed down.
+
+Paris implements the [Domain Driven Design](https://en.wikipedia.org/wiki/Domain-driven_design) methodology, which focuses on common language and your product's data definition as the center of development. By defining the entities in your domain and how to access them through APIs, Paris allows team to essentially auto-generate an strongly-typed TypeScript SDK of your product's data.
+
+
+## API Abstraction
+
+To interact with the backend, the front-end requires prior knowledge of the APIs provided by the backend.
+For example, in order to retrieve all the todo items in a To Do app, the developer of the front-end would have to know that the API to call is /api/todo. For marking a todo item as 'Done', the API could be POST /api/todo/{ID}/close or it could be PUT /api/todo/{ID} with the new status, or it could be PATCH /api/todo/{ID} with only the new status.
+
+In the front-end code, we usually create a service layer that mirrors the backend API, so the API can be defined once in the front-end and thereafter developers can use that service instead of fetching data directly through HTTP. Paris provides an easy way to define these services, which it calls 'Repositories', by just defining the data models and API endpoints involved.
+
+*Example:*
+
+First, we define an entity:
+
+```typescript
+@Entity({
+    singularName: "Todo item",
+    pluralName: "Todo items",
+    endpoint: "todo"
+})
+export class TodoItem extends EntityModelBase<number>{
+    @EntityField()
+    text:string;
+
+    @EntityField()
+    date:Date;
+
+    @EntityField()
+    status:TodoItemStatus;
+}
+```
+
+This does the following:
+
+1. Defines a TypeScript class that represents our app's TodoItem
+2. Defines the API from which data is retrieved from backend for todo items (`endpoint: "todo"`)
+3. Registers the TodoItem class as a Paris Entity (the @Entity decorator does this).
+
+Now that we have a Paris Entity, we can use Paris for fetching data and getting it as strong-typed objects:
+
+```typescript
+const paris = new Paris({ apiRoot: '/api' });
+
+// HTTP call: GET /api/todo
+paris.query(TodoItem)
+    .subscribe((todoItems:DataSet<TodoItem>) => console.log('Current items: ', todoItems.items));
+
+// HTTP call GET /api/todo/1
+paris.getItemById(TodoItem, 1)
+    .subscribe((todoItem:TodoItem) => console.log('Todo item with ID === 1: ', todoItem));
+```
+
+The idea is that as long as you define the data with its API, Paris creates everything required to fetch (or save, or delete) that data and return it as class instances, rather than raw JSON.
+
+
+## API standardization
+
+To continue the example above, fetching all todo items for the example Todo app is done through the following API call:
+`/api/todo`
+
+But in order to abstract that, so developers don't have to look up the API URL (and any parameters, if required, such as page, order, filter, etc), we create a service method and wrap the HTTP call:
+
+```typescript
+class TodoService{
+    getTodoItems():Promise<TodoItem[]> {
+        return fetch('/api/todo')
+            .then(data => data.map(item => new TodoItem(item)));
+    }
+}
+```
+
+If we assume authentication is solved (a cookie might be set in advance), the above should be fine. However, as our app grows, we'll need more and more of these methods, at least one for each data type.
+For example, we'd need `getTodoLists` to get all the todo lists, `saveTodoItem` to create a todo item or update one, `deleteTodoItem` for deleting one, etc.
+
+Paris eliminates the need to define all these methods, since all CRUD operations are built into the library.
