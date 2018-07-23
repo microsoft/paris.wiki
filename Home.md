@@ -1,1 +1,1 @@
-Welcome to the paris wiki!
+Welcome to the paris wiki! This is homepage
