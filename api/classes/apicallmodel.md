@@ -1,4 +1,4 @@
-[wcdportal.paris](../README.md) > [ApiCallModel](../classes/apicallmodel.md)
+[Paris](../README.md) > [ApiCallModel](../classes/apicallmodel.md)
 
 # Class: ApiCallModel
 
@@ -25,7 +25,7 @@
 
 **● config**: *[ApiCallConfig](../interfaces/apicallconfig.md)<`TResult`, `TInput`>*
 
-*Defined in [models/api-call.model.ts:5](https://github.com/Microsoft/paris/blob/cc829d5/lib/models/api-call.model.ts#L5)*
+*Defined in [models/api-call.model.ts:5](https://github.com/Microsoft/paris/blob/fa73d55/lib/models/api-call.model.ts#L5)*
 
 ___
 

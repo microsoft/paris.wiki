@@ -1,4 +1,4 @@
-[wcdportal.paris](../README.md) > [Field](../interfaces/field.md)
+[Paris](../README.md) > [Field](../interfaces/field.md)
 
 # Interface: Field
 
@@ -37,7 +37,7 @@
 
 *Inherited from [FieldConfig](fieldconfig.md).[arrayOf](fieldconfig.md#arrayof)*
 
-*Defined in [entity/entity-field.config.ts:88](https://github.com/Microsoft/paris/blob/cc829d5/lib/entity/entity-field.config.ts#L88)*
+*Defined in [entity/entity-field.config.ts:88](https://github.com/Microsoft/paris/blob/fa73d55/lib/entity/entity-field.config.ts#L88)*
 
 `arrayOf` is required when the property's type is an array of a sub-model type. It's required because the ES6 Reflect-metadata module that Paris uses to infer the types of properties doesn't support generics.
 *__example__*: Using a model field's arrayOf configuration for assigning an array sub-model // Without the arrayOf, addresses won't be modeled by Paris.
@@ -54,7 +54,7 @@ ___
 
 *Inherited from [FieldConfig](fieldconfig.md).[data](fieldconfig.md#data)*
 
-*Defined in [entity/entity-field.config.ts:72](https://github.com/Microsoft/paris/blob/cc829d5/lib/entity/entity-field.config.ts#L72)*
+*Defined in [entity/entity-field.config.ts:72](https://github.com/Microsoft/paris/blob/fa73d55/lib/entity/entity-field.config.ts#L72)*
 
 Specifies which property in the raw data should be assigned to the model's property. By default, Paris looks for a property of the same name as the property in the model. i.e:
 
@@ -99,7 +99,7 @@ ___
 
 *Inherited from [FieldConfig](fieldconfig.md).[defaultValue](fieldconfig.md#defaultvalue)*
 
-*Defined in [entity/entity-field.config.ts:77](https://github.com/Microsoft/paris/blob/cc829d5/lib/entity/entity-field.config.ts#L77)*
+*Defined in [entity/entity-field.config.ts:77](https://github.com/Microsoft/paris/blob/fa73d55/lib/entity/entity-field.config.ts#L77)*
 
 A value to assign to the property if the raw data is `null` or undefined.
 
@@ -110,7 +110,7 @@ ___
 
 **● entity**: *[DataEntityType](dataentitytype.md)*
 
-*Defined in [entity/entity-field.ts:5](https://github.com/Microsoft/paris/blob/cc829d5/lib/entity/entity-field.ts#L5)*
+*Defined in [entity/entity-field.ts:5](https://github.com/Microsoft/paris/blob/fa73d55/lib/entity/entity-field.ts#L5)*
 
 ___
 <a id="id"></a>
@@ -121,7 +121,7 @@ ___
 
 *Inherited from [FieldConfig](fieldconfig.md).[id](fieldconfig.md#id)*
 
-*Defined in [entity/entity-field.config.ts:12](https://github.com/Microsoft/paris/blob/cc829d5/lib/entity/entity-field.config.ts#L12)*
+*Defined in [entity/entity-field.config.ts:12](https://github.com/Microsoft/paris/blob/fa73d55/lib/entity/entity-field.config.ts#L12)*
 
 An ID for the field. By default, the ID is the property's name.
 
@@ -132,7 +132,7 @@ ___
 
 **● isArray**: *`boolean`*
 
-*Defined in [entity/entity-field.ts:7](https://github.com/Microsoft/paris/blob/cc829d5/lib/entity/entity-field.ts#L7)*
+*Defined in [entity/entity-field.ts:7](https://github.com/Microsoft/paris/blob/fa73d55/lib/entity/entity-field.ts#L7)*
 
 ___
 <a id="name"></a>
@@ -143,7 +143,7 @@ ___
 
 *Inherited from [FieldConfig](fieldconfig.md).[name](fieldconfig.md#name)*
 
-*Defined in [entity/entity-field.config.ts:17](https://github.com/Microsoft/paris/blob/cc829d5/lib/entity/entity-field.config.ts#L17)*
+*Defined in [entity/entity-field.config.ts:17](https://github.com/Microsoft/paris/blob/fa73d55/lib/entity/entity-field.config.ts#L17)*
 
 Optional name to assign to the field. May be used for reflection, debugging, etc.
 
@@ -156,7 +156,7 @@ ___
 
 *Inherited from [FieldConfig](fieldconfig.md).[parse](fieldconfig.md#parse)*
 
-*Defined in [entity/entity-field.config.ts:131](https://github.com/Microsoft/paris/blob/cc829d5/lib/entity/entity-field.config.ts#L131)*
+*Defined in [entity/entity-field.config.ts:131](https://github.com/Microsoft/paris/blob/fa73d55/lib/entity/entity-field.config.ts#L131)*
 
 Parses the raw data before it's used by Paris to create the property's value Sometimes the value in the raw data is not formatted as we'd like, or more information might be needed to create the desired value. A field's `parse` configuration is available for changing the raw data before it's passed to Paris. Important: `parse` should return a new RAW data, not a Paris model.
 *__example__*: Parsing a bitwise value into an array
@@ -204,7 +204,7 @@ ___
 
 *Inherited from [FieldConfig](fieldconfig.md).[require](fieldconfig.md#require)*
 
-*Defined in [entity/entity-field.config.ts:108](https://github.com/Microsoft/paris/blob/cc829d5/lib/entity/entity-field.config.ts#L108)*
+*Defined in [entity/entity-field.config.ts:108](https://github.com/Microsoft/paris/blob/fa73d55/lib/entity/entity-field.config.ts#L108)*
 
 A condition that has to be satisfied in order to assign value to the property.
 *__example__*: Assigning ZIP code only if street exists
@@ -224,7 +224,7 @@ ___
 
 *Inherited from [FieldConfig](fieldconfig.md).[required](fieldconfig.md#required)*
 
-*Defined in [entity/entity-field.config.ts:95](https://github.com/Microsoft/paris/blob/cc829d5/lib/entity/entity-field.config.ts#L95)*
+*Defined in [entity/entity-field.config.ts:95](https://github.com/Microsoft/paris/blob/fa73d55/lib/entity/entity-field.config.ts#L95)*
 
 If a field's `required` is set to `true`, it means that the property must have a value for the whole model to be created. If `required` is `true` and the property has a value of `null` or `undefined`, then the model itself will be null.
 *__default__*: false
@@ -239,7 +239,7 @@ ___
 
 *Inherited from [FieldConfig](fieldconfig.md).[serialize](fieldconfig.md#serialize)*
 
-*Defined in [entity/entity-field.config.ts:137](https://github.com/Microsoft/paris/blob/cc829d5/lib/entity/entity-field.config.ts#L137)*
+*Defined in [entity/entity-field.config.ts:137](https://github.com/Microsoft/paris/blob/fa73d55/lib/entity/entity-field.config.ts#L137)*
 
 A method used to serialize the model field's data back into raw data, to be used when saving the model to backend. `serialize` may also be set to `false`, in which case the field won't be included in the serialized model.
 
@@ -250,7 +250,7 @@ ___
 
 **● type**: *`Function`*
 
-*Defined in [entity/entity-field.ts:6](https://github.com/Microsoft/paris/blob/cc829d5/lib/entity/entity-field.ts#L6)*
+*Defined in [entity/entity-field.ts:6](https://github.com/Microsoft/paris/blob/fa73d55/lib/entity/entity-field.ts#L6)*
 
 ___
 

@@ -1,4 +1,4 @@
-[wcdportal.paris](../README.md) > [DataTransformersService](../classes/datatransformersservice.md)
+[Paris](../README.md) > [DataTransformersService](../classes/datatransformersservice.md)
 
 # Class: DataTransformersService
 
@@ -23,7 +23,7 @@
 
 ▸ **parse**(type: *`Function`*, value: *`any`*): `any`
 
-*Defined in [services/data-transformers.service.ts:18](https://github.com/Microsoft/paris/blob/cc829d5/lib/services/data-transformers.service.ts#L18)*
+*Defined in [services/data-transformers.service.ts:18](https://github.com/Microsoft/paris/blob/fa73d55/lib/services/data-transformers.service.ts#L18)*
 
 **Parameters:**
 
@@ -41,7 +41,7 @@ ___
 
 ▸ **serialize**(type: *`Function`*, value: *`any`*): `any`
 
-*Defined in [services/data-transformers.service.ts:23](https://github.com/Microsoft/paris/blob/cc829d5/lib/services/data-transformers.service.ts#L23)*
+*Defined in [services/data-transformers.service.ts:23](https://github.com/Microsoft/paris/blob/fa73d55/lib/services/data-transformers.service.ts#L23)*
 
 **Parameters:**
 

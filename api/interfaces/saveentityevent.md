@@ -1,4 +1,4 @@
-[wcdportal.paris](../README.md) > [SaveEntityEvent](../interfaces/saveentityevent.md)
+[Paris](../README.md) > [SaveEntityEvent](../interfaces/saveentityevent.md)
 
 # Interface: SaveEntityEvent
 
@@ -29,7 +29,7 @@
 
 *Inherited from [EntityEvent](entityevent.md).[entity](entityevent.md#entity)*
 
-*Defined in [events/entity.event.ts:4](https://github.com/Microsoft/paris/blob/cc829d5/lib/events/entity.event.ts#L4)*
+*Defined in [events/entity.event.ts:4](https://github.com/Microsoft/paris/blob/fa73d55/lib/events/entity.event.ts#L4)*
 
 ___
 <a id="isnew"></a>
@@ -38,7 +38,7 @@ ___
 
 **● isNew**: *`boolean`*
 
-*Defined in [events/save-entity.event.ts:6](https://github.com/Microsoft/paris/blob/cc829d5/lib/events/save-entity.event.ts#L6)*
+*Defined in [events/save-entity.event.ts:6](https://github.com/Microsoft/paris/blob/fa73d55/lib/events/save-entity.event.ts#L6)*
 
 ___
 <a id="newvalue"></a>
@@ -47,7 +47,7 @@ ___
 
 **● newValue**: *`any`*
 
-*Defined in [events/save-entity.event.ts:4](https://github.com/Microsoft/paris/blob/cc829d5/lib/events/save-entity.event.ts#L4)*
+*Defined in [events/save-entity.event.ts:4](https://github.com/Microsoft/paris/blob/fa73d55/lib/events/save-entity.event.ts#L4)*
 
 ___
 <a id="previousvalue"></a>
@@ -56,7 +56,7 @@ ___
 
 **● previousValue**: *`any`*
 
-*Defined in [events/save-entity.event.ts:5](https://github.com/Microsoft/paris/blob/cc829d5/lib/events/save-entity.event.ts#L5)*
+*Defined in [events/save-entity.event.ts:5](https://github.com/Microsoft/paris/blob/fa73d55/lib/events/save-entity.event.ts#L5)*
 
 ___
 

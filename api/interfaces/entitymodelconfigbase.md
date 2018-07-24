@@ -1,4 +1,4 @@
-[wcdportal.paris](../README.md) > [EntityModelConfigBase](../interfaces/entitymodelconfigbase.md)
+[Paris](../README.md) > [EntityModelConfigBase](../interfaces/entitymodelconfigbase.md)
 
 # Interface: EntityModelConfigBase
 
@@ -25,7 +25,7 @@
 
 **● id**: *[EntityId](../#entityid)*
 
-*Defined in [models/entity-config-base.interface.ts:4](https://github.com/Microsoft/paris/blob/cc829d5/lib/models/entity-config-base.interface.ts#L4)*
+*Defined in [models/entity-config-base.interface.ts:4](https://github.com/Microsoft/paris/blob/fa73d55/lib/models/entity-config-base.interface.ts#L4)*
 
 ___
 

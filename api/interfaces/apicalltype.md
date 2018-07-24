@@ -1,4 +1,4 @@
-[wcdportal.paris](../README.md) > [ApiCallType](../interfaces/apicalltype.md)
+[Paris](../README.md) > [ApiCallType](../interfaces/apicalltype.md)
 
 # Interface: ApiCallType
 
@@ -29,7 +29,7 @@
 
 ⊕ **new ApiCallType**(config?: *[ApiCallConfig](apicallconfig.md)<`TResult`, `TInput`>*): [ApiCallModel](../classes/apicallmodel.md)<`TResult`, `TInput`>
 
-*Defined in [models/api-call.model.ts:8](https://github.com/Microsoft/paris/blob/cc829d5/lib/models/api-call.model.ts#L8)*
+*Defined in [models/api-call.model.ts:8](https://github.com/Microsoft/paris/blob/fa73d55/lib/models/api-call.model.ts#L8)*
 
 **Parameters:**
 
@@ -49,7 +49,7 @@ ___
 
 **● config**: *[ApiCallConfig](apicallconfig.md)<`TResult`, `TInput`>*
 
-*Defined in [models/api-call.model.ts:10](https://github.com/Microsoft/paris/blob/cc829d5/lib/models/api-call.model.ts#L10)*
+*Defined in [models/api-call.model.ts:10](https://github.com/Microsoft/paris/blob/fa73d55/lib/models/api-call.model.ts#L10)*
 
 ___
 

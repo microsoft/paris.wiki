@@ -1,4 +1,4 @@
-[wcdportal.paris](../README.md) > [HttpOptions](../interfaces/httpoptions.md)
+[Paris](../README.md) > [HttpOptions](../interfaces/httpoptions.md)
 
 # Interface: HttpOptions
 
@@ -28,7 +28,7 @@
 
 **● data**: *`T`*
 
-*Defined in [services/http.service.ts:102](https://github.com/Microsoft/paris/blob/cc829d5/lib/services/http.service.ts#L102)*
+*Defined in [services/http.service.ts:102](https://github.com/Microsoft/paris/blob/fa73d55/lib/services/http.service.ts#L102)*
 
 ___
 <a id="params"></a>
@@ -37,7 +37,7 @@ ___
 
 **● params**: *`U`*
 
-*Defined in [services/http.service.ts:103](https://github.com/Microsoft/paris/blob/cc829d5/lib/services/http.service.ts#L103)*
+*Defined in [services/http.service.ts:103](https://github.com/Microsoft/paris/blob/fa73d55/lib/services/http.service.ts#L103)*
 
 ___
 <a id="separatearrayparams"></a>
@@ -46,7 +46,7 @@ ___
 
 **● separateArrayParams**: *`boolean`*
 
-*Defined in [services/http.service.ts:104](https://github.com/Microsoft/paris/blob/cc829d5/lib/services/http.service.ts#L104)*
+*Defined in [services/http.service.ts:104](https://github.com/Microsoft/paris/blob/fa73d55/lib/services/http.service.ts#L104)*
 
 ___
 <a id="timeout"></a>
@@ -55,7 +55,7 @@ ___
 
 **● timeout**: *`number`*
 
-*Defined in [services/http.service.ts:105](https://github.com/Microsoft/paris/blob/cc829d5/lib/services/http.service.ts#L105)*
+*Defined in [services/http.service.ts:105](https://github.com/Microsoft/paris/blob/fa73d55/lib/services/http.service.ts#L105)*
 
 ___
 

@@ -1,4 +1,4 @@
-[wcdportal.paris](../README.md) > [SaveItems](../interfaces/saveitems.md)
+[Paris](../README.md) > [SaveItems](../interfaces/saveitems.md)
 
 # Interface: SaveItems
 
@@ -23,7 +23,7 @@
 
 **● items**: *`Array`<`any`>*
 
-*Defined in [repository/repository.ts:268](https://github.com/Microsoft/paris/blob/cc829d5/lib/repository/repository.ts#L268)*
+*Defined in [repository/repository.ts:268](https://github.com/Microsoft/paris/blob/fa73d55/lib/repository/repository.ts#L268)*
 
 ___
 <a id="method"></a>
@@ -33,7 +33,7 @@ ___
 **● method**: * "POST" &#124; "PUT"
 *
 
-*Defined in [repository/repository.ts:267](https://github.com/Microsoft/paris/blob/cc829d5/lib/repository/repository.ts#L267)*
+*Defined in [repository/repository.ts:267](https://github.com/Microsoft/paris/blob/fa73d55/lib/repository/repository.ts#L267)*
 
 ___
 

@@ -1,4 +1,4 @@
-[wcdportal.paris](../README.md) > [EntityFieldsService](../classes/entityfieldsservice.md)
+[Paris](../README.md) > [EntityFieldsService](../classes/entityfieldsservice.md)
 
 # Class: EntityFieldsService
 
@@ -23,7 +23,7 @@
 
 ▸ **addField**(dataEntityType: *[DataEntityType](../interfaces/dataentitytype.md)*, field: *[Field](../interfaces/field.md)*): `void`
 
-*Defined in [services/entity-fields.service.ts:8](https://github.com/Microsoft/paris/blob/cc829d5/lib/services/entity-fields.service.ts#L8)*
+*Defined in [services/entity-fields.service.ts:8](https://github.com/Microsoft/paris/blob/fa73d55/lib/services/entity-fields.service.ts#L8)*
 
 **Parameters:**
 
@@ -41,7 +41,7 @@ ___
 
 ▸ **getDataTypeFields**(dataEntityType: *[DataEntityType](../interfaces/dataentitytype.md)*): [EntityFields](../#entityfields)
 
-*Defined in [services/entity-fields.service.ts:16](https://github.com/Microsoft/paris/blob/cc829d5/lib/services/entity-fields.service.ts#L16)*
+*Defined in [services/entity-fields.service.ts:16](https://github.com/Microsoft/paris/blob/fa73d55/lib/services/entity-fields.service.ts#L16)*
 
 **Parameters:**
 

@@ -1,4 +1,4 @@
-[wcdportal.paris](../README.md) > [EntityEvent](../interfaces/entityevent.md)
+[Paris](../README.md) > [EntityEvent](../interfaces/entityevent.md)
 
 # Interface: EntityEvent
 
@@ -28,7 +28,7 @@
 
 **● entity**: *[DataEntityType](dataentitytype.md)*
 
-*Defined in [events/entity.event.ts:4](https://github.com/Microsoft/paris/blob/cc829d5/lib/events/entity.event.ts#L4)*
+*Defined in [events/entity.event.ts:4](https://github.com/Microsoft/paris/blob/fa73d55/lib/events/entity.event.ts#L4)*
 
 ___
 

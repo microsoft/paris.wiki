@@ -1,4 +1,4 @@
-[wcdportal.paris](../README.md) > [Todo](../classes/todo.md)
+[Paris](../README.md) > [Todo](../classes/todo.md)
 
 # Class: Todo
 
@@ -37,7 +37,7 @@
 
 *Overrides [ModelBase](modelbase.md).[constructor](modelbase.md#constructor)*
 
-*Defined in [models/entity-model.base.ts:8](https://github.com/Microsoft/paris/blob/cc829d5/lib/models/entity-model.base.ts#L8)*
+*Defined in [models/entity-model.base.ts:8](https://github.com/Microsoft/paris/blob/fa73d55/lib/models/entity-model.base.ts#L8)*
 
 **Parameters:**
 
@@ -59,7 +59,7 @@ ___
 
 *Inherited from [ModelBase](modelbase.md).[$parent](modelbase.md#_parent)*
 
-*Defined in [models/model.base.ts:3](https://github.com/Microsoft/paris/blob/cc829d5/lib/models/model.base.ts#L3)*
+*Defined in [models/model.base.ts:3](https://github.com/Microsoft/paris/blob/fa73d55/lib/models/model.base.ts#L3)*
 
 ___
 <a id="id"></a>
@@ -72,7 +72,7 @@ ___
 
 *Overrides [ModelBase](modelbase.md).[id](modelbase.md#id)*
 
-*Defined in [models/entity-model.base.ts:8](https://github.com/Microsoft/paris/blob/cc829d5/lib/models/entity-model.base.ts#L8)*
+*Defined in [models/entity-model.base.ts:8](https://github.com/Microsoft/paris/blob/fa73d55/lib/models/entity-model.base.ts#L8)*
 
 ___
 <a id="text"></a>
@@ -81,7 +81,7 @@ ___
 
 **● text**: *`string`*
 
-*Defined in [mock/todo.entity.ts:13](https://github.com/Microsoft/paris/blob/cc829d5/lib/mock/todo.entity.ts#L13)*
+*Defined in [mock/todo.entity.ts:13](https://github.com/Microsoft/paris/blob/fa73d55/lib/mock/todo.entity.ts#L13)*
 
 ___
 <a id="time"></a>
@@ -90,7 +90,7 @@ ___
 
 **● time**: *`Date`*
 
-*Defined in [mock/todo.entity.ts:16](https://github.com/Microsoft/paris/blob/cc829d5/lib/mock/todo.entity.ts#L16)*
+*Defined in [mock/todo.entity.ts:16](https://github.com/Microsoft/paris/blob/fa73d55/lib/mock/todo.entity.ts#L16)*
 
 ___
 

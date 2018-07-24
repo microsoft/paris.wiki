@@ -1,4 +1,4 @@
-[wcdportal.paris](../README.md) > [EntityBackendConfig](../interfaces/entitybackendconfig.md)
+[Paris](../README.md) > [EntityBackendConfig](../interfaces/entitybackendconfig.md)
 
 # Interface: EntityBackendConfig
 
@@ -47,7 +47,7 @@
 
 **● allItemsEndpoint**: *`string`*
 
-*Defined in [entity/entity.config.ts:78](https://github.com/Microsoft/paris/blob/cc829d5/lib/entity/entity.config.ts#L78)*
+*Defined in [entity/entity.config.ts:78](https://github.com/Microsoft/paris/blob/fa73d55/lib/entity/entity.config.ts#L78)*
 
 Normally, Paris follows the REST standard, and tries to fetch data for an Entity from the given endpoint + '/'. i.e: If endpoint === 'todo', querying the Entity would result in an HTTP GET from /api/todo/ However, if allItemsEndpoint is set to 'all', the HTTP GET would be from /api/todo/all.
 
@@ -58,7 +58,7 @@ ___
 
 **● allItemsEndpointTrailingSlash**: *`boolean`*
 
-*Defined in [entity/entity.config.ts:86](https://github.com/Microsoft/paris/blob/cc829d5/lib/entity/entity.config.ts#L86)*
+*Defined in [entity/entity.config.ts:86](https://github.com/Microsoft/paris/blob/fa73d55/lib/entity/entity.config.ts#L86)*
 
 Normally, Paris follows the REST standard, and tries to fetch data for an Entity from the given endpoint + '/'. i.e: If endpoint === 'todo', querying the Entity would result in an HTTP GET from /api/todo/ However, if allItemsEndpointTrailingSlash is set to `false`, the trailing slash is removed and the HTTP GET would be from /api/todo.
 *__default__*: true
@@ -70,7 +70,7 @@ ___
 
 **● allItemsProperty**: *`string`*
 
-*Defined in [entity/entity.config.ts:71](https://github.com/Microsoft/paris/blob/cc829d5/lib/entity/entity.config.ts#L71)*
+*Defined in [entity/entity.config.ts:71](https://github.com/Microsoft/paris/blob/fa73d55/lib/entity/entity.config.ts#L71)*
 
 When fetching multiple items, Paris expects in the response either an array or an object with an 'items' property, that has an array value. allItemsProperty can be specified for changing the default 'items' property to whatever your response contains.
 *__example__*: Without allItemsProperty, the data returned from querying your API would have to be either an array or: { "items": \[...\] }
@@ -90,7 +90,7 @@ ___
 
 *Inherited from [ApiCallBackendConfigInterface](apicallbackendconfiginterface.md).[baseUrl](apicallbackendconfiginterface.md#baseurl)*
 
-*Defined in [models/api-call-backend-config.interface.ts:9](https://github.com/Microsoft/paris/blob/cc829d5/lib/models/api-call-backend-config.interface.ts#L9)*
+*Defined in [models/api-call-backend-config.interface.ts:9](https://github.com/Microsoft/paris/blob/fa73d55/lib/models/api-call-backend-config.interface.ts#L9)*
 
 ___
 <a id="cache"></a>
@@ -102,7 +102,7 @@ ___
 
 *Inherited from [ApiCallBackendConfigInterface](apicallbackendconfiginterface.md).[cache](apicallbackendconfiginterface.md#cache)*
 
-*Defined in [models/api-call-backend-config.interface.ts:8](https://github.com/Microsoft/paris/blob/cc829d5/lib/models/api-call-backend-config.interface.ts#L8)*
+*Defined in [models/api-call-backend-config.interface.ts:8](https://github.com/Microsoft/paris/blob/fa73d55/lib/models/api-call-backend-config.interface.ts#L8)*
 
 ___
 <a id="endpoint"></a>
@@ -113,7 +113,7 @@ ___
 
 *Inherited from [ApiCallBackendConfigInterface](apicallbackendconfiginterface.md).[endpoint](apicallbackendconfiginterface.md#endpoint)*
 
-*Defined in [models/api-call-backend-config.interface.ts:7](https://github.com/Microsoft/paris/blob/cc829d5/lib/models/api-call-backend-config.interface.ts#L7)*
+*Defined in [models/api-call-backend-config.interface.ts:7](https://github.com/Microsoft/paris/blob/fa73d55/lib/models/api-call-backend-config.interface.ts#L7)*
 
 ___
 <a id="fixeddata"></a>
@@ -124,7 +124,7 @@ ___
 
 *Inherited from [ApiCallBackendConfigInterface](apicallbackendconfiginterface.md).[fixedData](apicallbackendconfiginterface.md#fixeddata)*
 
-*Defined in [models/api-call-backend-config.interface.ts:10](https://github.com/Microsoft/paris/blob/cc829d5/lib/models/api-call-backend-config.interface.ts#L10)*
+*Defined in [models/api-call-backend-config.interface.ts:10](https://github.com/Microsoft/paris/blob/fa73d55/lib/models/api-call-backend-config.interface.ts#L10)*
 
 #### Type declaration
 
@@ -137,7 +137,7 @@ ___
 
 **● getRemoveData**: *`function`*
 
-*Defined in [entity/entity.config.ts:92](https://github.com/Microsoft/paris/blob/cc829d5/lib/entity/entity.config.ts#L92)*
+*Defined in [entity/entity.config.ts:92](https://github.com/Microsoft/paris/blob/fa73d55/lib/entity/entity.config.ts#L92)*
 
 A function that returns data to send in the request body when `DELETE`ing entities (by using repository.remove).
 *__param__*: The entities that are removed.
@@ -160,7 +160,7 @@ ___
 
 **● loadAll**: *`boolean`*
 
-*Defined in [entity/entity.config.ts:47](https://github.com/Microsoft/paris/blob/cc829d5/lib/entity/entity.config.ts#L47)*
+*Defined in [entity/entity.config.ts:47](https://github.com/Microsoft/paris/blob/fa73d55/lib/entity/entity.config.ts#L47)*
 
 If true, all the Entity's items are fetched whenever any is needed, and then cached so subsequent requests are retrieved from cache rather than backend. This makes sense to use for Entities whose values are few and not expected to change, such as enums.
 *__default__*: false
@@ -174,7 +174,7 @@ ___
 
 *Inherited from [ApiCallBackendConfigInterface](apicallbackendconfiginterface.md).[parseData](apicallbackendconfiginterface.md#parsedata)*
 
-*Defined in [models/api-call-backend-config.interface.ts:12](https://github.com/Microsoft/paris/blob/cc829d5/lib/models/api-call-backend-config.interface.ts#L12)*
+*Defined in [models/api-call-backend-config.interface.ts:12](https://github.com/Microsoft/paris/blob/fa73d55/lib/models/api-call-backend-config.interface.ts#L12)*
 
 #### Type declaration
 ▸(data: *`TRawData`*, config?: *[ParisConfig](parisconfig.md)*, query?: *[DataQuery](dataquery.md)*): `T`
@@ -196,7 +196,7 @@ ___
 
 **● parseDataQuery**: *`function`*
 
-*Defined in [entity/entity.config.ts:99](https://github.com/Microsoft/paris/blob/cc829d5/lib/entity/entity.config.ts#L99)*
+*Defined in [entity/entity.config.ts:99](https://github.com/Microsoft/paris/blob/fa73d55/lib/entity/entity.config.ts#L99)*
 
 When a `query` is performed, a `DataQuery` object can be specified with options for the query. `parseDataQuery` receives that DataQuery object and allows to modify it, so Paris can send to the API what it expects.
 *__param__*: 
@@ -219,7 +219,7 @@ ___
 
 **● parseItemQuery**: *`function`*
 
-*Defined in [entity/entity.config.ts:114](https://github.com/Microsoft/paris/blob/cc829d5/lib/entity/entity.config.ts#L114)*
+*Defined in [entity/entity.config.ts:114](https://github.com/Microsoft/paris/blob/fa73d55/lib/entity/entity.config.ts#L114)*
 
 When getting an Entity from backend (when calling repository.getItemById), Paris follows the REST standard and fetches it by GET from /{the Entity's endpoint}/{ID}. `parseItemQuery` allows to specify a different URL. This is useful if your API doesn't follow the REST standard.
 *__example__*: Fetching an entity by specifying the ID in a query param rather than as a folder parseItemQuery: itemId => `/todo?id=${itemId}`
@@ -255,7 +255,7 @@ ___
 
 **● parseRemoveQuery**: *`function`*
 
-*Defined in [entity/entity.config.ts:133](https://github.com/Microsoft/paris/blob/cc829d5/lib/entity/entity.config.ts#L133)*
+*Defined in [entity/entity.config.ts:133](https://github.com/Microsoft/paris/blob/fa73d55/lib/entity/entity.config.ts#L133)*
 
 Similar to `parseDataQuery`, but for a `remove` call, rather than `getItemById`. Use it to specify the URL to use when removing entities.
 *__param__*: 
@@ -286,7 +286,7 @@ ___
 
 **● parseSaveQuery**: *`function`*
 
-*Defined in [entity/entity.config.ts:124](https://github.com/Microsoft/paris/blob/cc829d5/lib/entity/entity.config.ts#L124)*
+*Defined in [entity/entity.config.ts:124](https://github.com/Microsoft/paris/blob/fa73d55/lib/entity/entity.config.ts#L124)*
 
 Similar to `parseDataQuery`, but for a `save` call, rather than `getItemById`. Use it to specify the URL to use when creating or updating an Entity.
 *__param__*: 
@@ -321,7 +321,7 @@ ___
 **● saveMethod**: * `function` &#124; [RequestMethod](../#requestmethod)
 *
 
-*Defined in [entity/entity.config.ts:140](https://github.com/Microsoft/paris/blob/cc829d5/lib/entity/entity.config.ts#L140)*
+*Defined in [entity/entity.config.ts:140](https://github.com/Microsoft/paris/blob/fa73d55/lib/entity/entity.config.ts#L140)*
 
 Set the saveMethod of an Entity to determine the HTTP method to use in the request to the backend when saving an entity. Since this can be either a function or one of the `RequestMethod`s, the method can be either hardcoded for all `save` calls of this Entity, or determined at runtime for each call. For example, you might want to use POST instead of Paris' default PUT when updating an existing entity, or you might want to use PATCH instead.
 
@@ -334,7 +334,7 @@ ___
 
 *Inherited from [ApiCallBackendConfigInterface](apicallbackendconfiginterface.md).[separateArrayParams](apicallbackendconfiginterface.md#separatearrayparams)*
 
-*Defined in [models/api-call-backend-config.interface.ts:11](https://github.com/Microsoft/paris/blob/cc829d5/lib/models/api-call-backend-config.interface.ts#L11)*
+*Defined in [models/api-call-backend-config.interface.ts:11](https://github.com/Microsoft/paris/blob/fa73d55/lib/models/api-call-backend-config.interface.ts#L11)*
 
 ___
 <a id="timeout"></a>
@@ -343,7 +343,7 @@ ___
 
 **● timeout**: *`number`*
 
-*Defined in [entity/entity.config.ts:146](https://github.com/Microsoft/paris/blob/cc829d5/lib/entity/entity.config.ts#L146)*
+*Defined in [entity/entity.config.ts:146](https://github.com/Microsoft/paris/blob/fa73d55/lib/entity/entity.config.ts#L146)*
 
 If the HTTP request takes longer than this number (milliseconds), the request will fail with status 0.
 *__default__*: 60000

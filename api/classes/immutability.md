@@ -1,4 +1,4 @@
-[wcdportal.paris](../README.md) > [Immutability](../classes/immutability.md)
+[Paris](../README.md) > [Immutability](../classes/immutability.md)
 
 # Class: Immutability
 
@@ -23,7 +23,7 @@
 
 ▸ **freeze**T(obj: *`T`*, excluded?: *`Set`<`any`>*): `Readonly`<`T`>
 
-*Defined in [services/immutability.ts:10](https://github.com/Microsoft/paris/blob/cc829d5/lib/services/immutability.ts#L10)*
+*Defined in [services/immutability.ts:10](https://github.com/Microsoft/paris/blob/fa73d55/lib/services/immutability.ts#L10)*
 
 Deep-freezes an object
 
@@ -46,7 +46,7 @@ ___
 
 ▸ **unfreeze**T(obj: *`Readonly`<`T`>*): `T`
 
-*Defined in [services/immutability.ts:25](https://github.com/Microsoft/paris/blob/cc829d5/lib/services/immutability.ts#L25)*
+*Defined in [services/immutability.ts:25](https://github.com/Microsoft/paris/blob/fa73d55/lib/services/immutability.ts#L25)*
 
 **Type parameters:**
 

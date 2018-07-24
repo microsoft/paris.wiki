@@ -1,4 +1,4 @@
-[wcdportal.paris](../README.md) > [ErrorsService](../classes/errorsservice.md)
+[Paris](../README.md) > [ErrorsService](../classes/errorsservice.md)
 
 # Class: ErrorsService
 
@@ -22,7 +22,7 @@
 
 ▸ **warn**(...items: *`Array`<`any`>*): `void`
 
-*Defined in [services/errors.service.ts:2](https://github.com/Microsoft/paris/blob/cc829d5/lib/services/errors.service.ts#L2)*
+*Defined in [services/errors.service.ts:2](https://github.com/Microsoft/paris/blob/fa73d55/lib/services/errors.service.ts#L2)*
 
 **Parameters:**
 

@@ -1,4 +1,4 @@
-[wcdportal.paris](../README.md) > [DataQuerySortField](../interfaces/dataquerysortfield.md)
+[Paris](../README.md) > [DataQuerySortField](../interfaces/dataquerysortfield.md)
 
 # Interface: DataQuerySortField
 
@@ -23,7 +23,7 @@
 
 **● direction**: *[DataQuerySortDirection](../enums/dataquerysortdirection.md)*
 
-*Defined in [dataset/data-query-sort.ts:5](https://github.com/Microsoft/paris/blob/cc829d5/lib/dataset/data-query-sort.ts#L5)*
+*Defined in [dataset/data-query-sort.ts:5](https://github.com/Microsoft/paris/blob/fa73d55/lib/dataset/data-query-sort.ts#L5)*
 
 ___
 <a id="field"></a>
@@ -32,7 +32,7 @@ ___
 
 **● field**: *`string`*
 
-*Defined in [dataset/data-query-sort.ts:4](https://github.com/Microsoft/paris/blob/cc829d5/lib/dataset/data-query-sort.ts#L4)*
+*Defined in [dataset/data-query-sort.ts:4](https://github.com/Microsoft/paris/blob/fa73d55/lib/dataset/data-query-sort.ts#L4)*
 
 ___
 

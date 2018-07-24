@@ -1,4 +1,4 @@
-[wcdportal.paris](../README.md) > [RequestData](../interfaces/requestdata.md)
+[Paris](../README.md) > [RequestData](../interfaces/requestdata.md)
 
 # Interface: RequestData
 

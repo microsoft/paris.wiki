@@ -1,4 +1,4 @@
-[wcdportal.paris](../README.md) > [EntityGetMethod](../enums/entitygetmethod.md)
+[Paris](../README.md) > [EntityGetMethod](../enums/entitygetmethod.md)
 
 # Enumeration: EntityGetMethod
 
@@ -19,7 +19,7 @@
 
 **getItem**: 
 
-*Defined in [entity/entity-config.base.ts:93](https://github.com/Microsoft/paris/blob/cc829d5/lib/entity/entity-config.base.ts#L93)*
+*Defined in [entity/entity-config.base.ts:93](https://github.com/Microsoft/paris/blob/fa73d55/lib/entity/entity-config.base.ts#L93)*
 
 ___
 <a id="query"></a>
@@ -28,7 +28,7 @@ ___
 
 **query**: 
 
-*Defined in [entity/entity-config.base.ts:94](https://github.com/Microsoft/paris/blob/cc829d5/lib/entity/entity-config.base.ts#L94)*
+*Defined in [entity/entity-config.base.ts:94](https://github.com/Microsoft/paris/blob/fa73d55/lib/entity/entity-config.base.ts#L94)*
 
 ___
 
