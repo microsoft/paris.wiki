@@ -158,7 +158,7 @@ age:number;
 })
 yearOfBirth:number;
 
-@EntityField({ default: false })
+@EntityField({ defaultValue: false })
 isMarried:boolean;
 ```
 
@@ -190,7 +190,7 @@ export class UserType extends EntityModelBase{
     @EntityField()
     name:string;
 
-    @EntityField({ default: false })
+    @EntityField({ defaultValue: false })
     isAdmin:boolean;
 }
 
