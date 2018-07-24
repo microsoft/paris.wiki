@@ -198,8 +198,9 @@ ___
 *Defined in [services/paris.ts:383](https://github.com/Microsoft/paris/blob/679e87d/lib/services/paris.ts#L383)*
 
 Gets an item by ID from backend and returns an Observable with the model
-*__example__*: ```typescript
+*__example__*: 
 <caption>Get a TodoItem with ID 1</caption>
+```typescript
 const toDo$:Observable<TodoItem> = paris.getItemById<TodoItem>(TodoItem, 1);
 toDo$.subscribe((toDo:TodoItem) => console.log('Found TodoItem item: ', toDo);
 ```
