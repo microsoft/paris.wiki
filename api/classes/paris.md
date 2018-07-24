@@ -44,7 +44,7 @@
 
 ⊕ **new Paris**(config?: *[ParisConfig](../interfaces/parisconfig.md)*): [Paris](paris.md)
 
-*Defined in [services/paris.ts:56](https://github.com/Microsoft/paris/blob/fa73d55/lib/services/paris.ts#L56)*
+*Defined in [services/paris.ts:56](https://github.com/Microsoft/paris/blob/d161fde/lib/services/paris.ts#L56)*
 
 **Parameters:**
 
@@ -64,7 +64,7 @@ ___
 
 **● config**: *[ParisConfig](../interfaces/parisconfig.md)*
 
-*Defined in [services/paris.ts:35](https://github.com/Microsoft/paris/blob/fa73d55/lib/services/paris.ts#L35)*
+*Defined in [services/paris.ts:35](https://github.com/Microsoft/paris/blob/d161fde/lib/services/paris.ts#L35)*
 
 ___
 <a id="datastore"></a>
@@ -73,7 +73,7 @@ ___
 
 **● dataStore**: *[DataStoreService](datastoreservice.md)*
 
-*Defined in [services/paris.ts:34](https://github.com/Microsoft/paris/blob/fa73d55/lib/services/paris.ts#L34)*
+*Defined in [services/paris.ts:34](https://github.com/Microsoft/paris/blob/d161fde/lib/services/paris.ts#L34)*
 
 ___
 <a id="error_"></a>
@@ -82,7 +82,7 @@ ___
 
 **● error$**: *`Observable`<[EntityErrorEvent](../interfaces/entityerrorevent.md)>*
 
-*Defined in [services/paris.ts:53](https://github.com/Microsoft/paris/blob/fa73d55/lib/services/paris.ts#L53)*
+*Defined in [services/paris.ts:53](https://github.com/Microsoft/paris/blob/d161fde/lib/services/paris.ts#L53)*
 
 Observable that fires whenever there is an error in Paris. Relevant both to errors parsing data and to HTTP errors
 
@@ -93,7 +93,7 @@ ___
 
 **● remove$**: *`Observable`<[RemoveEntitiesEvent](../interfaces/removeentitiesevent.md)>*
 
-*Defined in [services/paris.ts:46](https://github.com/Microsoft/paris/blob/fa73d55/lib/services/paris.ts#L46)*
+*Defined in [services/paris.ts:46](https://github.com/Microsoft/paris/blob/d161fde/lib/services/paris.ts#L46)*
 
 Observable that fires whenever an [Entity](../#entity) is removed
 
@@ -104,7 +104,7 @@ ___
 
 **● save$**: *`Observable`<[SaveEntityEvent](../interfaces/saveentityevent.md)>*
 
-*Defined in [services/paris.ts:40](https://github.com/Microsoft/paris/blob/fa73d55/lib/services/paris.ts#L40)*
+*Defined in [services/paris.ts:40](https://github.com/Microsoft/paris/blob/d161fde/lib/services/paris.ts#L40)*
 
 Observable that fires whenever an [Entity](../#entity) is saved
 
@@ -118,7 +118,7 @@ ___
 
 ▸ **apiCall**TResult,TInput(apiCallType: *[ApiCallType](../interfaces/apicalltype.md)<`TResult`, `TInput`>*, input?: *`TInput`*, dataOptions?: *[DataOptions](../interfaces/dataoptions.md)*): `Observable`<`TResult`>
 
-*Defined in [services/paris.ts:143](https://github.com/Microsoft/paris/blob/fa73d55/lib/services/paris.ts#L143)*
+*Defined in [services/paris.ts:143](https://github.com/Microsoft/paris/blob/d161fde/lib/services/paris.ts#L143)*
 
 Calls a backend API, which is defined by an ApiCallType.
 
@@ -144,7 +144,7 @@ ___
 
 ▸ **callQuery**T(entityConstructor: *[DataEntityConstructor](../interfaces/dataentityconstructor.md)<`T`>*, backendConfig: *[EntityBackendConfig](../interfaces/entitybackendconfig.md)*, query?: *[DataQuery](../interfaces/dataquery.md)*, dataOptions?: *[DataOptions](../interfaces/dataoptions.md)*): `Observable`<[DataSet](../interfaces/dataset.md)<`T`>>
 
-*Defined in [services/paris.ts:319](https://github.com/Microsoft/paris/blob/fa73d55/lib/services/paris.ts#L319)*
+*Defined in [services/paris.ts:319](https://github.com/Microsoft/paris/blob/d161fde/lib/services/paris.ts#L319)*
 
 Underlying method for [query](paris.md#query). Different in that it accepts an [EntityBackendConfig](../interfaces/entitybackendconfig.md), to configure the call.
 
@@ -169,7 +169,7 @@ ___
 
 ▸ **createItem**T,TRawData(entityConstructor: *[DataEntityConstructor](../interfaces/dataentityconstructor.md)<`T`>*, data: *`TRawData`*, dataOptions?: *[DataOptions](../interfaces/dataoptions.md)*, query?: *[DataQuery](../interfaces/dataquery.md)*): `Observable`<`T`>
 
-*Defined in [services/paris.ts:364](https://github.com/Microsoft/paris/blob/fa73d55/lib/services/paris.ts#L364)*
+*Defined in [services/paris.ts:364](https://github.com/Microsoft/paris/blob/d161fde/lib/services/paris.ts#L364)*
 
 Creates an instance of a model - given an Entity/ValueObject class and data, creates a root model, with full model tree, meaning - all sub-models are modeled as well. Sub-models that require being fetched from backend will be fetched.
 
@@ -195,7 +195,7 @@ ___
 
 ▸ **getItemById**T(entityConstructor: *[DataEntityConstructor](../interfaces/dataentityconstructor.md)<`T`>*, itemId: * `string` &#124; `number`*, options?: *[DataOptions](../interfaces/dataoptions.md)*, params?: *`object`*): `Observable`<`T`>
 
-*Defined in [services/paris.ts:381](https://github.com/Microsoft/paris/blob/fa73d55/lib/services/paris.ts#L381)*
+*Defined in [services/paris.ts:381](https://github.com/Microsoft/paris/blob/d161fde/lib/services/paris.ts#L381)*
 
 Gets an item by ID from backend and returns an Observable with the model
 *__example__*: Get a TodoItem with ID 1 const toDo$:Observable = paris.getItemById(TodoItem, 1); toDo$.subscribe((toDo:TodoItem) => console.log('Found TodoItem item: ', toDo);
@@ -221,7 +221,7 @@ ___
 
 ▸ **getModelBaseConfig**(entityConstructor: *[DataEntityType](../interfaces/dataentitytype.md)*): [EntityConfigBase](entityconfigbase.md)
 
-*Defined in [services/paris.ts:117](https://github.com/Microsoft/paris/blob/fa73d55/lib/services/paris.ts#L117)*
+*Defined in [services/paris.ts:117](https://github.com/Microsoft/paris/blob/d161fde/lib/services/paris.ts#L117)*
 
 Returns the configuration for the specified Entity/ValueObject class, if the specified class is indeed one of those.
 
@@ -240,7 +240,7 @@ ___
 
 ▸ **getRelatedItem**TSource,TResult(relationshipConstructor: *`Function`*, item: *[ModelBase](modelbase.md)*, query?: *[DataQuery](../interfaces/dataquery.md)*, dataOptions?: *[DataOptions](../interfaces/dataoptions.md)*): `Observable`<`TResult`>
 
-*Defined in [services/paris.ts:439](https://github.com/Microsoft/paris/blob/fa73d55/lib/services/paris.ts#L439)*
+*Defined in [services/paris.ts:439](https://github.com/Microsoft/paris/blob/d161fde/lib/services/paris.ts#L439)*
 
 Gets an item that's related to another item, as defined in a relationship.
 *__example__*: Get an item for another item const toDoListId = 1; const toDoList$:Observable = paris.getItemById(TodoList, toDoListId);
@@ -271,7 +271,7 @@ ___
 
 ▸ **getRelationshipRepository**T,U(relationshipConstructor: *`Function`*): [RelationshipRepository](relationshiprepository.md)<`T`, `U`>
 
-*Defined in [services/paris.ts:96](https://github.com/Microsoft/paris/blob/fa73d55/lib/services/paris.ts#L96)*
+*Defined in [services/paris.ts:96](https://github.com/Microsoft/paris/blob/d161fde/lib/services/paris.ts#L96)*
 
 Returns a [RelationshipRepository](relationshiprepository.md) for the specified relationship class.
 
@@ -294,7 +294,7 @@ ___
 
 ▸ **getRepository**T(entityConstructor: *[DataEntityConstructor](../interfaces/dataentityconstructor.md)<`T`>*):  [Repository](repository.md)<`T`> &#124; `null`
 
-*Defined in [services/paris.ts:71](https://github.com/Microsoft/paris/blob/fa73d55/lib/services/paris.ts#L71)*
+*Defined in [services/paris.ts:71](https://github.com/Microsoft/paris/blob/d161fde/lib/services/paris.ts#L71)*
 
 Returns the [Repository](repository.md) for the specified class. If no Repository can be found, returns null.
 
@@ -316,7 +316,7 @@ ___
 
 ▸ **getValue**T(entityConstructor: *[DataEntityConstructor](../interfaces/dataentityconstructor.md)<`T`>*, valueId: *`any`*): `T`
 
-*Defined in [services/paris.ts:460](https://github.com/Microsoft/paris/blob/fa73d55/lib/services/paris.ts#L460)*
+*Defined in [services/paris.ts:460](https://github.com/Microsoft/paris/blob/d161fde/lib/services/paris.ts#L460)*
 
 Gets an entity value by its ID. The value has to be defined in the Entity's values property
 *__example__*: Get the value with id === 'open' from Entity ToDoStatus const openStatusId = 'open'; const toDoStatus = paris.getValue(ToDoStatus, openStatusId);
@@ -342,7 +342,7 @@ ___
 
 ▸ **query**T(entityConstructor: *[DataEntityConstructor](../interfaces/dataentityconstructor.md)<`T`>*, query?: *[DataQuery](../interfaces/dataquery.md)*, dataOptions?: *[DataOptions](../interfaces/dataoptions.md)*): `Observable`<[DataSet](../interfaces/dataset.md)<`T`>>
 
-*Defined in [services/paris.ts:128](https://github.com/Microsoft/paris/blob/fa73d55/lib/services/paris.ts#L128)*
+*Defined in [services/paris.ts:128](https://github.com/Microsoft/paris/blob/d161fde/lib/services/paris.ts#L128)*
 
 Fetches multiple item data from backend
 
@@ -367,7 +367,7 @@ ___
 
 ▸ **queryForItem**TSource,TResult(relationshipConstructor: *`Function`*, item: *`TSource`*, query?: *[DataQuery](../interfaces/dataquery.md)*, dataOptions?: *[DataOptions](../interfaces/dataoptions.md)*): `Observable`<[DataSet](../interfaces/dataset.md)<`TResult`>>
 
-*Defined in [services/paris.ts:410](https://github.com/Microsoft/paris/blob/fa73d55/lib/services/paris.ts#L410)*
+*Defined in [services/paris.ts:410](https://github.com/Microsoft/paris/blob/d161fde/lib/services/paris.ts#L410)*
 
 Query items in a relationship - fetches multiple items that relate to a specified item.
 *__example__*: Get all the TodoItem items in a TodoList const toDoListId = 1; const toDoList$:Observable = paris.getItemById(TodoList, toDoListId);

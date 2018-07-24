@@ -71,7 +71,7 @@
 
 *Overrides [ReadonlyRepository](readonlyrepository.md).[constructor](readonlyrepository.md#constructor)*
 
-*Defined in [repository/relationship-repository.ts:25](https://github.com/Microsoft/paris/blob/fa73d55/lib/repository/relationship-repository.ts#L25)*
+*Defined in [repository/relationship-repository.ts:25](https://github.com/Microsoft/paris/blob/d161fde/lib/repository/relationship-repository.ts#L25)*
 
 **Parameters:**
 
@@ -98,7 +98,7 @@ ___
 
 *Implementation of [IRelationshipRepository](../interfaces/irelationshiprepository.md).[allowedTypes](../interfaces/irelationshiprepository.md#allowedtypes)*
 
-*Defined in [repository/relationship-repository.ts:25](https://github.com/Microsoft/paris/blob/fa73d55/lib/repository/relationship-repository.ts#L25)*
+*Defined in [repository/relationship-repository.ts:25](https://github.com/Microsoft/paris/blob/d161fde/lib/repository/relationship-repository.ts#L25)*
 
 ___
 <a id="dataentitytype"></a>
@@ -109,7 +109,7 @@ ___
 
 *Implementation of [IRelationshipRepository](../interfaces/irelationshiprepository.md).[dataEntityType](../interfaces/irelationshiprepository.md#dataentitytype)*
 
-*Defined in [repository/relationship-repository.ts:28](https://github.com/Microsoft/paris/blob/fa73d55/lib/repository/relationship-repository.ts#L28)*
+*Defined in [repository/relationship-repository.ts:28](https://github.com/Microsoft/paris/blob/d161fde/lib/repository/relationship-repository.ts#L28)*
 
 ___
 <a id="entity"></a>
@@ -122,7 +122,7 @@ ___
 
 *Inherited from [ReadonlyRepository](readonlyrepository.md).[entity](readonlyrepository.md#entity)*
 
-*Defined in [repository/readonly-repository.ts:38](https://github.com/Microsoft/paris/blob/fa73d55/lib/repository/readonly-repository.ts#L38)*
+*Defined in [repository/readonly-repository.ts:38](https://github.com/Microsoft/paris/blob/d161fde/lib/repository/readonly-repository.ts#L38)*
 
 ___
 <a id="entitybackendconfig"></a>
@@ -133,7 +133,7 @@ ___
 
 *Inherited from [ReadonlyRepository](readonlyrepository.md).[entityBackendConfig](readonlyrepository.md#entitybackendconfig)*
 
-*Defined in [repository/readonly-repository.ts:39](https://github.com/Microsoft/paris/blob/fa73d55/lib/repository/readonly-repository.ts#L39)*
+*Defined in [repository/readonly-repository.ts:39](https://github.com/Microsoft/paris/blob/d161fde/lib/repository/readonly-repository.ts#L39)*
 
 ___
 <a id="entityconstructor"></a>
@@ -144,7 +144,7 @@ ___
 
 *Inherited from [ReadonlyRepository](readonlyrepository.md).[entityConstructor](readonlyrepository.md#entityconstructor)*
 
-*Defined in [repository/readonly-repository.ts:41](https://github.com/Microsoft/paris/blob/fa73d55/lib/repository/readonly-repository.ts#L41)*
+*Defined in [repository/readonly-repository.ts:41](https://github.com/Microsoft/paris/blob/d161fde/lib/repository/readonly-repository.ts#L41)*
 
 ___
 <a id="error_"></a>
@@ -155,7 +155,7 @@ ___
 
 *Inherited from [ReadonlyRepository](readonlyrepository.md).[error$](readonlyrepository.md#error_)*
 
-*Defined in [repository/readonly-repository.ts:36](https://github.com/Microsoft/paris/blob/fa73d55/lib/repository/readonly-repository.ts#L36)*
+*Defined in [repository/readonly-repository.ts:36](https://github.com/Microsoft/paris/blob/d161fde/lib/repository/readonly-repository.ts#L36)*
 
 ___
 <a id="relationshipconfig"></a>
@@ -166,7 +166,7 @@ ___
 
 *Implementation of [IRelationshipRepository](../interfaces/irelationshiprepository.md).[relationshipConfig](../interfaces/irelationshiprepository.md#relationshipconfig)*
 
-*Defined in [repository/relationship-repository.ts:22](https://github.com/Microsoft/paris/blob/fa73d55/lib/repository/relationship-repository.ts#L22)*
+*Defined in [repository/relationship-repository.ts:22](https://github.com/Microsoft/paris/blob/d161fde/lib/repository/relationship-repository.ts#L22)*
 
 ___
 <a id="sourceentitytype"></a>
@@ -177,7 +177,7 @@ ___
 
 *Implementation of [IRelationshipRepository](../interfaces/irelationshiprepository.md).[sourceEntityType](../interfaces/irelationshiprepository.md#sourceentitytype)*
 
-*Defined in [repository/relationship-repository.ts:27](https://github.com/Microsoft/paris/blob/fa73d55/lib/repository/relationship-repository.ts#L27)*
+*Defined in [repository/relationship-repository.ts:27](https://github.com/Microsoft/paris/blob/d161fde/lib/repository/relationship-repository.ts#L27)*
 
 ___
 <a id="sourceitem"></a>
@@ -186,7 +186,7 @@ ___
 
 **● sourceItem**: *`TSource`*
 
-*Defined in [repository/relationship-repository.ts:24](https://github.com/Microsoft/paris/blob/fa73d55/lib/repository/relationship-repository.ts#L24)*
+*Defined in [repository/relationship-repository.ts:24](https://github.com/Microsoft/paris/blob/d161fde/lib/repository/relationship-repository.ts#L24)*
 
 ___
 
@@ -200,7 +200,7 @@ getallItems$(): `Observable`<`Array`<`TResult`>>
 
 *Inherited from [ReadonlyRepository](readonlyrepository.md).[allItems$](readonlyrepository.md#allitems_)*
 
-*Defined in [repository/readonly-repository.ts:66](https://github.com/Microsoft/paris/blob/fa73d55/lib/repository/readonly-repository.ts#L66)*
+*Defined in [repository/readonly-repository.ts:66](https://github.com/Microsoft/paris/blob/d161fde/lib/repository/readonly-repository.ts#L66)*
 
 An Observable for all the items of this entity. If the Entity has already loaded all possible items (if `loadAll` is set to `true`, for example), those items are returned. Otherwise, a query with no DataQuery will be performed to the backend and the data will be fetched.
 
@@ -215,7 +215,7 @@ getendpointName(): `string`
 
 *Inherited from [ReadonlyRepository](readonlyrepository.md).[endpointName](readonlyrepository.md#endpointname)*
 
-*Defined in [repository/readonly-repository.ts:88](https://github.com/Microsoft/paris/blob/fa73d55/lib/repository/readonly-repository.ts#L88)*
+*Defined in [repository/readonly-repository.ts:88](https://github.com/Microsoft/paris/blob/d161fde/lib/repository/readonly-repository.ts#L88)*
 
 The base URL for this Repository's API calls (not including base URL - the domain)
 
@@ -233,7 +233,7 @@ ___
 
 *Inherited from [ReadonlyRepository](readonlyrepository.md).[clearAllValues](readonlyrepository.md#clearallvalues)*
 
-*Defined in [repository/readonly-repository.ts:222](https://github.com/Microsoft/paris/blob/fa73d55/lib/repository/readonly-repository.ts#L222)*
+*Defined in [repository/readonly-repository.ts:222](https://github.com/Microsoft/paris/blob/d161fde/lib/repository/readonly-repository.ts#L222)*
 
 Clears the cached values in the Repository, if they were set as a result of using allItems$ or `loadAll: true`.
 
@@ -248,7 +248,7 @@ ___
 
 *Inherited from [ReadonlyRepository](readonlyrepository.md).[clearCache](readonlyrepository.md#clearcache)*
 
-*Defined in [repository/readonly-repository.ts:215](https://github.com/Microsoft/paris/blob/fa73d55/lib/repository/readonly-repository.ts#L215)*
+*Defined in [repository/readonly-repository.ts:215](https://github.com/Microsoft/paris/blob/d161fde/lib/repository/readonly-repository.ts#L215)*
 
 Clears all cached data in this Repository
 
@@ -263,7 +263,7 @@ ___
 
 *Inherited from [ReadonlyRepository](readonlyrepository.md).[createItem](readonlyrepository.md#createitem)*
 
-*Defined in [repository/readonly-repository.ts:140](https://github.com/Microsoft/paris/blob/fa73d55/lib/repository/readonly-repository.ts#L140)*
+*Defined in [repository/readonly-repository.ts:140](https://github.com/Microsoft/paris/blob/d161fde/lib/repository/readonly-repository.ts#L140)*
 
 Creates a full model of this Repository's Entity. Any sub-models that need to be fetched from backend will be fetched (if options.availability === DataAvailability.deep). This method is used internally when modeling entities and value objects, but may be used externally as well, in case an item should be created programmatically from raw data.
 
@@ -286,7 +286,7 @@ ___
 
 *Inherited from [ReadonlyRepository](readonlyrepository.md).[createNewItem](readonlyrepository.md#createnewitem)*
 
-*Defined in [repository/readonly-repository.ts:120](https://github.com/Microsoft/paris/blob/fa73d55/lib/repository/readonly-repository.ts#L120)*
+*Defined in [repository/readonly-repository.ts:120](https://github.com/Microsoft/paris/blob/d161fde/lib/repository/readonly-repository.ts#L120)*
 
 Creates a new instance of the Repository's entity. All fields will be undefined, except those that have defaultValue or those that are arrays, which will have an empty array as value.
 
@@ -301,7 +301,7 @@ ___
 
 *Inherited from [ReadonlyRepository](readonlyrepository.md).[getEndpointUrl](readonlyrepository.md#getendpointurl)*
 
-*Defined in [repository/readonly-repository.ts:97](https://github.com/Microsoft/paris/blob/fa73d55/lib/repository/readonly-repository.ts#L97)*
+*Defined in [repository/readonly-repository.ts:97](https://github.com/Microsoft/paris/blob/d161fde/lib/repository/readonly-repository.ts#L97)*
 
 Returns the full URL for an API call
 
@@ -322,7 +322,7 @@ ___
 
 *Inherited from [ReadonlyRepository](readonlyrepository.md).[getItemById](readonlyrepository.md#getitembyid)*
 
-*Defined in [repository/readonly-repository.ts:233](https://github.com/Microsoft/paris/blob/fa73d55/lib/repository/readonly-repository.ts#L233)*
+*Defined in [repository/readonly-repository.ts:233](https://github.com/Microsoft/paris/blob/d161fde/lib/repository/readonly-repository.ts#L233)*
 
 Fetches an item from backend, for the specified ID, or from cache, if it's available.
 
@@ -343,7 +343,7 @@ ___
 
 ▸ **getRelatedItem**(item: *[ModelBase](modelbase.md)*, query?: *[DataQuery](../interfaces/dataquery.md)*, dataOptions?: *[DataOptions](../interfaces/dataoptions.md)*): `Observable`<`TResult`>
 
-*Defined in [repository/relationship-repository.ts:103](https://github.com/Microsoft/paris/blob/fa73d55/lib/repository/relationship-repository.ts#L103)*
+*Defined in [repository/relationship-repository.ts:103](https://github.com/Microsoft/paris/blob/d161fde/lib/repository/relationship-repository.ts#L103)*
 
 **Parameters:**
 
@@ -362,7 +362,7 @@ ___
 
 ▸ **getRelatedItemById**(itemId: *[EntityId](../#entityid)*, query?: *[DataQuery](../interfaces/dataquery.md)*, dataOptions?: *[DataOptions](../interfaces/dataoptions.md)*): `Observable`<`TResult`>
 
-*Defined in [repository/relationship-repository.ts:127](https://github.com/Microsoft/paris/blob/fa73d55/lib/repository/relationship-repository.ts#L127)*
+*Defined in [repository/relationship-repository.ts:127](https://github.com/Microsoft/paris/blob/d161fde/lib/repository/relationship-repository.ts#L127)*
 
 Returns a related item by an item ID Note: there has to be a foreignKey set in the RelationshipRepository config, otherwise this will not work.
 
@@ -385,7 +385,7 @@ ___
 
 *Overrides [ReadonlyRepository](readonlyrepository.md).[query](readonlyrepository.md#query)*
 
-*Defined in [repository/relationship-repository.ts:52](https://github.com/Microsoft/paris/blob/fa73d55/lib/repository/relationship-repository.ts#L52)*
+*Defined in [repository/relationship-repository.ts:52](https://github.com/Microsoft/paris/blob/d161fde/lib/repository/relationship-repository.ts#L52)*
 
 **Parameters:**
 
@@ -403,7 +403,7 @@ ___
 
 ▸ **queryForItem**(item: *`TSource`*, query?: *[DataQuery](../interfaces/dataquery.md)*, dataOptions?: *[DataOptions](../interfaces/dataoptions.md)*): `Observable`<[DataSet](../interfaces/dataset.md)<`TResult`>>
 
-*Defined in [repository/relationship-repository.ts:67](https://github.com/Microsoft/paris/blob/fa73d55/lib/repository/relationship-repository.ts#L67)*
+*Defined in [repository/relationship-repository.ts:67](https://github.com/Microsoft/paris/blob/d161fde/lib/repository/relationship-repository.ts#L67)*
 
 **Parameters:**
 
@@ -422,7 +422,7 @@ ___
 
 ▸ **queryForItemId**(itemId: *[EntityId](../#entityid)*, query?: *[DataQuery](../interfaces/dataquery.md)*, dataOptions?: *[DataOptions](../interfaces/dataoptions.md)*): `Observable`<[DataSet](../interfaces/dataset.md)<`TResult`>>
 
-*Defined in [repository/relationship-repository.ts:89](https://github.com/Microsoft/paris/blob/fa73d55/lib/repository/relationship-repository.ts#L89)*
+*Defined in [repository/relationship-repository.ts:89](https://github.com/Microsoft/paris/blob/d161fde/lib/repository/relationship-repository.ts#L89)*
 
 Queries the relationship for an item ID instead of sourceItem or entity/valueObject. Note: there has to be a foreignKey set in the RelationshipRepository config, otherwise this will not work.
 
@@ -445,7 +445,7 @@ ___
 
 *Overrides [ReadonlyRepository](readonlyrepository.md).[queryItem](readonlyrepository.md#queryitem)*
 
-*Defined in [repository/relationship-repository.ts:60](https://github.com/Microsoft/paris/blob/fa73d55/lib/repository/relationship-repository.ts#L60)*
+*Defined in [repository/relationship-repository.ts:60](https://github.com/Microsoft/paris/blob/d161fde/lib/repository/relationship-repository.ts#L60)*
 
 **Parameters:**
 
@@ -465,7 +465,7 @@ ___
 
 *Inherited from [ReadonlyRepository](readonlyrepository.md).[serializeItem](readonlyrepository.md#serializeitem)*
 
-*Defined in [repository/readonly-repository.ts:293](https://github.com/Microsoft/paris/blob/fa73d55/lib/repository/readonly-repository.ts#L293)*
+*Defined in [repository/readonly-repository.ts:293](https://github.com/Microsoft/paris/blob/d161fde/lib/repository/readonly-repository.ts#L293)*
 
 Creates a JSON object that can be saved to server, with the reverse logic of getItemModelData
 
@@ -487,7 +487,7 @@ ___
 
 *Inherited from [ReadonlyRepository](readonlyrepository.md).[getModelData](readonlyrepository.md#getmodeldata)*
 
-*Defined in [repository/readonly-repository.ts:310](https://github.com/Microsoft/paris/blob/fa73d55/lib/repository/readonly-repository.ts#L310)*
+*Defined in [repository/readonly-repository.ts:310](https://github.com/Microsoft/paris/blob/d161fde/lib/repository/readonly-repository.ts#L310)*
 
 Populates the item dataset with any sub-model. For example, if an ID is found for a property whose type is an entity, the property's value will be an instance of that entity, for the ID, not the ID. This method does the actual heavy lifting required for modeling an Entity or ValueObject - parses the fields, models sub-models, etc.
 
@@ -517,7 +517,7 @@ ___
 
 *Inherited from [ReadonlyRepository](readonlyrepository.md).[serializeItem](readonlyrepository.md#serializeitem-1)*
 
-*Defined in [repository/readonly-repository.ts:512](https://github.com/Microsoft/paris/blob/fa73d55/lib/repository/readonly-repository.ts#L512)*
+*Defined in [repository/readonly-repository.ts:512](https://github.com/Microsoft/paris/blob/d161fde/lib/repository/readonly-repository.ts#L512)*
 
 Serializes an an entity into raw data, so it can be sent back to backend.
 
@@ -544,7 +544,7 @@ ___
 
 *Inherited from [ReadonlyRepository](readonlyrepository.md).[validateItem](readonlyrepository.md#validateitem)*
 
-*Defined in [repository/readonly-repository.ts:496](https://github.com/Microsoft/paris/blob/fa73d55/lib/repository/readonly-repository.ts#L496)*
+*Defined in [repository/readonly-repository.ts:496](https://github.com/Microsoft/paris/blob/d161fde/lib/repository/readonly-repository.ts#L496)*
 
 Validates that the specified item is valid, according to the requirements of the entity (or value object) it belongs to. Meaning, that it can be used as data for creating an instance of T.
 

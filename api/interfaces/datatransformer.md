@@ -24,7 +24,7 @@
 
 **● parse**: *`Function`*
 
-*Defined in [services/data-transformers.service.ts:31](https://github.com/Microsoft/paris/blob/fa73d55/lib/services/data-transformers.service.ts#L31)*
+*Defined in [services/data-transformers.service.ts:31](https://github.com/Microsoft/paris/blob/d161fde/lib/services/data-transformers.service.ts#L31)*
 
 ___
 <a id="serialize"></a>
@@ -33,7 +33,7 @@ ___
 
 **● serialize**: *`Function`*
 
-*Defined in [services/data-transformers.service.ts:32](https://github.com/Microsoft/paris/blob/fa73d55/lib/services/data-transformers.service.ts#L32)*
+*Defined in [services/data-transformers.service.ts:32](https://github.com/Microsoft/paris/blob/d161fde/lib/services/data-transformers.service.ts#L32)*
 
 ___
 <a id="type"></a>
@@ -42,7 +42,7 @@ ___
 
 **● type**: *`any`*
 
-*Defined in [services/data-transformers.service.ts:30](https://github.com/Microsoft/paris/blob/fa73d55/lib/services/data-transformers.service.ts#L30)*
+*Defined in [services/data-transformers.service.ts:30](https://github.com/Microsoft/paris/blob/d161fde/lib/services/data-transformers.service.ts#L30)*
 
 ___
 

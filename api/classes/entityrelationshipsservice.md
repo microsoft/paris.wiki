@@ -23,7 +23,7 @@
 
 ▸ **addRelationship**(relationship: *[EntityRelationshipConfig](../interfaces/entityrelationshipconfig.md)*): `void`
 
-*Defined in [services/entity-relationships.service.ts:7](https://github.com/Microsoft/paris/blob/fa73d55/lib/services/entity-relationships.service.ts#L7)*
+*Defined in [services/entity-relationships.service.ts:7](https://github.com/Microsoft/paris/blob/d161fde/lib/services/entity-relationships.service.ts#L7)*
 
 **Parameters:**
 
@@ -40,7 +40,7 @@ ___
 
 ▸ **getRelationship**(sourceDataType: *[DataEntityType](../interfaces/dataentitytype.md)*, dataType: *[DataEntityType](../interfaces/dataentitytype.md)*): [EntityRelationshipConfig](../interfaces/entityrelationshipconfig.md)
 
-*Defined in [services/entity-relationships.service.ts:23](https://github.com/Microsoft/paris/blob/fa73d55/lib/services/entity-relationships.service.ts#L23)*
+*Defined in [services/entity-relationships.service.ts:23](https://github.com/Microsoft/paris/blob/d161fde/lib/services/entity-relationships.service.ts#L23)*
 
 **Parameters:**
 

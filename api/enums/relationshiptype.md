@@ -19,7 +19,7 @@
 
 **OneToMany**: 
 
-*Defined in [models/relationship-type.enum.ts:3](https://github.com/Microsoft/paris/blob/fa73d55/lib/models/relationship-type.enum.ts#L3)*
+*Defined in [models/relationship-type.enum.ts:3](https://github.com/Microsoft/paris/blob/d161fde/lib/models/relationship-type.enum.ts#L3)*
 
 ___
 <a id="onetoone"></a>
@@ -28,7 +28,7 @@ ___
 
 **OneToOne**: 
 
-*Defined in [models/relationship-type.enum.ts:2](https://github.com/Microsoft/paris/blob/fa73d55/lib/models/relationship-type.enum.ts#L2)*
+*Defined in [models/relationship-type.enum.ts:2](https://github.com/Microsoft/paris/blob/d161fde/lib/models/relationship-type.enum.ts#L2)*
 
 ___
 

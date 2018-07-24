@@ -34,7 +34,7 @@
 
 getallEntities(): `Array`<`T`>
 
-*Defined in [services/entities.service.base.ts:11](https://github.com/Microsoft/paris/blob/fa73d55/lib/services/entities.service.base.ts#L11)*
+*Defined in [services/entities.service.base.ts:11](https://github.com/Microsoft/paris/blob/d161fde/lib/services/entities.service.base.ts#L11)*
 
 **Returns:** `Array`<`T`>
 
@@ -48,7 +48,7 @@ ___
 
 ▸ **addEntity**(dataEntityType: *[DataEntityType](../interfaces/dataentitytype.md)*, entity: *`T`*): `T`
 
-*Defined in [services/entities.service.base.ts:23](https://github.com/Microsoft/paris/blob/fa73d55/lib/services/entities.service.base.ts#L23)*
+*Defined in [services/entities.service.base.ts:23](https://github.com/Microsoft/paris/blob/d161fde/lib/services/entities.service.base.ts#L23)*
 
 **Parameters:**
 
@@ -66,7 +66,7 @@ ___
 
 ▸ **getEntityByName**(entitySingularName: *`string`*): `T`
 
-*Defined in [services/entities.service.base.ts:19](https://github.com/Microsoft/paris/blob/fa73d55/lib/services/entities.service.base.ts#L19)*
+*Defined in [services/entities.service.base.ts:19](https://github.com/Microsoft/paris/blob/d161fde/lib/services/entities.service.base.ts#L19)*
 
 **Parameters:**
 
@@ -83,7 +83,7 @@ ___
 
 ▸ **getEntityByType**(dataEntityType: *[DataEntityType](../interfaces/dataentitytype.md)*): `T`
 
-*Defined in [services/entities.service.base.ts:15](https://github.com/Microsoft/paris/blob/fa73d55/lib/services/entities.service.base.ts#L15)*
+*Defined in [services/entities.service.base.ts:15](https://github.com/Microsoft/paris/blob/d161fde/lib/services/entities.service.base.ts#L15)*
 
 **Parameters:**
 

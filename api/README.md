@@ -164,7 +164,7 @@ paris.getItemById(TodoItem, 1).subscribe((todoItem:TodoItem) => {
 
 **ΤDataSetOptionsSort**: *`Array`<[DataQuerySortField](interfaces/dataquerysortfield.md)>*
 
-*Defined in [dataset/data-query-sort.ts:1](https://github.com/Microsoft/paris/blob/fa73d55/lib/dataset/data-query-sort.ts#L1)*
+*Defined in [dataset/data-query-sort.ts:1](https://github.com/Microsoft/paris/blob/d161fde/lib/dataset/data-query-sort.ts#L1)*
 
 ___
 <a id="entityconfigfunctionorvalue"></a>
@@ -174,7 +174,7 @@ ___
 **ΤEntityConfigFunctionOrValue**: * `function` &#124; `string`
 *
 
-*Defined in [entity/entity.config.ts:154](https://github.com/Microsoft/paris/blob/fa73d55/lib/entity/entity.config.ts#L154)*
+*Defined in [entity/entity.config.ts:154](https://github.com/Microsoft/paris/blob/d161fde/lib/entity/entity.config.ts#L154)*
 
 ___
 <a id="entityfieldconfigfunctionorvalue"></a>
@@ -184,7 +184,7 @@ ___
 **ΤEntityFieldConfigFunctionOrValue**: * `function` &#124; `string`
 *
 
-*Defined in [entity/entity-field.config.ts:141](https://github.com/Microsoft/paris/blob/fa73d55/lib/entity/entity-field.config.ts#L141)*
+*Defined in [entity/entity-field.config.ts:141](https://github.com/Microsoft/paris/blob/d161fde/lib/entity/entity-field.config.ts#L141)*
 
 ___
 <a id="entityfields"></a>
@@ -193,7 +193,7 @@ ___
 
 **ΤEntityFields**: *`Map`<`string`, [Field](interfaces/field.md)>*
 
-*Defined in [entity/entity-fields.ts:3](https://github.com/Microsoft/paris/blob/fa73d55/lib/entity/entity-fields.ts#L3)*
+*Defined in [entity/entity-fields.ts:3](https://github.com/Microsoft/paris/blob/d161fde/lib/entity/entity-fields.ts#L3)*
 
 ___
 <a id="entityid"></a>
@@ -203,7 +203,7 @@ ___
 **ΤEntityId**: * `string` &#124; `number`
 *
 
-*Defined in [models/entity-id.type.ts:1](https://github.com/Microsoft/paris/blob/fa73d55/lib/models/entity-id.type.ts#L1)*
+*Defined in [models/entity-id.type.ts:1](https://github.com/Microsoft/paris/blob/d161fde/lib/models/entity-id.type.ts#L1)*
 
 ___
 <a id="index"></a>
@@ -212,7 +212,7 @@ ___
 
 **ΤIndex**: *`object`*
 
-*Defined in [models/index.ts:1](https://github.com/Microsoft/paris/blob/fa73d55/lib/models/index.ts#L1)*
+*Defined in [models/index.ts:1](https://github.com/Microsoft/paris/blob/d161fde/lib/models/index.ts#L1)*
 
 #### Type declaration
 
@@ -225,7 +225,7 @@ ___
 
 **ΤModelPropertyValue**: *`object`*
 
-*Defined in [repository/readonly-repository.ts:565](https://github.com/Microsoft/paris/blob/fa73d55/lib/repository/readonly-repository.ts#L565)*
+*Defined in [repository/readonly-repository.ts:565](https://github.com/Microsoft/paris/blob/d161fde/lib/repository/readonly-repository.ts#L565)*
 
 #### Type declaration
 
@@ -239,7 +239,7 @@ ___
 **ΤRequestMethod**: * "GET" &#124; "POST" &#124; "PUT" &#124; "PATCH" &#124; "DELETE"
 *
 
-*Defined in [services/http.service.ts:6](https://github.com/Microsoft/paris/blob/fa73d55/lib/services/http.service.ts#L6)*
+*Defined in [services/http.service.ts:6](https://github.com/Microsoft/paris/blob/d161fde/lib/services/http.service.ts#L6)*
 
 ___
 <a id="urlparams"></a>
@@ -248,7 +248,7 @@ ___
 
 **ΤUrlParams**: *`object`*
 
-*Defined in [services/http.service.ts:108](https://github.com/Microsoft/paris/blob/fa73d55/lib/services/http.service.ts#L108)*
+*Defined in [services/http.service.ts:108](https://github.com/Microsoft/paris/blob/d161fde/lib/services/http.service.ts#L108)*
 
 #### Type declaration
 
@@ -264,7 +264,7 @@ ___
 
 **● DEFAULT_RELATIONSHIP_TYPES**: *[RelationshipType](enums/relationshiptype.md)[]* =  [RelationshipType.OneToMany, RelationshipType.OneToOne]
 
-*Defined in [repository/relationship-repository.ts:18](https://github.com/Microsoft/paris/blob/fa73d55/lib/repository/relationship-repository.ts#L18)*
+*Defined in [repository/relationship-repository.ts:18](https://github.com/Microsoft/paris/blob/d161fde/lib/repository/relationship-repository.ts#L18)*
 
 ___
 <a id="default_timeout"></a>
@@ -273,7 +273,7 @@ ___
 
 **● DEFAULT_TIMEOUT**: *`60000`* = 60000
 
-*Defined in [services/http.service.ts:7](https://github.com/Microsoft/paris/blob/fa73d55/lib/services/http.service.ts#L7)*
+*Defined in [services/http.service.ts:7](https://github.com/Microsoft/paris/blob/d161fde/lib/services/http.service.ts#L7)*
 
 ___
 <a id="default_value_id"></a>
@@ -282,7 +282,7 @@ ___
 
 **● DEFAULT_VALUE_ID**: *"__default"* = "__default"
 
-*Defined in [entity/entity-config.base.ts:10](https://github.com/Microsoft/paris/blob/fa73d55/lib/entity/entity-config.base.ts#L10)*
+*Defined in [entity/entity-config.base.ts:10](https://github.com/Microsoft/paris/blob/d161fde/lib/entity/entity-config.base.ts#L10)*
 
 ___
 <a id="field_data_self"></a>
@@ -291,7 +291,7 @@ ___
 
 **● FIELD_DATA_SELF**: *"__self"* = "__self"
 
-*Defined in [entity/entity-field.config.ts:140](https://github.com/Microsoft/paris/blob/fa73d55/lib/entity/entity-field.config.ts#L140)*
+*Defined in [entity/entity-field.config.ts:140](https://github.com/Microsoft/paris/blob/d161fde/lib/entity/entity-field.config.ts#L140)*
 
 ___
 <a id="entitiesservice"></a>
@@ -300,7 +300,7 @@ ___
 
 **● entitiesService**: *[EntitiesService](classes/entitiesservice.md)* =  new EntitiesService()
 
-*Defined in [services/entities.service.ts:6](https://github.com/Microsoft/paris/blob/fa73d55/lib/services/entities.service.ts#L6)*
+*Defined in [services/entities.service.ts:6](https://github.com/Microsoft/paris/blob/d161fde/lib/services/entities.service.ts#L6)*
 
 ___
 <a id="entityfieldsservice"></a>
@@ -309,7 +309,7 @@ ___
 
 **● entityFieldsService**: *[EntityFieldsService](classes/entityfieldsservice.md)* =  new EntityFieldsService
 
-*Defined in [services/entity-fields.service.ts:21](https://github.com/Microsoft/paris/blob/fa73d55/lib/services/entity-fields.service.ts#L21)*
+*Defined in [services/entity-fields.service.ts:21](https://github.com/Microsoft/paris/blob/d161fde/lib/services/entity-fields.service.ts#L21)*
 
 ___
 <a id="entityrelationshipsservice"></a>
@@ -318,7 +318,7 @@ ___
 
 **● entityRelationshipsService**: *[EntityRelationshipsService](classes/entityrelationshipsservice.md)* =  new EntityRelationshipsService
 
-*Defined in [services/entity-relationships.service.ts:32](https://github.com/Microsoft/paris/blob/fa73d55/lib/services/entity-relationships.service.ts#L32)*
+*Defined in [services/entity-relationships.service.ts:32](https://github.com/Microsoft/paris/blob/d161fde/lib/services/entity-relationships.service.ts#L32)*
 
 ___
 <a id="expect"></a>
@@ -327,7 +327,7 @@ ___
 
 **● expect**: *`ExpectStatic`* =  chai.expect
 
-*Defined in [services/paris.spec.ts:12](https://github.com/Microsoft/paris/blob/fa73d55/lib/services/paris.spec.ts#L12)*
+*Defined in [services/paris.spec.ts:12](https://github.com/Microsoft/paris/blob/d161fde/lib/services/paris.spec.ts#L12)*
 
 ___
 <a id="transformers"></a>
@@ -347,7 +347,7 @@ ___
 	}
 ]
 
-*Defined in [services/data-transformers.service.ts:1](https://github.com/Microsoft/paris/blob/fa73d55/lib/services/data-transformers.service.ts#L1)*
+*Defined in [services/data-transformers.service.ts:1](https://github.com/Microsoft/paris/blob/d161fde/lib/services/data-transformers.service.ts#L1)*
 
 ___
 <a id="transformersmap"></a>
@@ -356,7 +356,7 @@ ___
 
 **● transformersMap**: *`Map`<`Function`, [DataTransformer](interfaces/datatransformer.md)>* =  new Map
 
-*Defined in [services/data-transformers.service.ts:14](https://github.com/Microsoft/paris/blob/fa73d55/lib/services/data-transformers.service.ts#L14)*
+*Defined in [services/data-transformers.service.ts:14](https://github.com/Microsoft/paris/blob/d161fde/lib/services/data-transformers.service.ts#L14)*
 
 ___
 <a id="valueobjectsservice"></a>
@@ -365,7 +365,7 @@ ___
 
 **● valueObjectsService**: *[ValueObjectsService](classes/valueobjectsservice.md)* =  new ValueObjectsService
 
-*Defined in [services/value-objects.service.ts:6](https://github.com/Microsoft/paris/blob/fa73d55/lib/services/value-objects.service.ts#L6)*
+*Defined in [services/value-objects.service.ts:6](https://github.com/Microsoft/paris/blob/d161fde/lib/services/value-objects.service.ts#L6)*
 
 ___
 
@@ -377,7 +377,7 @@ ___
 
 ▸ **ApiCall**(config: *[ApiCallConfig](interfaces/apicallconfig.md)*): `(Anonymous function)`
 
-*Defined in [entity/api-call.decorator.ts:3](https://github.com/Microsoft/paris/blob/fa73d55/lib/entity/api-call.decorator.ts#L3)*
+*Defined in [entity/api-call.decorator.ts:3](https://github.com/Microsoft/paris/blob/d161fde/lib/entity/api-call.decorator.ts#L3)*
 
 **Parameters:**
 
@@ -394,7 +394,7 @@ ___
 
 ▸ **Entity**TEntity,TRawData,TId(config: *[EntityConfig](interfaces/entityconfig.md)<`TEntity`, `TRawData`>*): `(Anonymous function)`
 
-*Defined in [entity/entity.decorator.ts:8](https://github.com/Microsoft/paris/blob/fa73d55/lib/entity/entity.decorator.ts#L8)*
+*Defined in [entity/entity.decorator.ts:8](https://github.com/Microsoft/paris/blob/d161fde/lib/entity/entity.decorator.ts#L8)*
 
 **Type parameters:**
 
@@ -416,7 +416,7 @@ ___
 
 ▸ **EntityField**(fieldConfig?: *[FieldConfig](interfaces/fieldconfig.md)*): `PropertyDecorator`
 
-*Defined in [entity/entity-field.decorator.ts:12](https://github.com/Microsoft/paris/blob/fa73d55/lib/entity/entity-field.decorator.ts#L12)*
+*Defined in [entity/entity-field.decorator.ts:12](https://github.com/Microsoft/paris/blob/d161fde/lib/entity/entity-field.decorator.ts#L12)*
 
 All properties of models (Entity/ValueObject) that should be handled by Paris should be decorated with `EntityField`. When Paris creates an instance of a model, it maps the raw data arrived from backend to class properties, through EntityFields.
 
@@ -435,7 +435,7 @@ ___
 
 ▸ **EntityRelationship**(entityRelationshipConfig: *[EntityRelationshipConfig](interfaces/entityrelationshipconfig.md)*): `(Anonymous function)`
 
-*Defined in [entity/entity-relationship.decorator.ts:4](https://github.com/Microsoft/paris/blob/fa73d55/lib/entity/entity-relationship.decorator.ts#L4)*
+*Defined in [entity/entity-relationship.decorator.ts:4](https://github.com/Microsoft/paris/blob/d161fde/lib/entity/entity-relationship.decorator.ts#L4)*
 
 **Parameters:**
 
@@ -452,7 +452,7 @@ ___
 
 ▸ **ValueObject**(config: *[IEntityConfigBase](interfaces/ientityconfigbase.md)*): `(Anonymous function)`
 
-*Defined in [entity/value-object.decorator.ts:5](https://github.com/Microsoft/paris/blob/fa73d55/lib/entity/value-object.decorator.ts#L5)*
+*Defined in [entity/value-object.decorator.ts:5](https://github.com/Microsoft/paris/blob/d161fde/lib/entity/value-object.decorator.ts#L5)*
 
 **Parameters:**
 
@@ -469,7 +469,7 @@ ___
 
 ▸ **modelArray**T,R(data: *`Array`<`any`>*, entityConstructor: *[DataEntityConstructor](interfaces/dataentityconstructor.md)<`T`>*, paris: *[Paris](classes/paris.md)*, dataOptions?: *[DataOptions](interfaces/dataoptions.md)*, query?: *[DataQuery](interfaces/dataquery.md)*): `Observable`<`Array`<`T`>>
 
-*Defined in [repository/data-to-model.ts:35](https://github.com/Microsoft/paris/blob/fa73d55/lib/repository/data-to-model.ts#L35)*
+*Defined in [repository/data-to-model.ts:35](https://github.com/Microsoft/paris/blob/d161fde/lib/repository/data-to-model.ts#L35)*
 
 **Type parameters:**
 
@@ -494,7 +494,7 @@ ___
 
 ▸ **modelItem**T,R(entityConstructor: *[DataEntityConstructor](interfaces/dataentityconstructor.md)<`T`>*, data: *`R`*, paris: *[Paris](classes/paris.md)*, dataOptions?: *[DataOptions](interfaces/dataoptions.md)*, query?: *[DataQuery](interfaces/dataquery.md)*): `Observable`<`T`>
 
-*Defined in [repository/data-to-model.ts:51](https://github.com/Microsoft/paris/blob/fa73d55/lib/repository/data-to-model.ts#L51)*
+*Defined in [repository/data-to-model.ts:51](https://github.com/Microsoft/paris/blob/d161fde/lib/repository/data-to-model.ts#L51)*
 
 **Type parameters:**
 
@@ -519,7 +519,7 @@ ___
 
 ▸ **queryToHttpOptions**(query?: *[DataQuery](interfaces/dataquery.md)*): [HttpOptions](interfaces/httpoptions.md)
 
-*Defined in [dataset/query-to-http.ts:5](https://github.com/Microsoft/paris/blob/fa73d55/lib/dataset/query-to-http.ts#L5)*
+*Defined in [dataset/query-to-http.ts:5](https://github.com/Microsoft/paris/blob/d161fde/lib/dataset/query-to-http.ts#L5)*
 
 **Parameters:**
 
@@ -536,7 +536,7 @@ ___
 
 ▸ **rawDataToDataSet**T,R(rawDataSet: *`any`*, entityConstructor: *[DataEntityConstructor](interfaces/dataentityconstructor.md)<`T`>*, allItemsProperty: *`string`*, paris: *[Paris](classes/paris.md)*, dataOptions?: *[DataOptions](interfaces/dataoptions.md)*, query?: *[DataQuery](interfaces/dataquery.md)*): `Observable`<[DataSet](interfaces/dataset.md)<`T`>>
 
-*Defined in [repository/data-to-model.ts:11](https://github.com/Microsoft/paris/blob/fa73d55/lib/repository/data-to-model.ts#L11)*
+*Defined in [repository/data-to-model.ts:11](https://github.com/Microsoft/paris/blob/d161fde/lib/repository/data-to-model.ts#L11)*
 
 **Type parameters:**
 
@@ -565,7 +565,7 @@ ___
 
 **defaultConfig**: *`object`*
 
-*Defined in [config/paris-config.ts:11](https://github.com/Microsoft/paris/blob/fa73d55/lib/config/paris-config.ts#L11)*
+*Defined in [config/paris-config.ts:11](https://github.com/Microsoft/paris/blob/d161fde/lib/config/paris-config.ts#L11)*
 
 <a id="defaultconfig.allitemsproperty"></a>
 
@@ -573,7 +573,7 @@ ___
 
 **● allItemsProperty**: *`string`* = "items"
 
-*Defined in [config/paris-config.ts:12](https://github.com/Microsoft/paris/blob/fa73d55/lib/config/paris-config.ts#L12)*
+*Defined in [config/paris-config.ts:12](https://github.com/Microsoft/paris/blob/d161fde/lib/config/paris-config.ts#L12)*
 
 ___
 <a id="defaultconfig.entityidproperty"></a>
@@ -582,7 +582,7 @@ ___
 
 **● entityIdProperty**: *`string`* = "id"
 
-*Defined in [config/paris-config.ts:13](https://github.com/Microsoft/paris/blob/fa73d55/lib/config/paris-config.ts#L13)*
+*Defined in [config/paris-config.ts:13](https://github.com/Microsoft/paris/blob/d161fde/lib/config/paris-config.ts#L13)*
 
 ___
 
@@ -593,7 +593,7 @@ ___
 
 **defaultDataOptions**: *`object`*
 
-*Defined in [dataset/data.options.ts:18](https://github.com/Microsoft/paris/blob/fa73d55/lib/dataset/data.options.ts#L18)*
+*Defined in [dataset/data.options.ts:18](https://github.com/Microsoft/paris/blob/d161fde/lib/dataset/data.options.ts#L18)*
 
 <a id="defaultdataoptions.allowcache"></a>
 
@@ -601,7 +601,7 @@ ___
 
 **● allowCache**: *`true`* = true
 
-*Defined in [dataset/data.options.ts:19](https://github.com/Microsoft/paris/blob/fa73d55/lib/dataset/data.options.ts#L19)*
+*Defined in [dataset/data.options.ts:19](https://github.com/Microsoft/paris/blob/d161fde/lib/dataset/data.options.ts#L19)*
 
 ___
 <a id="defaultdataoptions.availability"></a>
@@ -610,7 +610,7 @@ ___
 
 **● availability**: *[deep](enums/dataavailability.md#deep)* =  DataAvailability.deep
 
-*Defined in [dataset/data.options.ts:20](https://github.com/Microsoft/paris/blob/fa73d55/lib/dataset/data.options.ts#L20)*
+*Defined in [dataset/data.options.ts:20](https://github.com/Microsoft/paris/blob/d161fde/lib/dataset/data.options.ts#L20)*
 
 ___
 

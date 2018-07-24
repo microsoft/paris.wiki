@@ -26,7 +26,7 @@
 
 **● getter**: *`function`*
 
-*Defined in [services/cache.ts:166](https://github.com/Microsoft/paris/blob/fa73d55/lib/services/cache.ts#L166)*
+*Defined in [services/cache.ts:166](https://github.com/Microsoft/paris/blob/d161fde/lib/services/cache.ts#L166)*
 
 #### Type declaration
 ▸(_: *`any`*): `Observable`<`T`>
@@ -46,7 +46,7 @@ ___
 
 **● max**: *`number`*
 
-*Defined in [services/cache.ts:164](https://github.com/Microsoft/paris/blob/fa73d55/lib/services/cache.ts#L164)*
+*Defined in [services/cache.ts:164](https://github.com/Microsoft/paris/blob/d161fde/lib/services/cache.ts#L164)*
 
 ___
 <a id="time"></a>
@@ -56,7 +56,7 @@ ___
 **● time**: * `function` &#124; `number`
 *
 
-*Defined in [services/cache.ts:165](https://github.com/Microsoft/paris/blob/fa73d55/lib/services/cache.ts#L165)*
+*Defined in [services/cache.ts:165](https://github.com/Microsoft/paris/blob/d161fde/lib/services/cache.ts#L165)*
 
 ___
 

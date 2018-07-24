@@ -53,7 +53,7 @@
 
 ⊕ **new EntityConfigBase**(config: *[IEntityConfigBase](../interfaces/ientityconfigbase.md)<`TEntity`, `TRawData`>*, entityConstructor: *[DataEntityConstructor](../interfaces/dataentityconstructor.md)<`TEntity`>*): [EntityConfigBase](entityconfigbase.md)
 
-*Defined in [entity/entity-config.base.ts:42](https://github.com/Microsoft/paris/blob/fa73d55/lib/entity/entity-config.base.ts#L42)*
+*Defined in [entity/entity-config.base.ts:42](https://github.com/Microsoft/paris/blob/d161fde/lib/entity/entity-config.base.ts#L42)*
 
 **Parameters:**
 
@@ -76,7 +76,7 @@ ___
 
 *Implementation of [IEntityConfigBase](../interfaces/ientityconfigbase.md).[entityConstructor](../interfaces/ientityconfigbase.md#entityconstructor)*
 
-*Defined in [entity/entity-config.base.ts:44](https://github.com/Microsoft/paris/blob/fa73d55/lib/entity/entity-config.base.ts#L44)*
+*Defined in [entity/entity-config.base.ts:44](https://github.com/Microsoft/paris/blob/d161fde/lib/entity/entity-config.base.ts#L44)*
 
 ___
 <a id="fields"></a>
@@ -87,7 +87,7 @@ ___
 
 *Implementation of [IEntityConfigBase](../interfaces/ientityconfigbase.md).[fields](../interfaces/ientityconfigbase.md#fields)*
 
-*Defined in [entity/entity-config.base.ts:15](https://github.com/Microsoft/paris/blob/fa73d55/lib/entity/entity-config.base.ts#L15)*
+*Defined in [entity/entity-config.base.ts:15](https://github.com/Microsoft/paris/blob/d161fde/lib/entity/entity-config.base.ts#L15)*
 
 ___
 <a id="idproperty"></a>
@@ -98,7 +98,7 @@ ___
 
 *Implementation of [IEntityConfigBase](../interfaces/ientityconfigbase.md).[idProperty](../interfaces/ientityconfigbase.md#idproperty)*
 
-*Defined in [entity/entity-config.base.ts:16](https://github.com/Microsoft/paris/blob/fa73d55/lib/entity/entity-config.base.ts#L16)*
+*Defined in [entity/entity-config.base.ts:16](https://github.com/Microsoft/paris/blob/d161fde/lib/entity/entity-config.base.ts#L16)*
 
 ___
 <a id="pluralname"></a>
@@ -109,7 +109,7 @@ ___
 
 *Implementation of [IEntityConfigBase](../interfaces/ientityconfigbase.md).[pluralName](../interfaces/ientityconfigbase.md#pluralname)*
 
-*Defined in [entity/entity-config.base.ts:14](https://github.com/Microsoft/paris/blob/fa73d55/lib/entity/entity-config.base.ts#L14)*
+*Defined in [entity/entity-config.base.ts:14](https://github.com/Microsoft/paris/blob/d161fde/lib/entity/entity-config.base.ts#L14)*
 
 ___
 <a id="readonly"></a>
@@ -120,7 +120,7 @@ ___
 
 *Implementation of [IEntityConfigBase](../interfaces/ientityconfigbase.md).[readonly](../interfaces/ientityconfigbase.md#readonly)*
 
-*Defined in [entity/entity-config.base.ts:17](https://github.com/Microsoft/paris/blob/fa73d55/lib/entity/entity-config.base.ts#L17)*
+*Defined in [entity/entity-config.base.ts:17](https://github.com/Microsoft/paris/blob/d161fde/lib/entity/entity-config.base.ts#L17)*
 
 ___
 <a id="serializeitem"></a>
@@ -131,7 +131,7 @@ ___
 
 *Implementation of [IEntityConfigBase](../interfaces/ientityconfigbase.md).[serializeItem](../interfaces/ientityconfigbase.md#serializeitem)*
 
-*Defined in [entity/entity-config.base.ts:18](https://github.com/Microsoft/paris/blob/fa73d55/lib/entity/entity-config.base.ts#L18)*
+*Defined in [entity/entity-config.base.ts:18](https://github.com/Microsoft/paris/blob/d161fde/lib/entity/entity-config.base.ts#L18)*
 
 #### Type declaration
 ▸(item: *`TEntity`*, serializedItem?: *`any`*, entity?: *[IEntityConfigBase](../interfaces/ientityconfigbase.md)<`TEntity`, `TRawData`>*, config?: *[ParisConfig](../interfaces/parisconfig.md)*, serializationData?: *`any`*): `any`
@@ -157,7 +157,7 @@ ___
 
 *Implementation of [IEntityConfigBase](../interfaces/ientityconfigbase.md).[singularName](../interfaces/ientityconfigbase.md#singularname)*
 
-*Defined in [entity/entity-config.base.ts:13](https://github.com/Microsoft/paris/blob/fa73d55/lib/entity/entity-config.base.ts#L13)*
+*Defined in [entity/entity-config.base.ts:13](https://github.com/Microsoft/paris/blob/d161fde/lib/entity/entity-config.base.ts#L13)*
 
 ___
 <a id="values"></a>
@@ -168,7 +168,7 @@ ___
 
 *Implementation of [IEntityConfigBase](../interfaces/ientityconfigbase.md).[values](../interfaces/ientityconfigbase.md#values)*
 
-*Defined in [entity/entity-config.base.ts:24](https://github.com/Microsoft/paris/blob/fa73d55/lib/entity/entity-config.base.ts#L24)*
+*Defined in [entity/entity-config.base.ts:24](https://github.com/Microsoft/paris/blob/d161fde/lib/entity/entity-config.base.ts#L24)*
 
 ___
 
@@ -180,7 +180,7 @@ ___
 
 getfieldsArray(): `Array`<[Field](../interfaces/field.md)>
 
-*Defined in [entity/entity-config.base.ts:20](https://github.com/Microsoft/paris/blob/fa73d55/lib/entity/entity-config.base.ts#L20)*
+*Defined in [entity/entity-config.base.ts:20](https://github.com/Microsoft/paris/blob/d161fde/lib/entity/entity-config.base.ts#L20)*
 
 **Returns:** `Array`<[Field](../interfaces/field.md)>
 
@@ -194,7 +194,7 @@ ___
 
 ▸ **getDefaultValue**(): `TEntity`
 
-*Defined in [entity/entity-config.base.ts:62](https://github.com/Microsoft/paris/blob/fa73d55/lib/entity/entity-config.base.ts#L62)*
+*Defined in [entity/entity-config.base.ts:62](https://github.com/Microsoft/paris/blob/d161fde/lib/entity/entity-config.base.ts#L62)*
 
 **Returns:** `TEntity`
 
@@ -205,7 +205,7 @@ ___
 
 ▸ **getValueById**(valueId: *[EntityId](../#entityid)*): `TEntity`
 
-*Defined in [entity/entity-config.base.ts:58](https://github.com/Microsoft/paris/blob/fa73d55/lib/entity/entity-config.base.ts#L58)*
+*Defined in [entity/entity-config.base.ts:58](https://github.com/Microsoft/paris/blob/d161fde/lib/entity/entity-config.base.ts#L58)*
 
 **Parameters:**
 
@@ -222,7 +222,7 @@ ___
 
 ▸ **hasValue**(valueId: *[EntityId](../#entityid)*): `boolean`
 
-*Defined in [entity/entity-config.base.ts:66](https://github.com/Microsoft/paris/blob/fa73d55/lib/entity/entity-config.base.ts#L66)*
+*Defined in [entity/entity-config.base.ts:66](https://github.com/Microsoft/paris/blob/d161fde/lib/entity/entity-config.base.ts#L66)*
 
 **Parameters:**
 
@@ -239,7 +239,7 @@ ___
 
 ▸ **supportsGetMethod**(getMethod: *[EntityGetMethod](../enums/entitygetmethod.md)*): `boolean`
 
-*Defined in [entity/entity-config.base.ts:70](https://github.com/Microsoft/paris/blob/fa73d55/lib/entity/entity-config.base.ts#L70)*
+*Defined in [entity/entity-config.base.ts:70](https://github.com/Microsoft/paris/blob/d161fde/lib/entity/entity-config.base.ts#L70)*
 
 **Parameters:**
 

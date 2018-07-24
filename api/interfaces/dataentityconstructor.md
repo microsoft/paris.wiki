@@ -36,7 +36,7 @@
 
 *Overrides [DataEntityType](dataentitytype.md).[constructor](dataentitytype.md#constructor)*
 
-*Defined in [entity/data-entity.base.ts:6](https://github.com/Microsoft/paris/blob/fa73d55/lib/entity/data-entity.base.ts#L6)*
+*Defined in [entity/data-entity.base.ts:6](https://github.com/Microsoft/paris/blob/d161fde/lib/entity/data-entity.base.ts#L6)*
 
 **Parameters:**
 
@@ -59,7 +59,7 @@ ___
 
 *Inherited from [DataEntityType](dataentitytype.md).[entityConfig](dataentitytype.md#entityconfig)*
 
-*Defined in [entity/data-entity.base.ts:14](https://github.com/Microsoft/paris/blob/fa73d55/lib/entity/data-entity.base.ts#L14)*
+*Defined in [entity/data-entity.base.ts:14](https://github.com/Microsoft/paris/blob/d161fde/lib/entity/data-entity.base.ts#L14)*
 
 ___
 <a id="pluralname"></a>
@@ -70,7 +70,7 @@ ___
 
 *Inherited from [DataEntityType](dataentitytype.md).[pluralName](dataentitytype.md#pluralname)*
 
-*Defined in [entity/data-entity.base.ts:13](https://github.com/Microsoft/paris/blob/fa73d55/lib/entity/data-entity.base.ts#L13)*
+*Defined in [entity/data-entity.base.ts:13](https://github.com/Microsoft/paris/blob/d161fde/lib/entity/data-entity.base.ts#L13)*
 
 ___
 <a id="singularname"></a>
@@ -81,7 +81,7 @@ ___
 
 *Inherited from [DataEntityType](dataentitytype.md).[singularName](dataentitytype.md#singularname)*
 
-*Defined in [entity/data-entity.base.ts:12](https://github.com/Microsoft/paris/blob/fa73d55/lib/entity/data-entity.base.ts#L12)*
+*Defined in [entity/data-entity.base.ts:12](https://github.com/Microsoft/paris/blob/d161fde/lib/entity/data-entity.base.ts#L12)*
 
 ___
 <a id="valueobjectconfig"></a>
@@ -92,7 +92,7 @@ ___
 
 *Inherited from [DataEntityType](dataentitytype.md).[valueObjectConfig](dataentitytype.md#valueobjectconfig)*
 
-*Defined in [entity/data-entity.base.ts:15](https://github.com/Microsoft/paris/blob/fa73d55/lib/entity/data-entity.base.ts#L15)*
+*Defined in [entity/data-entity.base.ts:15](https://github.com/Microsoft/paris/blob/d161fde/lib/entity/data-entity.base.ts#L15)*
 
 ___
 

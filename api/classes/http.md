@@ -30,7 +30,7 @@
 
 ▸ **addParamsToUrl**(url: *`string`*, params?: *[UrlParams](../#urlparams)*, separateArrayParams?: *`boolean`*): `string`
 
-*Defined in [services/http.service.ts:77](https://github.com/Microsoft/paris/blob/fa73d55/lib/services/http.service.ts#L77)*
+*Defined in [services/http.service.ts:77](https://github.com/Microsoft/paris/blob/d161fde/lib/services/http.service.ts#L77)*
 
 **Parameters:**
 
@@ -49,7 +49,7 @@ ___
 
 ▸ **delete**(url: *`string`*, options?: *[HttpOptions](../interfaces/httpoptions.md)*, httpConfig?: *`AjaxRequest`*): `Observable`<`any`>
 
-*Defined in [services/http.service.ts:22](https://github.com/Microsoft/paris/blob/fa73d55/lib/services/http.service.ts#L22)*
+*Defined in [services/http.service.ts:22](https://github.com/Microsoft/paris/blob/d161fde/lib/services/http.service.ts#L22)*
 
 **Parameters:**
 
@@ -68,7 +68,7 @@ ___
 
 ▸ **get**(url: *`string`*, options?: *[HttpOptions](../interfaces/httpoptions.md)*, httpConfig?: *`AjaxRequest`*): `Observable`<`any`>
 
-*Defined in [services/http.service.ts:10](https://github.com/Microsoft/paris/blob/fa73d55/lib/services/http.service.ts#L10)*
+*Defined in [services/http.service.ts:10](https://github.com/Microsoft/paris/blob/d161fde/lib/services/http.service.ts#L10)*
 
 **Parameters:**
 
@@ -87,7 +87,7 @@ ___
 
 ▸ **getParamsQuery**(params: *[UrlParams](../#urlparams)*, separateArrayParams?: *`boolean`*): `string`
 
-*Defined in [services/http.service.ts:84](https://github.com/Microsoft/paris/blob/fa73d55/lib/services/http.service.ts#L84)*
+*Defined in [services/http.service.ts:84](https://github.com/Microsoft/paris/blob/d161fde/lib/services/http.service.ts#L84)*
 
 **Parameters:**
 
@@ -105,7 +105,7 @@ ___
 
 ▸ **httpOptionsToRequestInit**(options?: *[HttpOptions](../interfaces/httpoptions.md)*, httpConfig?: *`AjaxRequest`*): `AjaxRequest`
 
-*Defined in [services/http.service.ts:65](https://github.com/Microsoft/paris/blob/fa73d55/lib/services/http.service.ts#L65)*
+*Defined in [services/http.service.ts:65](https://github.com/Microsoft/paris/blob/d161fde/lib/services/http.service.ts#L65)*
 
 **Parameters:**
 
@@ -123,7 +123,7 @@ ___
 
 ▸ **patch**(url: *`string`*, options?: *[HttpOptions](../interfaces/httpoptions.md)*, httpConfig?: *`AjaxRequest`*): `Observable`<`any`>
 
-*Defined in [services/http.service.ts:26](https://github.com/Microsoft/paris/blob/fa73d55/lib/services/http.service.ts#L26)*
+*Defined in [services/http.service.ts:26](https://github.com/Microsoft/paris/blob/d161fde/lib/services/http.service.ts#L26)*
 
 **Parameters:**
 
@@ -142,7 +142,7 @@ ___
 
 ▸ **post**(url: *`string`*, options?: *[HttpOptions](../interfaces/httpoptions.md)*, httpConfig?: *`AjaxRequest`*): `Observable`<`any`>
 
-*Defined in [services/http.service.ts:14](https://github.com/Microsoft/paris/blob/fa73d55/lib/services/http.service.ts#L14)*
+*Defined in [services/http.service.ts:14](https://github.com/Microsoft/paris/blob/d161fde/lib/services/http.service.ts#L14)*
 
 **Parameters:**
 
@@ -161,7 +161,7 @@ ___
 
 ▸ **put**(url: *`string`*, options?: *[HttpOptions](../interfaces/httpoptions.md)*, httpConfig?: *`AjaxRequest`*): `Observable`<`any`>
 
-*Defined in [services/http.service.ts:18](https://github.com/Microsoft/paris/blob/fa73d55/lib/services/http.service.ts#L18)*
+*Defined in [services/http.service.ts:18](https://github.com/Microsoft/paris/blob/d161fde/lib/services/http.service.ts#L18)*
 
 **Parameters:**
 
@@ -180,7 +180,7 @@ ___
 
 ▸ **request**T(method: *[RequestMethod](../#requestmethod)*, url: *`string`*, options?: *[HttpOptions](../interfaces/httpoptions.md)*, httpConfig?: *`AjaxRequest`*): `Observable`<`any`>
 
-*Defined in [services/http.service.ts:30](https://github.com/Microsoft/paris/blob/fa73d55/lib/services/http.service.ts#L30)*
+*Defined in [services/http.service.ts:30](https://github.com/Microsoft/paris/blob/d161fde/lib/services/http.service.ts#L30)*
 
 **Type parameters:**
 

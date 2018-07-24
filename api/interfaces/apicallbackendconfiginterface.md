@@ -34,7 +34,7 @@
 
 **● baseUrl**: *[EntityConfigFunctionOrValue](../#entityconfigfunctionorvalue)*
 
-*Defined in [models/api-call-backend-config.interface.ts:9](https://github.com/Microsoft/paris/blob/fa73d55/lib/models/api-call-backend-config.interface.ts#L9)*
+*Defined in [models/api-call-backend-config.interface.ts:9](https://github.com/Microsoft/paris/blob/d161fde/lib/models/api-call-backend-config.interface.ts#L9)*
 
 ___
 <a id="cache"></a>
@@ -44,7 +44,7 @@ ___
 **● cache**: * `boolean` &#124; [DataCacheSettings](datacachesettings.md)<`T`>
 *
 
-*Defined in [models/api-call-backend-config.interface.ts:8](https://github.com/Microsoft/paris/blob/fa73d55/lib/models/api-call-backend-config.interface.ts#L8)*
+*Defined in [models/api-call-backend-config.interface.ts:8](https://github.com/Microsoft/paris/blob/d161fde/lib/models/api-call-backend-config.interface.ts#L8)*
 
 ___
 <a id="endpoint"></a>
@@ -53,7 +53,7 @@ ___
 
 **● endpoint**: *[EntityConfigFunctionOrValue](../#entityconfigfunctionorvalue)*
 
-*Defined in [models/api-call-backend-config.interface.ts:7](https://github.com/Microsoft/paris/blob/fa73d55/lib/models/api-call-backend-config.interface.ts#L7)*
+*Defined in [models/api-call-backend-config.interface.ts:7](https://github.com/Microsoft/paris/blob/d161fde/lib/models/api-call-backend-config.interface.ts#L7)*
 
 ___
 <a id="fixeddata"></a>
@@ -62,7 +62,7 @@ ___
 
 **● fixedData**: *`object`*
 
-*Defined in [models/api-call-backend-config.interface.ts:10](https://github.com/Microsoft/paris/blob/fa73d55/lib/models/api-call-backend-config.interface.ts#L10)*
+*Defined in [models/api-call-backend-config.interface.ts:10](https://github.com/Microsoft/paris/blob/d161fde/lib/models/api-call-backend-config.interface.ts#L10)*
 
 #### Type declaration
 
@@ -75,7 +75,7 @@ ___
 
 **● parseData**: *`function`*
 
-*Defined in [models/api-call-backend-config.interface.ts:12](https://github.com/Microsoft/paris/blob/fa73d55/lib/models/api-call-backend-config.interface.ts#L12)*
+*Defined in [models/api-call-backend-config.interface.ts:12](https://github.com/Microsoft/paris/blob/d161fde/lib/models/api-call-backend-config.interface.ts#L12)*
 
 #### Type declaration
 ▸(data: *`TRawData`*, config?: *[ParisConfig](parisconfig.md)*, query?: *[DataQuery](dataquery.md)*): `T`
@@ -97,7 +97,7 @@ ___
 
 **● separateArrayParams**: *`boolean`*
 
-*Defined in [models/api-call-backend-config.interface.ts:11](https://github.com/Microsoft/paris/blob/fa73d55/lib/models/api-call-backend-config.interface.ts#L11)*
+*Defined in [models/api-call-backend-config.interface.ts:11](https://github.com/Microsoft/paris/blob/d161fde/lib/models/api-call-backend-config.interface.ts#L11)*
 
 ___
 

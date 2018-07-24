@@ -19,7 +19,7 @@
 
 **DataParseError**: 
 
-*Defined in [events/entity-error.event.ts:10](https://github.com/Microsoft/paris/blob/fa73d55/lib/events/entity-error.event.ts#L10)*
+*Defined in [events/entity-error.event.ts:10](https://github.com/Microsoft/paris/blob/d161fde/lib/events/entity-error.event.ts#L10)*
 
 ___
 <a id="httperror"></a>
@@ -28,7 +28,7 @@ ___
 
 **HttpError**: 
 
-*Defined in [events/entity-error.event.ts:9](https://github.com/Microsoft/paris/blob/fa73d55/lib/events/entity-error.event.ts#L9)*
+*Defined in [events/entity-error.event.ts:9](https://github.com/Microsoft/paris/blob/d161fde/lib/events/entity-error.event.ts#L9)*
 
 ___
 

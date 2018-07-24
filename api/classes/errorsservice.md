@@ -22,7 +22,7 @@
 
 ▸ **warn**(...items: *`Array`<`any`>*): `void`
 
-*Defined in [services/errors.service.ts:2](https://github.com/Microsoft/paris/blob/fa73d55/lib/services/errors.service.ts#L2)*
+*Defined in [services/errors.service.ts:2](https://github.com/Microsoft/paris/blob/d161fde/lib/services/errors.service.ts#L2)*
 
 **Parameters:**
 

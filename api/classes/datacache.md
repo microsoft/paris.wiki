@@ -38,7 +38,7 @@
 
 ⊕ **new DataCache**(settings?: *[DataCacheSettings](../interfaces/datacachesettings.md)<`T`>*): [DataCache](datacache.md)
 
-*Defined in [services/cache.ts:12](https://github.com/Microsoft/paris/blob/fa73d55/lib/services/cache.ts#L12)*
+*Defined in [services/cache.ts:12](https://github.com/Microsoft/paris/blob/d161fde/lib/services/cache.ts#L12)*
 
 **Parameters:**
 
@@ -58,7 +58,7 @@ ___
 
 **● getter**: *`function`*
 
-*Defined in [services/cache.ts:7](https://github.com/Microsoft/paris/blob/fa73d55/lib/services/cache.ts#L7)*
+*Defined in [services/cache.ts:7](https://github.com/Microsoft/paris/blob/d161fde/lib/services/cache.ts#L7)*
 
 #### Type declaration
 ▸(_: *`any`*, params?: *`object`*):  `Promise`<`T`> &#124; `Observable`<`T`>
@@ -79,7 +79,7 @@ ___
 
 **● obj**: *`number`*
 
-*Defined in [services/cache.ts:6](https://github.com/Microsoft/paris/blob/fa73d55/lib/services/cache.ts#L6)*
+*Defined in [services/cache.ts:6](https://github.com/Microsoft/paris/blob/d161fde/lib/services/cache.ts#L6)*
 
 ___
 <a id="time"></a>
@@ -89,7 +89,7 @@ ___
 **● time**: * `function` &#124; `number`
 *
 
-*Defined in [services/cache.ts:5](https://github.com/Microsoft/paris/blob/fa73d55/lib/services/cache.ts#L5)*
+*Defined in [services/cache.ts:5](https://github.com/Microsoft/paris/blob/d161fde/lib/services/cache.ts#L5)*
 
 ___
 
@@ -101,7 +101,7 @@ ___
 
 ▸ **add**(key: *`any`*, value: *`T`*): [DataCache](datacache.md)<`T`>
 
-*Defined in [services/cache.ts:80](https://github.com/Microsoft/paris/blob/fa73d55/lib/services/cache.ts#L80)*
+*Defined in [services/cache.ts:80](https://github.com/Microsoft/paris/blob/d161fde/lib/services/cache.ts#L80)*
 
 Adds an item to the Cached collection. If DataCache.time was specified, the item will expire after this time (in milliseconds), and will be deleted.
 
@@ -121,7 +121,7 @@ ___
 
 ▸ **clear**(): `void`
 
-*Defined in [services/cache.ts:146](https://github.com/Microsoft/paris/blob/fa73d55/lib/services/cache.ts#L146)*
+*Defined in [services/cache.ts:146](https://github.com/Microsoft/paris/blob/d161fde/lib/services/cache.ts#L146)*
 
 Removes all cached items
 
@@ -134,7 +134,7 @@ ___
 
 ▸ **clearGetters**(): `void`
 
-*Defined in [services/cache.ts:150](https://github.com/Microsoft/paris/blob/fa73d55/lib/services/cache.ts#L150)*
+*Defined in [services/cache.ts:150](https://github.com/Microsoft/paris/blob/d161fde/lib/services/cache.ts#L150)*
 
 **Returns:** `void`
 
@@ -145,7 +145,7 @@ ___
 
 ▸ **get**(key: *`any`*, params?: *`object`*, getter?: *`function`*): `Observable`<`T`>
 
-*Defined in [services/cache.ts:37](https://github.com/Microsoft/paris/blob/fa73d55/lib/services/cache.ts#L37)*
+*Defined in [services/cache.ts:37](https://github.com/Microsoft/paris/blob/d161fde/lib/services/cache.ts#L37)*
 
 Gets a value from the cache collection. If getter is specified, uses it to get the data.
 
@@ -166,7 +166,7 @@ ___
 
 ▸ **remove**(key: *`any`*): `T`
 
-*Defined in [services/cache.ts:116](https://github.com/Microsoft/paris/blob/fa73d55/lib/services/cache.ts#L116)*
+*Defined in [services/cache.ts:116](https://github.com/Microsoft/paris/blob/d161fde/lib/services/cache.ts#L116)*
 
 Removes an item from the cache collection.
 

@@ -45,7 +45,7 @@
 
 **● entityConstructor**: *[DataEntityConstructor](dataentityconstructor.md)<`TEntity`>*
 
-*Defined in [entity/entity-config.base.ts:86](https://github.com/Microsoft/paris/blob/fa73d55/lib/entity/entity-config.base.ts#L86)*
+*Defined in [entity/entity-config.base.ts:86](https://github.com/Microsoft/paris/blob/d161fde/lib/entity/entity-config.base.ts#L86)*
 
 ___
 <a id="fields"></a>
@@ -54,7 +54,7 @@ ___
 
 **● fields**: *[EntityFields](../#entityfields)*
 
-*Defined in [entity/entity-config.base.ts:78](https://github.com/Microsoft/paris/blob/fa73d55/lib/entity/entity-config.base.ts#L78)*
+*Defined in [entity/entity-config.base.ts:78](https://github.com/Microsoft/paris/blob/d161fde/lib/entity/entity-config.base.ts#L78)*
 
 ___
 <a id="fieldsarray"></a>
@@ -63,7 +63,7 @@ ___
 
 **● fieldsArray**: *`Array`<[Field](field.md)>*
 
-*Defined in [entity/entity-config.base.ts:82](https://github.com/Microsoft/paris/blob/fa73d55/lib/entity/entity-config.base.ts#L82)*
+*Defined in [entity/entity-config.base.ts:82](https://github.com/Microsoft/paris/blob/d161fde/lib/entity/entity-config.base.ts#L82)*
 
 ___
 <a id="getdefaultvalue"></a>
@@ -72,7 +72,7 @@ ___
 
 **● getDefaultValue**: *`function`*
 
-*Defined in [entity/entity-config.base.ts:84](https://github.com/Microsoft/paris/blob/fa73d55/lib/entity/entity-config.base.ts#L84)*
+*Defined in [entity/entity-config.base.ts:84](https://github.com/Microsoft/paris/blob/d161fde/lib/entity/entity-config.base.ts#L84)*
 
 #### Type declaration
 ▸(): `TEntity`
@@ -86,7 +86,7 @@ ___
 
 **● getValueById**: *`function`*
 
-*Defined in [entity/entity-config.base.ts:85](https://github.com/Microsoft/paris/blob/fa73d55/lib/entity/entity-config.base.ts#L85)*
+*Defined in [entity/entity-config.base.ts:85](https://github.com/Microsoft/paris/blob/d161fde/lib/entity/entity-config.base.ts#L85)*
 
 #### Type declaration
 ▸(valueId: *[EntityId](../#entityid)*): `TEntity`
@@ -106,7 +106,7 @@ ___
 
 **● hasValue**: *`function`*
 
-*Defined in [entity/entity-config.base.ts:83](https://github.com/Microsoft/paris/blob/fa73d55/lib/entity/entity-config.base.ts#L83)*
+*Defined in [entity/entity-config.base.ts:83](https://github.com/Microsoft/paris/blob/d161fde/lib/entity/entity-config.base.ts#L83)*
 
 #### Type declaration
 ▸(valueId: *[EntityId](../#entityid)*): `boolean`
@@ -126,7 +126,7 @@ ___
 
 **● idProperty**: *`string`*
 
-*Defined in [entity/entity-config.base.ts:79](https://github.com/Microsoft/paris/blob/fa73d55/lib/entity/entity-config.base.ts#L79)*
+*Defined in [entity/entity-config.base.ts:79](https://github.com/Microsoft/paris/blob/d161fde/lib/entity/entity-config.base.ts#L79)*
 
 ___
 <a id="parsesaveitemsquery"></a>
@@ -135,7 +135,7 @@ ___
 
 **● parseSaveItemsQuery**: *`function`*
 
-*Defined in [entity/entity-config.base.ts:89](https://github.com/Microsoft/paris/blob/fa73d55/lib/entity/entity-config.base.ts#L89)*
+*Defined in [entity/entity-config.base.ts:89](https://github.com/Microsoft/paris/blob/d161fde/lib/entity/entity-config.base.ts#L89)*
 
 #### Type declaration
 ▸(items: *`Array`<`TEntity`>*, options?: *[HttpOptions](httpoptions.md)*, entity?: *[IEntityConfigBase](ientityconfigbase.md)<`TEntity`>*, config?: *[ParisConfig](parisconfig.md)*): [HttpOptions](httpoptions.md)
@@ -158,7 +158,7 @@ ___
 
 **● pluralName**: *`string`*
 
-*Defined in [entity/entity-config.base.ts:77](https://github.com/Microsoft/paris/blob/fa73d55/lib/entity/entity-config.base.ts#L77)*
+*Defined in [entity/entity-config.base.ts:77](https://github.com/Microsoft/paris/blob/d161fde/lib/entity/entity-config.base.ts#L77)*
 
 ___
 <a id="readonly"></a>
@@ -167,7 +167,7 @@ ___
 
 **● readonly**: *`boolean`*
 
-*Defined in [entity/entity-config.base.ts:80](https://github.com/Microsoft/paris/blob/fa73d55/lib/entity/entity-config.base.ts#L80)*
+*Defined in [entity/entity-config.base.ts:80](https://github.com/Microsoft/paris/blob/d161fde/lib/entity/entity-config.base.ts#L80)*
 
 ___
 <a id="serializeitem"></a>
@@ -176,7 +176,7 @@ ___
 
 **● serializeItem**: *`function`*
 
-*Defined in [entity/entity-config.base.ts:87](https://github.com/Microsoft/paris/blob/fa73d55/lib/entity/entity-config.base.ts#L87)*
+*Defined in [entity/entity-config.base.ts:87](https://github.com/Microsoft/paris/blob/d161fde/lib/entity/entity-config.base.ts#L87)*
 
 #### Type declaration
 ▸(item: *`TEntity`*, serializedItem?: *`any`*, entity?: *[IEntityConfigBase](ientityconfigbase.md)<`TEntity`>*, config?: *[ParisConfig](parisconfig.md)*, serializationData?: *`any`*): `TRawData`
@@ -200,7 +200,7 @@ ___
 
 **● singularName**: *`string`*
 
-*Defined in [entity/entity-config.base.ts:76](https://github.com/Microsoft/paris/blob/fa73d55/lib/entity/entity-config.base.ts#L76)*
+*Defined in [entity/entity-config.base.ts:76](https://github.com/Microsoft/paris/blob/d161fde/lib/entity/entity-config.base.ts#L76)*
 
 ___
 <a id="supportedentitygetmethods"></a>
@@ -209,7 +209,7 @@ ___
 
 **● supportedEntityGetMethods**: *`Array`<[EntityGetMethod](../enums/entitygetmethod.md)>*
 
-*Defined in [entity/entity-config.base.ts:88](https://github.com/Microsoft/paris/blob/fa73d55/lib/entity/entity-config.base.ts#L88)*
+*Defined in [entity/entity-config.base.ts:88](https://github.com/Microsoft/paris/blob/d161fde/lib/entity/entity-config.base.ts#L88)*
 
 ___
 <a id="values"></a>
@@ -218,7 +218,7 @@ ___
 
 **● values**: *`Array`<`TEntity`>*
 
-*Defined in [entity/entity-config.base.ts:81](https://github.com/Microsoft/paris/blob/fa73d55/lib/entity/entity-config.base.ts#L81)*
+*Defined in [entity/entity-config.base.ts:81](https://github.com/Microsoft/paris/blob/d161fde/lib/entity/entity-config.base.ts#L81)*
 
 ___
 

@@ -19,7 +19,7 @@
 
 **ascending**: 
 
-*Defined in [dataset/data-query-sort.ts:9](https://github.com/Microsoft/paris/blob/fa73d55/lib/dataset/data-query-sort.ts#L9)*
+*Defined in [dataset/data-query-sort.ts:9](https://github.com/Microsoft/paris/blob/d161fde/lib/dataset/data-query-sort.ts#L9)*
 
 ___
 <a id="descending"></a>
@@ -28,7 +28,7 @@ ___
 
 **descending**: 
 
-*Defined in [dataset/data-query-sort.ts:10](https://github.com/Microsoft/paris/blob/fa73d55/lib/dataset/data-query-sort.ts#L10)*
+*Defined in [dataset/data-query-sort.ts:10](https://github.com/Microsoft/paris/blob/d161fde/lib/dataset/data-query-sort.ts#L10)*
 
 ___
 

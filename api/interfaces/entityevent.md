@@ -28,7 +28,7 @@
 
 **● entity**: *[DataEntityType](dataentitytype.md)*
 
-*Defined in [events/entity.event.ts:4](https://github.com/Microsoft/paris/blob/fa73d55/lib/events/entity.event.ts#L4)*
+*Defined in [events/entity.event.ts:4](https://github.com/Microsoft/paris/blob/d161fde/lib/events/entity.event.ts#L4)*
 
 ___
 

@@ -25,7 +25,7 @@
 
 **● max**: *`number`*
 
-*Defined in [entity/entity.config.ts:151](https://github.com/Microsoft/paris/blob/fa73d55/lib/entity/entity.config.ts#L151)*
+*Defined in [entity/entity.config.ts:151](https://github.com/Microsoft/paris/blob/d161fde/lib/entity/entity.config.ts#L151)*
 
 ___
 <a id="time"></a>
@@ -35,7 +35,7 @@ ___
 **● time**: * `function` &#124; `number`
 *
 
-*Defined in [entity/entity.config.ts:150](https://github.com/Microsoft/paris/blob/fa73d55/lib/entity/entity.config.ts#L150)*
+*Defined in [entity/entity.config.ts:150](https://github.com/Microsoft/paris/blob/d161fde/lib/entity/entity.config.ts#L150)*
 
 ___
 

@@ -67,7 +67,7 @@
 
 *Overrides [ReadonlyRepository](readonlyrepository.md).[constructor](readonlyrepository.md#constructor)*
 
-*Defined in [repository/repository.ts:25](https://github.com/Microsoft/paris/blob/fa73d55/lib/repository/repository.ts#L25)*
+*Defined in [repository/repository.ts:25](https://github.com/Microsoft/paris/blob/d161fde/lib/repository/repository.ts#L25)*
 
 **Parameters:**
 
@@ -95,7 +95,7 @@ ___
 
 *Inherited from [ReadonlyRepository](readonlyrepository.md).[entity](readonlyrepository.md#entity)*
 
-*Defined in [repository/readonly-repository.ts:38](https://github.com/Microsoft/paris/blob/fa73d55/lib/repository/readonly-repository.ts#L38)*
+*Defined in [repository/readonly-repository.ts:38](https://github.com/Microsoft/paris/blob/d161fde/lib/repository/readonly-repository.ts#L38)*
 
 ___
 <a id="entitybackendconfig"></a>
@@ -106,7 +106,7 @@ ___
 
 *Inherited from [ReadonlyRepository](readonlyrepository.md).[entityBackendConfig](readonlyrepository.md#entitybackendconfig)*
 
-*Defined in [repository/readonly-repository.ts:39](https://github.com/Microsoft/paris/blob/fa73d55/lib/repository/readonly-repository.ts#L39)*
+*Defined in [repository/readonly-repository.ts:39](https://github.com/Microsoft/paris/blob/d161fde/lib/repository/readonly-repository.ts#L39)*
 
 ___
 <a id="entityconstructor"></a>
@@ -117,7 +117,7 @@ ___
 
 *Inherited from [ReadonlyRepository](readonlyrepository.md).[entityConstructor](readonlyrepository.md#entityconstructor)*
 
-*Defined in [repository/readonly-repository.ts:41](https://github.com/Microsoft/paris/blob/fa73d55/lib/repository/readonly-repository.ts#L41)*
+*Defined in [repository/readonly-repository.ts:41](https://github.com/Microsoft/paris/blob/d161fde/lib/repository/readonly-repository.ts#L41)*
 
 ___
 <a id="error_"></a>
@@ -128,7 +128,7 @@ ___
 
 *Inherited from [ReadonlyRepository](readonlyrepository.md).[error$](readonlyrepository.md#error_)*
 
-*Defined in [repository/readonly-repository.ts:36](https://github.com/Microsoft/paris/blob/fa73d55/lib/repository/readonly-repository.ts#L36)*
+*Defined in [repository/readonly-repository.ts:36](https://github.com/Microsoft/paris/blob/d161fde/lib/repository/readonly-repository.ts#L36)*
 
 ___
 <a id="remove_"></a>
@@ -137,7 +137,7 @@ ___
 
 **● remove$**: *`Observable`<[RemoveEntitiesEvent](../interfaces/removeentitiesevent.md)>*
 
-*Defined in [repository/repository.ts:22](https://github.com/Microsoft/paris/blob/fa73d55/lib/repository/repository.ts#L22)*
+*Defined in [repository/repository.ts:22](https://github.com/Microsoft/paris/blob/d161fde/lib/repository/repository.ts#L22)*
 
 ___
 <a id="save_"></a>
@@ -146,7 +146,7 @@ ___
 
 **● save$**: *`Observable`<[SaveEntityEvent](../interfaces/saveentityevent.md)>*
 
-*Defined in [repository/repository.ts:21](https://github.com/Microsoft/paris/blob/fa73d55/lib/repository/repository.ts#L21)*
+*Defined in [repository/repository.ts:21](https://github.com/Microsoft/paris/blob/d161fde/lib/repository/repository.ts#L21)*
 
 ___
 
@@ -160,7 +160,7 @@ getallItems$(): `Observable`<`Array`<`TEntity`>>
 
 *Inherited from [ReadonlyRepository](readonlyrepository.md).[allItems$](readonlyrepository.md#allitems_)*
 
-*Defined in [repository/readonly-repository.ts:66](https://github.com/Microsoft/paris/blob/fa73d55/lib/repository/readonly-repository.ts#L66)*
+*Defined in [repository/readonly-repository.ts:66](https://github.com/Microsoft/paris/blob/d161fde/lib/repository/readonly-repository.ts#L66)*
 
 An Observable for all the items of this entity. If the Entity has already loaded all possible items (if `loadAll` is set to `true`, for example), those items are returned. Otherwise, a query with no DataQuery will be performed to the backend and the data will be fetched.
 
@@ -175,7 +175,7 @@ getendpointName(): `string`
 
 *Inherited from [ReadonlyRepository](readonlyrepository.md).[endpointName](readonlyrepository.md#endpointname)*
 
-*Defined in [repository/readonly-repository.ts:88](https://github.com/Microsoft/paris/blob/fa73d55/lib/repository/readonly-repository.ts#L88)*
+*Defined in [repository/readonly-repository.ts:88](https://github.com/Microsoft/paris/blob/d161fde/lib/repository/readonly-repository.ts#L88)*
 
 The base URL for this Repository's API calls (not including base URL - the domain)
 
@@ -193,7 +193,7 @@ ___
 
 *Inherited from [ReadonlyRepository](readonlyrepository.md).[clearAllValues](readonlyrepository.md#clearallvalues)*
 
-*Defined in [repository/readonly-repository.ts:222](https://github.com/Microsoft/paris/blob/fa73d55/lib/repository/readonly-repository.ts#L222)*
+*Defined in [repository/readonly-repository.ts:222](https://github.com/Microsoft/paris/blob/d161fde/lib/repository/readonly-repository.ts#L222)*
 
 Clears the cached values in the Repository, if they were set as a result of using allItems$ or `loadAll: true`.
 
@@ -208,7 +208,7 @@ ___
 
 *Inherited from [ReadonlyRepository](readonlyrepository.md).[clearCache](readonlyrepository.md#clearcache)*
 
-*Defined in [repository/readonly-repository.ts:215](https://github.com/Microsoft/paris/blob/fa73d55/lib/repository/readonly-repository.ts#L215)*
+*Defined in [repository/readonly-repository.ts:215](https://github.com/Microsoft/paris/blob/d161fde/lib/repository/readonly-repository.ts#L215)*
 
 Clears all cached data in this Repository
 
@@ -223,7 +223,7 @@ ___
 
 *Inherited from [ReadonlyRepository](readonlyrepository.md).[createItem](readonlyrepository.md#createitem)*
 
-*Defined in [repository/readonly-repository.ts:140](https://github.com/Microsoft/paris/blob/fa73d55/lib/repository/readonly-repository.ts#L140)*
+*Defined in [repository/readonly-repository.ts:140](https://github.com/Microsoft/paris/blob/d161fde/lib/repository/readonly-repository.ts#L140)*
 
 Creates a full model of this Repository's Entity. Any sub-models that need to be fetched from backend will be fetched (if options.availability === DataAvailability.deep). This method is used internally when modeling entities and value objects, but may be used externally as well, in case an item should be created programmatically from raw data.
 
@@ -246,7 +246,7 @@ ___
 
 *Inherited from [ReadonlyRepository](readonlyrepository.md).[createNewItem](readonlyrepository.md#createnewitem)*
 
-*Defined in [repository/readonly-repository.ts:120](https://github.com/Microsoft/paris/blob/fa73d55/lib/repository/readonly-repository.ts#L120)*
+*Defined in [repository/readonly-repository.ts:120](https://github.com/Microsoft/paris/blob/d161fde/lib/repository/readonly-repository.ts#L120)*
 
 Creates a new instance of the Repository's entity. All fields will be undefined, except those that have defaultValue or those that are arrays, which will have an empty array as value.
 
@@ -261,7 +261,7 @@ ___
 
 *Inherited from [ReadonlyRepository](readonlyrepository.md).[getEndpointUrl](readonlyrepository.md#getendpointurl)*
 
-*Defined in [repository/readonly-repository.ts:97](https://github.com/Microsoft/paris/blob/fa73d55/lib/repository/readonly-repository.ts#L97)*
+*Defined in [repository/readonly-repository.ts:97](https://github.com/Microsoft/paris/blob/d161fde/lib/repository/readonly-repository.ts#L97)*
 
 Returns the full URL for an API call
 
@@ -282,7 +282,7 @@ ___
 
 *Inherited from [ReadonlyRepository](readonlyrepository.md).[getItemById](readonlyrepository.md#getitembyid)*
 
-*Defined in [repository/readonly-repository.ts:233](https://github.com/Microsoft/paris/blob/fa73d55/lib/repository/readonly-repository.ts#L233)*
+*Defined in [repository/readonly-repository.ts:233](https://github.com/Microsoft/paris/blob/d161fde/lib/repository/readonly-repository.ts#L233)*
 
 Fetches an item from backend, for the specified ID, or from cache, if it's available.
 
@@ -305,7 +305,7 @@ ___
 
 *Inherited from [ReadonlyRepository](readonlyrepository.md).[query](readonlyrepository.md#query)*
 
-*Defined in [repository/readonly-repository.ts:160](https://github.com/Microsoft/paris/blob/fa73d55/lib/repository/readonly-repository.ts#L160)*
+*Defined in [repository/readonly-repository.ts:160](https://github.com/Microsoft/paris/blob/d161fde/lib/repository/readonly-repository.ts#L160)*
 
 Gets multiple items from backend. The backend may add paging information, such as count, page, etc, so a DataSet object is returned rather than just an Array.
 *__example__*: Get all Todo items repository.query() .subscribe((todoItems:DataSet) =\> console.log('Current items: ', todoItems.items));
@@ -330,7 +330,7 @@ ___
 
 *Inherited from [ReadonlyRepository](readonlyrepository.md).[queryItem](readonlyrepository.md#queryitem)*
 
-*Defined in [repository/readonly-repository.ts:174](https://github.com/Microsoft/paris/blob/fa73d55/lib/repository/readonly-repository.ts#L174)*
+*Defined in [repository/readonly-repository.ts:174](https://github.com/Microsoft/paris/blob/d161fde/lib/repository/readonly-repository.ts#L174)*
 
 Same as {@link ReadonlyRepository#query|query}, but returns a single item rather than a {DataSet}. Useful for when we require to fetch a single model from backend, but it's either a ValueObject (so we can't refer to it by ID) or it's fetched by a more complex data query.
 
@@ -350,7 +350,7 @@ ___
 
 ▸ **remove**(items: *`Array`<`TEntity`>*, options?: *[HttpOptions](../interfaces/httpoptions.md)*): `Observable`<`Array`<`TEntity`>>
 
-*Defined in [repository/repository.ts:213](https://github.com/Microsoft/paris/blob/fa73d55/lib/repository/repository.ts#L213)*
+*Defined in [repository/repository.ts:213](https://github.com/Microsoft/paris/blob/d161fde/lib/repository/repository.ts#L213)*
 
 Sends a DELETE request to the backend for deleting multiple entities.
 
@@ -370,7 +370,7 @@ ___
 
 ▸ **removeItem**(item: *`TEntity`*, options?: *[HttpOptions](../interfaces/httpoptions.md)*): `Observable`<`TEntity`>
 
-*Defined in [repository/repository.ts:165](https://github.com/Microsoft/paris/blob/fa73d55/lib/repository/repository.ts#L165)*
+*Defined in [repository/repository.ts:165](https://github.com/Microsoft/paris/blob/d161fde/lib/repository/repository.ts#L165)*
 
 Sends a DELETE request to the backend for deleting an item.
 
@@ -390,7 +390,7 @@ ___
 
 ▸ **save**(item: *`TEntity`*, options?: *[HttpOptions](../interfaces/httpoptions.md)*, serializationData?: *`any`*): `Observable`<`TEntity`>
 
-*Defined in [repository/repository.ts:51](https://github.com/Microsoft/paris/blob/fa73d55/lib/repository/repository.ts#L51)*
+*Defined in [repository/repository.ts:51](https://github.com/Microsoft/paris/blob/d161fde/lib/repository/repository.ts#L51)*
 
 Saves an entity to the server
 
@@ -411,7 +411,7 @@ ___
 
 ▸ **saveItems**(items: *`Array`<`TEntity`>*, options?: *[HttpOptions](../interfaces/httpoptions.md)*): `Observable`<`Array`<`TEntity`>>
 
-*Defined in [repository/repository.ts:94](https://github.com/Microsoft/paris/blob/fa73d55/lib/repository/repository.ts#L94)*
+*Defined in [repository/repository.ts:94](https://github.com/Microsoft/paris/blob/d161fde/lib/repository/repository.ts#L94)*
 
 Saves multiple items to the server, all at once
 
@@ -433,7 +433,7 @@ ___
 
 *Inherited from [ReadonlyRepository](readonlyrepository.md).[serializeItem](readonlyrepository.md#serializeitem)*
 
-*Defined in [repository/readonly-repository.ts:293](https://github.com/Microsoft/paris/blob/fa73d55/lib/repository/readonly-repository.ts#L293)*
+*Defined in [repository/readonly-repository.ts:293](https://github.com/Microsoft/paris/blob/d161fde/lib/repository/readonly-repository.ts#L293)*
 
 Creates a JSON object that can be saved to server, with the reverse logic of getItemModelData
 
@@ -455,7 +455,7 @@ ___
 
 *Inherited from [ReadonlyRepository](readonlyrepository.md).[getModelData](readonlyrepository.md#getmodeldata)*
 
-*Defined in [repository/readonly-repository.ts:310](https://github.com/Microsoft/paris/blob/fa73d55/lib/repository/readonly-repository.ts#L310)*
+*Defined in [repository/readonly-repository.ts:310](https://github.com/Microsoft/paris/blob/d161fde/lib/repository/readonly-repository.ts#L310)*
 
 Populates the item dataset with any sub-model. For example, if an ID is found for a property whose type is an entity, the property's value will be an instance of that entity, for the ID, not the ID. This method does the actual heavy lifting required for modeling an Entity or ValueObject - parses the fields, models sub-models, etc.
 
@@ -485,7 +485,7 @@ ___
 
 *Inherited from [ReadonlyRepository](readonlyrepository.md).[serializeItem](readonlyrepository.md#serializeitem-1)*
 
-*Defined in [repository/readonly-repository.ts:512](https://github.com/Microsoft/paris/blob/fa73d55/lib/repository/readonly-repository.ts#L512)*
+*Defined in [repository/readonly-repository.ts:512](https://github.com/Microsoft/paris/blob/d161fde/lib/repository/readonly-repository.ts#L512)*
 
 Serializes an an entity into raw data, so it can be sent back to backend.
 
@@ -512,7 +512,7 @@ ___
 
 *Inherited from [ReadonlyRepository](readonlyrepository.md).[validateItem](readonlyrepository.md#validateitem)*
 
-*Defined in [repository/readonly-repository.ts:496](https://github.com/Microsoft/paris/blob/fa73d55/lib/repository/readonly-repository.ts#L496)*
+*Defined in [repository/readonly-repository.ts:496](https://github.com/Microsoft/paris/blob/d161fde/lib/repository/readonly-repository.ts#L496)*
 
 Validates that the specified item is valid, according to the requirements of the entity (or value object) it belongs to. Meaning, that it can be used as data for creating an instance of T.
 

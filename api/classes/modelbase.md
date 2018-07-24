@@ -31,7 +31,7 @@
 
 ⊕ **new ModelBase**(data?: *`any`*): [ModelBase](modelbase.md)
 
-*Defined in [models/model.base.ts:3](https://github.com/Microsoft/paris/blob/fa73d55/lib/models/model.base.ts#L3)*
+*Defined in [models/model.base.ts:3](https://github.com/Microsoft/paris/blob/d161fde/lib/models/model.base.ts#L3)*
 
 **Parameters:**
 
@@ -51,7 +51,7 @@ ___
 
 **● $parent**: *[ModelBase](modelbase.md)*
 
-*Defined in [models/model.base.ts:3](https://github.com/Microsoft/paris/blob/fa73d55/lib/models/model.base.ts#L3)*
+*Defined in [models/model.base.ts:3](https://github.com/Microsoft/paris/blob/d161fde/lib/models/model.base.ts#L3)*
 
 ___
 <a id="id"></a>
@@ -60,7 +60,7 @@ ___
 
 **● id**: *`any`*
 
-*Defined in [models/model.base.ts:2](https://github.com/Microsoft/paris/blob/fa73d55/lib/models/model.base.ts#L2)*
+*Defined in [models/model.base.ts:2](https://github.com/Microsoft/paris/blob/d161fde/lib/models/model.base.ts#L2)*
 
 ___
 

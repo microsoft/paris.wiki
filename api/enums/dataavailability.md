@@ -22,7 +22,7 @@ The modes for creating sub-models in a model.
 
 **available**: 
 
-*Defined in [dataset/data-availability.enum.ts:18](https://github.com/Microsoft/paris/blob/fa73d55/lib/dataset/data-availability.enum.ts#L18)*
+*Defined in [dataset/data-availability.enum.ts:18](https://github.com/Microsoft/paris/blob/d161fde/lib/dataset/data-availability.enum.ts#L18)*
 
 Only sub-models that are cached will be created. Data for sub-models won't be fetched from backend.
 
@@ -33,7 +33,7 @@ ___
 
 **deep**: 
 
-*Defined in [dataset/data-availability.enum.ts:8](https://github.com/Microsoft/paris/blob/fa73d55/lib/dataset/data-availability.enum.ts#L8)*
+*Defined in [dataset/data-availability.enum.ts:8](https://github.com/Microsoft/paris/blob/d161fde/lib/dataset/data-availability.enum.ts#L8)*
 
 All sub-models are created. Those that are not cached in Repositories will be fetched from backend.
 
@@ -44,7 +44,7 @@ ___
 
 **flat**: 
 
-*Defined in [dataset/data-availability.enum.ts:13](https://github.com/Microsoft/paris/blob/fa73d55/lib/dataset/data-availability.enum.ts#L13)*
+*Defined in [dataset/data-availability.enum.ts:13](https://github.com/Microsoft/paris/blob/d161fde/lib/dataset/data-availability.enum.ts#L13)*
 
 Only sub-models of the requested model are fetched. Sub-models of sub-models won't be fetched from backend.
 
