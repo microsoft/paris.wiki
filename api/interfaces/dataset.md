@@ -1,4 +1,4 @@
-[wcdportal.paris](../README.md) > ["dataset/dataset"](../modules/_dataset_dataset_.md) > [DataSet](../interfaces/_dataset_dataset_.dataset.md)
+[wcdportal.paris](../README.md) > [DataSet](../interfaces/dataset.md)
 
 # Interface: DataSet
 
@@ -12,10 +12,10 @@
 
 ### Properties
 
-* [count](_dataset_dataset_.dataset.md#count)
-* [items](_dataset_dataset_.dataset.md#items)
-* [next](_dataset_dataset_.dataset.md#next)
-* [previous](_dataset_dataset_.dataset.md#previous)
+* [count](dataset.md#count)
+* [items](dataset.md#items)
+* [next](dataset.md#next)
+* [previous](dataset.md#previous)
 
 ---
 
@@ -27,7 +27,7 @@
 
 **● count**: *`number`*
 
-*Defined in [dataset/dataset.ts:2](https://github.com/Microsoft/paris/blob/953918e/lib/dataset/dataset.ts#L2)*
+*Defined in [dataset/dataset.ts:2](https://github.com/Microsoft/paris/blob/cc829d5/lib/dataset/dataset.ts#L2)*
 
 ___
 <a id="items"></a>
@@ -36,7 +36,7 @@ ___
 
 **● items**: *`Array`<`T`>*
 
-*Defined in [dataset/dataset.ts:3](https://github.com/Microsoft/paris/blob/953918e/lib/dataset/dataset.ts#L3)*
+*Defined in [dataset/dataset.ts:3](https://github.com/Microsoft/paris/blob/cc829d5/lib/dataset/dataset.ts#L3)*
 
 ___
 <a id="next"></a>
@@ -45,7 +45,7 @@ ___
 
 **● next**: *`string`*
 
-*Defined in [dataset/dataset.ts:4](https://github.com/Microsoft/paris/blob/953918e/lib/dataset/dataset.ts#L4)*
+*Defined in [dataset/dataset.ts:4](https://github.com/Microsoft/paris/blob/cc829d5/lib/dataset/dataset.ts#L4)*
 
 ___
 <a id="previous"></a>
@@ -54,7 +54,7 @@ ___
 
 **● previous**: *`string`*
 
-*Defined in [dataset/dataset.ts:5](https://github.com/Microsoft/paris/blob/953918e/lib/dataset/dataset.ts#L5)*
+*Defined in [dataset/dataset.ts:5](https://github.com/Microsoft/paris/blob/cc829d5/lib/dataset/dataset.ts#L5)*
 
 ___
 
