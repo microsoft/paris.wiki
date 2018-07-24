@@ -1,76 +1,38 @@
-[wcdportal.paris](../README.md) > ["repository/repository"](../modules/_repository_repository_.md) > [Repository](../classes/_repository_repository_.repository.md)
+[wcdportal.paris](../README.md) > ["services/paris"](../modules/_services_paris_.md) > [Paris](../classes/_services_paris_.paris.md)
 
-# Class: Repository
+# Class: Paris
 
-## Type parameters
-#### T :  [ModelBase](_models_model_base_.modelbase.md)
-#### TRawData 
 ## Hierarchy
 
- [ReadonlyRepository](_repository_readonly_repository_.readonlyrepository.md)<`T`>
-
-**↳ Repository**
-
-## Implements
-
-* [IReadonlyRepository](../interfaces/_repository_repository_interface_.ireadonlyrepository.md)<`T`>
-* [IRepository](../interfaces/_repository_repository_interface_.irepository.md)<`T`>
+**Paris**
 
 ## Index
 
 ### Constructors
 
-* [constructor](_repository_repository_.repository.md#constructor)
+* [constructor](_services_paris_.paris.md#constructor)
 
 ### Properties
 
-* [_allItems$](_repository_repository_.repository.md#_allitems_)
-* [_allItemsSubject$](_repository_repository_.repository.md#_allitemssubject_)
-* [_allValues](_repository_repository_.repository.md#_allvalues)
-* [_allValuesMap](_repository_repository_.repository.md#_allvaluesmap)
-* [_cache](_repository_repository_.repository.md#_cache)
-* [_errorSubject$](_repository_repository_.repository.md#_errorsubject_)
-* [_removeSubject$](_repository_repository_.repository.md#_removesubject_)
-* [_saveSubject$](_repository_repository_.repository.md#_savesubject_)
-* [config](_repository_repository_.repository.md#config)
-* [dataStore](_repository_repository_.repository.md#datastore)
-* [entity](_repository_repository_.repository.md#entity)
-* [entityBackendConfig](_repository_repository_.repository.md#entitybackendconfig)
-* [entityConstructor](_repository_repository_.repository.md#entityconstructor)
-* [error$](_repository_repository_.repository.md#error_)
-* [paris](_repository_repository_.repository.md#paris)
-* [remove$](_repository_repository_.repository.md#remove_)
-* [save$](_repository_repository_.repository.md#save_)
-
-### Accessors
-
-* [allItems$](_repository_repository_.repository.md#allitems_)
-* [cache](_repository_repository_.repository.md#cache)
-* [endpointName](_repository_repository_.repository.md#endpointname)
+* [config](_services_paris_.paris.md#config)
+* [dataStore](_services_paris_.paris.md#datastore)
+* [error$](_services_paris_.paris.md#error_)
+* [remove$](_services_paris_.paris.md#remove_)
+* [save$](_services_paris_.paris.md#save_)
 
 ### Methods
 
-* [clearAllValues](_repository_repository_.repository.md#clearallvalues)
-* [clearCache](_repository_repository_.repository.md#clearcache)
-* [createItem](_repository_repository_.repository.md#createitem)
-* [createNewItem](_repository_repository_.repository.md#createnewitem)
-* [doSaveItems](_repository_repository_.repository.md#dosaveitems)
-* [emitEntityHttpErrorEvent](_repository_repository_.repository.md#emitentityhttperrorevent)
-* [getBaseUrl](_repository_repository_.repository.md#getbaseurl)
-* [getEndpointUrl](_repository_repository_.repository.md#getendpointurl)
-* [getItemById](_repository_repository_.repository.md#getitembyid)
-* [getSaveMethod](_repository_repository_.repository.md#getsavemethod)
-* [query](_repository_repository_.repository.md#query)
-* [queryItem](_repository_repository_.repository.md#queryitem)
-* [remove](_repository_repository_.repository.md#remove)
-* [removeItem](_repository_repository_.repository.md#removeitem)
-* [save](_repository_repository_.repository.md#save)
-* [saveItems](_repository_repository_.repository.md#saveitems)
-* [serializeItem](_repository_repository_.repository.md#serializeitem)
-* [setAllItems](_repository_repository_.repository.md#setallitems)
-* [getModelData](_repository_repository_.repository.md#getmodeldata)
-* [serializeItem](_repository_repository_.repository.md#serializeitem-1)
-* [validateItem](_repository_repository_.repository.md#validateitem)
+* [apiCall](_services_paris_.paris.md#apicall)
+* [callQuery](_services_paris_.paris.md#callquery)
+* [createItem](_services_paris_.paris.md#createitem)
+* [getItemById](_services_paris_.paris.md#getitembyid)
+* [getModelBaseConfig](_services_paris_.paris.md#getmodelbaseconfig)
+* [getRelatedItem](_services_paris_.paris.md#getrelateditem)
+* [getRelationshipRepository](_services_paris_.paris.md#getrelationshiprepository)
+* [getRepository](_services_paris_.paris.md#getrepository)
+* [getValue](_services_paris_.paris.md#getvalue)
+* [query](_services_paris_.paris.md#query)
+* [queryForItem](_services_paris_.paris.md#queryforitem)
 
 ---
 
@@ -80,167 +42,38 @@
 
 ###  constructor
 
-⊕ **new Repository**(entity: *[EntityConfig](../interfaces/_entity_entity_config_.entityconfig.md)*, config: *[ParisConfig](../interfaces/_config_paris_config_.parisconfig.md)*, entityConstructor: *[DataEntityConstructor](../interfaces/_entity_data_entity_base_.dataentityconstructor.md)<`T`>*, dataStore: *[DataStoreService](_services_data_store_service_.datastoreservice.md)*, paris: *[Paris](_services_paris_.paris.md)*): [Repository](_repository_repository_.repository.md)
+⊕ **new Paris**(config?: *[ParisConfig](../interfaces/_config_paris_config_.parisconfig.md)*): [Paris](_services_paris_.paris.md)
 
-*Overrides [ReadonlyRepository](_repository_readonly_repository_.readonlyrepository.md).[constructor](_repository_readonly_repository_.readonlyrepository.md#constructor)*
-
-*Defined in repository/repository.ts:25*
+*Defined in [services/paris.ts:56](https://github.com/Microsoft/paris/blob/bec33ed/lib/services/paris.ts#L56)*
 
 **Parameters:**
 
 | Param | Type |
 | ------ | ------ |
-| entity | [EntityConfig](../interfaces/_entity_entity_config_.entityconfig.md) |
-| config | [ParisConfig](../interfaces/_config_paris_config_.parisconfig.md) |
-| entityConstructor | [DataEntityConstructor](../interfaces/_entity_data_entity_base_.dataentityconstructor.md)<`T`> |
-| dataStore | [DataStoreService](_services_data_store_service_.datastoreservice.md) |
-| paris | [Paris](_services_paris_.paris.md) |
+| `Optional` config | [ParisConfig](../interfaces/_config_paris_config_.parisconfig.md) |
 
-**Returns:** [Repository](_repository_repository_.repository.md)
+**Returns:** [Paris](_services_paris_.paris.md)
 
 ___
 
 ## Properties
 
-<a id="_allitems_"></a>
-
-### `<Protected>` _allItems$
-
-**● _allItems$**: *`Observable`<`Array`<`T`>>*
-
-*Inherited from [ReadonlyRepository](_repository_readonly_repository_.readonlyrepository.md).[_allItems$](_repository_readonly_repository_.readonlyrepository.md#_allitems_)*
-
-*Defined in repository/readonly-repository.ts:42*
-
-___
-<a id="_allitemssubject_"></a>
-
-### `<Protected>` _allItemsSubject$
-
-**● _allItemsSubject$**: *`Subject`<`Array`<`T`>>*
-
-*Inherited from [ReadonlyRepository](_repository_readonly_repository_.readonlyrepository.md).[_allItemsSubject$](_repository_readonly_repository_.readonlyrepository.md#_allitemssubject_)*
-
-*Defined in repository/readonly-repository.ts:46*
-
-___
-<a id="_allvalues"></a>
-
-### `<Protected>` _allValues
-
-**● _allValues**: *`Array`<`T`>*
-
-*Inherited from [ReadonlyRepository](_repository_readonly_repository_.readonlyrepository.md).[_allValues](_repository_readonly_repository_.readonlyrepository.md#_allvalues)*
-
-*Defined in repository/readonly-repository.ts:43*
-
-___
-<a id="_allvaluesmap"></a>
-
-### `<Protected>` _allValuesMap
-
-**● _allValuesMap**: *`Map`<`string`, `T`>*
-
-*Inherited from [ReadonlyRepository](_repository_readonly_repository_.readonlyrepository.md).[_allValuesMap](_repository_readonly_repository_.readonlyrepository.md#_allvaluesmap)*
-
-*Defined in repository/readonly-repository.ts:44*
-
-___
-<a id="_cache"></a>
-
-### `<Protected>` _cache
-
-**● _cache**: *[DataCache](_services_cache_.datacache.md)<`T`>*
-
-*Inherited from [ReadonlyRepository](_repository_readonly_repository_.readonlyrepository.md).[_cache](_repository_readonly_repository_.readonlyrepository.md#_cache)*
-
-*Defined in repository/readonly-repository.ts:45*
-
-___
-<a id="_errorsubject_"></a>
-
-### `<Protected>` _errorSubject$
-
-**● _errorSubject$**: *`Subject`<[EntityErrorEvent](../interfaces/_events_entity_error_event_.entityerrorevent.md)>*
-
-*Inherited from [ReadonlyRepository](_repository_readonly_repository_.readonlyrepository.md).[_errorSubject$](_repository_readonly_repository_.readonlyrepository.md#_errorsubject_)*
-
-*Defined in repository/readonly-repository.ts:29*
-
-___
-<a id="_removesubject_"></a>
-
-### `<Private>` _removeSubject$
-
-**● _removeSubject$**: *`Subject`<[RemoveEntitiesEvent](../interfaces/_events_remove_entities_event_.removeentitiesevent.md)>*
-
-*Defined in repository/repository.ts:25*
-
-___
-<a id="_savesubject_"></a>
-
-### `<Private>` _saveSubject$
-
-**● _saveSubject$**: *`Subject`<[SaveEntityEvent](../interfaces/_events_save_entity_event_.saveentityevent.md)>*
-
-*Defined in repository/repository.ts:24*
-
-___
 <a id="config"></a>
 
-### `<Protected>` config
+###  config
 
 **● config**: *[ParisConfig](../interfaces/_config_paris_config_.parisconfig.md)*
 
-*Inherited from [ReadonlyRepository](_repository_readonly_repository_.readonlyrepository.md).[config](_repository_readonly_repository_.readonlyrepository.md#config)*
-
-*Defined in repository/readonly-repository.ts:34*
+*Defined in [services/paris.ts:35](https://github.com/Microsoft/paris/blob/bec33ed/lib/services/paris.ts#L35)*
 
 ___
 <a id="datastore"></a>
 
-### `<Protected>` dataStore
+###  dataStore
 
 **● dataStore**: *[DataStoreService](_services_data_store_service_.datastoreservice.md)*
 
-*Inherited from [ReadonlyRepository](_repository_readonly_repository_.readonlyrepository.md).[dataStore](_repository_readonly_repository_.readonlyrepository.md#datastore)*
-
-*Defined in repository/readonly-repository.ts:36*
-
-___
-<a id="entity"></a>
-
-###  entity
-
-**● entity**: *[IEntityConfigBase](../interfaces/_entity_entity_config_base_.ientityconfigbase.md)*
-
-*Implementation of [IRepository](../interfaces/_repository_repository_interface_.irepository.md).[entity](../interfaces/_repository_repository_interface_.irepository.md#entity)*
-
-*Inherited from [ReadonlyRepository](_repository_readonly_repository_.readonlyrepository.md).[entity](_repository_readonly_repository_.readonlyrepository.md#entity)*
-
-*Defined in repository/readonly-repository.ts:32*
-
-___
-<a id="entitybackendconfig"></a>
-
-###  entityBackendConfig
-
-**● entityBackendConfig**: *[EntityBackendConfig](../interfaces/_entity_entity_config_.entitybackendconfig.md)*
-
-*Inherited from [ReadonlyRepository](_repository_readonly_repository_.readonlyrepository.md).[entityBackendConfig](_repository_readonly_repository_.readonlyrepository.md#entitybackendconfig)*
-
-*Defined in repository/readonly-repository.ts:33*
-
-___
-<a id="entityconstructor"></a>
-
-###  entityConstructor
-
-**● entityConstructor**: *[DataEntityConstructor](../interfaces/_entity_data_entity_base_.dataentityconstructor.md)<`T`>*
-
-*Inherited from [ReadonlyRepository](_repository_readonly_repository_.readonlyrepository.md).[entityConstructor](_repository_readonly_repository_.readonlyrepository.md#entityconstructor)*
-
-*Defined in repository/readonly-repository.ts:35*
+*Defined in [services/paris.ts:34](https://github.com/Microsoft/paris/blob/bec33ed/lib/services/paris.ts#L34)*
 
 ___
 <a id="error_"></a>
@@ -249,20 +82,9 @@ ___
 
 **● error$**: *`Observable`<[EntityErrorEvent](../interfaces/_events_entity_error_event_.entityerrorevent.md)>*
 
-*Inherited from [ReadonlyRepository](_repository_readonly_repository_.readonlyrepository.md).[error$](_repository_readonly_repository_.readonlyrepository.md#error_)*
+*Defined in [services/paris.ts:53](https://github.com/Microsoft/paris/blob/bec33ed/lib/services/paris.ts#L53)*
 
-*Defined in repository/readonly-repository.ts:30*
-
-___
-<a id="paris"></a>
-
-### `<Protected>` paris
-
-**● paris**: *[Paris](_services_paris_.paris.md)*
-
-*Inherited from [ReadonlyRepository](_repository_readonly_repository_.readonlyrepository.md).[paris](_repository_readonly_repository_.readonlyrepository.md#paris)*
-
-*Defined in repository/readonly-repository.ts:37*
+Observable that fires whenever there is an error in Paris. Relevant both to errors parsing data and to HTTP errors
 
 ___
 <a id="remove_"></a>
@@ -271,7 +93,9 @@ ___
 
 **● remove$**: *`Observable`<[RemoveEntitiesEvent](../interfaces/_events_remove_entities_event_.removeentitiesevent.md)>*
 
-*Defined in repository/repository.ts:22*
+*Defined in [services/paris.ts:46](https://github.com/Microsoft/paris/blob/bec33ed/lib/services/paris.ts#L46)*
+
+Observable that fires whenever an [Entity](../modules/_entity_entity_decorator_.md#entity) is removed
 
 ___
 <a id="save_"></a>
@@ -280,459 +104,292 @@ ___
 
 **● save$**: *`Observable`<[SaveEntityEvent](../interfaces/_events_save_entity_event_.saveentityevent.md)>*
 
-*Defined in repository/repository.ts:21*
+*Defined in [services/paris.ts:40](https://github.com/Microsoft/paris/blob/bec33ed/lib/services/paris.ts#L40)*
 
-___
-
-## Accessors
-
-<a id="allitems_"></a>
-
-###  allItems$
-
-getallItems$(): `Observable`<`Array`<`T`>>
-
-*Inherited from [ReadonlyRepository](_repository_readonly_repository_.readonlyrepository.md).[allItems$](_repository_readonly_repository_.readonlyrepository.md#allitems_)*
-
-*Defined in repository/readonly-repository.ts:55*
-
-**Returns:** `Observable`<`Array`<`T`>>
-
-___
-<a id="cache"></a>
-
-### `<Protected>` cache
-
-getcache(): [DataCache](_services_cache_.datacache.md)<`T`>
-
-*Inherited from [ReadonlyRepository](_repository_readonly_repository_.readonlyrepository.md).[cache](_repository_readonly_repository_.readonlyrepository.md#cache)*
-
-*Defined in repository/readonly-repository.ts:65*
-
-**Returns:** [DataCache](_services_cache_.datacache.md)<`T`>
-
-___
-<a id="endpointname"></a>
-
-###  endpointName
-
-getendpointName(): `string`
-
-*Inherited from [ReadonlyRepository](_repository_readonly_repository_.readonlyrepository.md).[endpointName](_repository_readonly_repository_.readonlyrepository.md#endpointname)*
-
-*Defined in repository/readonly-repository.ts:73*
-
-**Returns:** `string`
+Observable that fires whenever an [Entity](../modules/_entity_entity_decorator_.md#entity) is saved
 
 ___
 
 ## Methods
 
-<a id="clearallvalues"></a>
+<a id="apicall"></a>
 
-###  clearAllValues
+###  apiCall
 
-▸ **clearAllValues**(): `void`
+▸ **apiCall**TResult,TInput(apiCallType: *[ApiCallType](../interfaces/_models_api_call_model_.apicalltype.md)<`TResult`, `TInput`>*, input?: *`TInput`*, dataOptions?: *[DataOptions](../interfaces/_dataset_data_options_.dataoptions.md)*): `Observable`<`TResult`>
 
-*Inherited from [ReadonlyRepository](_repository_readonly_repository_.readonlyrepository.md).[clearAllValues](_repository_readonly_repository_.readonlyrepository.md#clearallvalues)*
+*Defined in [services/paris.ts:143](https://github.com/Microsoft/paris/blob/bec33ed/lib/services/paris.ts#L143)*
 
-*Defined in repository/readonly-repository.ts:160*
+Calls a backend API, which is defined by an ApiCallType.
 
-**Returns:** `void`
+**Type parameters:**
+
+#### TResult 
+#### TInput 
+**Parameters:**
+
+| Param | Type | Default value | Description |
+| ------ | ------ | ------ | ------ |
+| apiCallType | [ApiCallType](../interfaces/_models_api_call_model_.apicalltype.md)<`TResult`, `TInput`> | - |  The class which defines the ApiCallType. Should be decorated with @ApiCall and extend [ApiCallModel](_models_api_call_model_.apicallmodel.md). |
+| `Optional` input | `TInput` | - |  Any data required to be sent to the backend in the API call |
+| `Default value` dataOptions | [DataOptions](../interfaces/_dataset_data_options_.dataoptions.md) |  defaultDataOptions |  General options for the call |
+
+**Returns:** `Observable`<`TResult`>
+An Observable of the api call's result data type
 
 ___
-<a id="clearcache"></a>
+<a id="callquery"></a>
 
-###  clearCache
+###  callQuery
 
-▸ **clearCache**(): `void`
+▸ **callQuery**T(entityConstructor: *[DataEntityConstructor](../interfaces/_entity_data_entity_base_.dataentityconstructor.md)<`T`>*, backendConfig: *[EntityBackendConfig](../interfaces/_entity_entity_config_.entitybackendconfig.md)*, query?: *[DataQuery](../interfaces/_dataset_data_query_.dataquery.md)*, dataOptions?: *[DataOptions](../interfaces/_dataset_data_options_.dataoptions.md)*): `Observable`<[DataSet](../interfaces/_dataset_dataset_.dataset.md)<`T`>>
 
-*Inherited from [ReadonlyRepository](_repository_readonly_repository_.readonlyrepository.md).[clearCache](_repository_readonly_repository_.readonlyrepository.md#clearcache)*
+*Defined in [services/paris.ts:319](https://github.com/Microsoft/paris/blob/bec33ed/lib/services/paris.ts#L319)*
 
-*Defined in repository/readonly-repository.ts:156*
+Underlying method for [query](_services_paris_.paris.md#query). Different in that it accepts an [EntityBackendConfig](../interfaces/_entity_entity_config_.entitybackendconfig.md), to configure the call.
 
-**Returns:** `void`
+**Type parameters:**
+
+#### T :  [ModelBase](_models_model_base_.modelbase.md)
+**Parameters:**
+
+| Param | Type | Default value | Description |
+| ------ | ------ | ------ | ------ |
+| entityConstructor | [DataEntityConstructor](../interfaces/_entity_data_entity_base_.dataentityconstructor.md)<`T`> | - |  - |
+| backendConfig | [EntityBackendConfig](../interfaces/_entity_entity_config_.entitybackendconfig.md) | - |  - |
+| `Optional` query | [DataQuery](../interfaces/_dataset_data_query_.dataquery.md) | - |  - |
+| `Default value` dataOptions | [DataOptions](../interfaces/_dataset_data_options_.dataoptions.md) |  defaultDataOptions |  - |
+
+**Returns:** `Observable`<[DataSet](../interfaces/_dataset_dataset_.dataset.md)<`T`>>
 
 ___
 <a id="createitem"></a>
 
 ###  createItem
 
-▸ **createItem**(rawData: *`TRawData`*, options?: *[DataOptions](../interfaces/_dataset_data_options_.dataoptions.md)*, query?: *[DataQuery](../interfaces/_dataset_data_query_.dataquery.md)*): `Observable`<`T`>
+▸ **createItem**T,TRawData(entityConstructor: *[DataEntityConstructor](../interfaces/_entity_data_entity_base_.dataentityconstructor.md)<`T`>*, data: *`TRawData`*, dataOptions?: *[DataOptions](../interfaces/_dataset_data_options_.dataoptions.md)*, query?: *[DataQuery](../interfaces/_dataset_data_query_.dataquery.md)*): `Observable`<`T`>
 
-*Inherited from [ReadonlyRepository](_repository_readonly_repository_.readonlyrepository.md).[createItem](_repository_readonly_repository_.readonlyrepository.md#createitem)*
+*Defined in [services/paris.ts:364](https://github.com/Microsoft/paris/blob/bec33ed/lib/services/paris.ts#L364)*
 
-*Defined in repository/readonly-repository.ts:107*
+Creates an instance of a model - given an Entity/ValueObject class and data, creates a root model, with full model tree, meaning - all sub-models are modeled as well. Sub-models that require being fetched from backend will be fetched.
 
+**Type parameters:**
+
+#### T :  [ModelBase](_models_model_base_.modelbase.md)<`TRawData`>
+#### TRawData :  `any`
 **Parameters:**
 
-| Param | Type | Default value |
-| ------ | ------ | ------ |
-| rawData | `TRawData` | - |
-| `Default value` options | [DataOptions](../interfaces/_dataset_data_options_.dataoptions.md) |  { allowCache: true, availability: DataAvailability.available } |
-| `Optional` query | [DataQuery](../interfaces/_dataset_data_query_.dataquery.md) | - |
+| Param | Type | Default value | Description |
+| ------ | ------ | ------ | ------ |
+| entityConstructor | [DataEntityConstructor](../interfaces/_entity_data_entity_base_.dataentityconstructor.md)<`T`> | - |  - |
+| data | `TRawData` | - |  The raw JSON data for creating the item, as it arrives from backend. |
+| `Default value` dataOptions | [DataOptions](../interfaces/_dataset_data_options_.dataoptions.md) |  defaultDataOptions |  - |
+| `Optional` query | [DataQuery](../interfaces/_dataset_data_query_.dataquery.md) | - |   |
 
 **Returns:** `Observable`<`T`>
-
-___
-<a id="createnewitem"></a>
-
-###  createNewItem
-
-▸ **createNewItem**(): `T`
-
-*Inherited from [ReadonlyRepository](_repository_readonly_repository_.readonlyrepository.md).[createNewItem](_repository_readonly_repository_.readonlyrepository.md#createnewitem)*
-
-*Defined in repository/readonly-repository.ts:95*
-
-**Returns:** `T`
-
-___
-<a id="dosaveitems"></a>
-
-### `<Private>` doSaveItems
-
-▸ **doSaveItems**(itemsData: *`Array`<`any`>*, method: * "PUT" &#124; "POST"*, options?: *[HttpOptions](../interfaces/_services_http_service_.httpoptions.md)*): `Observable`<`Array`<`T`>>
-
-*Defined in repository/repository.ts:137*
-
-Does the actual saving to server for a list of items.
-
-**Parameters:**
-
-| Param | Type | Description |
-| ------ | ------ | ------ |
-| itemsData | `Array`<`any`> |  - |
-| method |  "PUT" &#124; "POST"|  - |
-| `Optional` options | [HttpOptions](../interfaces/_services_http_service_.httpoptions.md) |
-
-**Returns:** `Observable`<`Array`<`T`>>
-
-___
-<a id="emitentityhttperrorevent"></a>
-
-### `<Protected>` emitEntityHttpErrorEvent
-
-▸ **emitEntityHttpErrorEvent**(err: *`AjaxError`*): `void`
-
-*Inherited from [ReadonlyRepository](_repository_readonly_repository_.readonlyrepository.md).[emitEntityHttpErrorEvent](_repository_readonly_repository_.readonlyrepository.md#emitentityhttperrorevent)*
-
-*Defined in repository/readonly-repository.ts:486*
-
-**Parameters:**
-
-| Param | Type |
-| ------ | ------ |
-| err | `AjaxError` |
-
-**Returns:** `void`
-
-___
-<a id="getbaseurl"></a>
-
-### `<Protected>` getBaseUrl
-
-▸ **getBaseUrl**(query?: *[DataQuery](../interfaces/_dataset_data_query_.dataquery.md)*): `string`
-
-*Inherited from [ReadonlyRepository](_repository_readonly_repository_.readonlyrepository.md).[getBaseUrl](_repository_readonly_repository_.readonlyrepository.md#getbaseurl)*
-
-*Defined in repository/readonly-repository.ts:48*
-
-**Parameters:**
-
-| Param | Type |
-| ------ | ------ |
-| `Optional` query | [DataQuery](../interfaces/_dataset_data_query_.dataquery.md) |
-
-**Returns:** `string`
-
-___
-<a id="getendpointurl"></a>
-
-###  getEndpointUrl
-
-▸ **getEndpointUrl**(query?: *[DataQuery](../interfaces/_dataset_data_query_.dataquery.md)*): `string`
-
-*Inherited from [ReadonlyRepository](_repository_readonly_repository_.readonlyrepository.md).[getEndpointUrl](_repository_readonly_repository_.readonlyrepository.md#getendpointurl)*
-
-*Defined in repository/readonly-repository.ts:77*
-
-**Parameters:**
-
-| Param | Type |
-| ------ | ------ |
-| `Optional` query | [DataQuery](../interfaces/_dataset_data_query_.dataquery.md) |
-
-**Returns:** `string`
 
 ___
 <a id="getitembyid"></a>
 
 ###  getItemById
 
-▸ **getItemById**(itemId: * `string` &#124; `number`*, options?: *[DataOptions](../interfaces/_dataset_data_options_.dataoptions.md)*, params?: *`object`*): `Observable`<`T`>
+▸ **getItemById**T(entityConstructor: *[DataEntityConstructor](../interfaces/_entity_data_entity_base_.dataentityconstructor.md)<`T`>*, itemId: * `string` &#124; `number`*, options?: *[DataOptions](../interfaces/_dataset_data_options_.dataoptions.md)*, params?: *`object`*): `Observable`<`T`>
 
-*Inherited from [ReadonlyRepository](_repository_readonly_repository_.readonlyrepository.md).[getItemById](_repository_readonly_repository_.readonlyrepository.md#getitembyid)*
+*Defined in [services/paris.ts:381](https://github.com/Microsoft/paris/blob/bec33ed/lib/services/paris.ts#L381)*
 
-*Defined in repository/readonly-repository.ts:164*
+Gets an item by ID from backend and returns an Observable with the model
+*__example__*: Get a TodoItem with ID 1 const toDo$:Observable = paris.getItemById(TodoItem, 1); toDo$.subscribe((toDo:TodoItem) => console.log('Found TodoItem item: ', toDo);
 
+**Type parameters:**
+
+#### T :  [ModelBase](_models_model_base_.modelbase.md)
 **Parameters:**
 
-| Param | Type | Default value |
+| Param | Type | Description |
 | ------ | ------ | ------ |
-| itemId |  `string` &#124; `number`| - |
-| `Default value` options | [DataOptions](../interfaces/_dataset_data_options_.dataoptions.md) |  defaultDataOptions |
-| `Optional` params | `object` | - |
+| entityConstructor | [DataEntityConstructor](../interfaces/_entity_data_entity_base_.dataentityconstructor.md)<`T`> |  - |
+| itemId |  `string` &#124; `number`|  - |
+| `Optional` options | [DataOptions](../interfaces/_dataset_data_options_.dataoptions.md) |  - |
+| `Optional` params | `object` |  - |
 
 **Returns:** `Observable`<`T`>
 
 ___
-<a id="getsavemethod"></a>
+<a id="getmodelbaseconfig"></a>
 
-### `<Private>` getSaveMethod
+###  getModelBaseConfig
 
-▸ **getSaveMethod**(item: *`T`*): [RequestMethod](../modules/_services_http_service_.md#requestmethod)
+▸ **getModelBaseConfig**(entityConstructor: *[DataEntityType](../interfaces/_entity_data_entity_base_.dataentitytype.md)*): [EntityConfigBase](_entity_entity_config_base_.entityconfigbase.md)
 
-*Defined in repository/repository.ts:83*
+*Defined in [services/paris.ts:117](https://github.com/Microsoft/paris/blob/bec33ed/lib/services/paris.ts#L117)*
+
+Returns the configuration for the specified Entity/ValueObject class, if the specified class is indeed one of those.
 
 **Parameters:**
 
-| Param | Type |
-| ------ | ------ |
-| item | `T` |
+| Param | Type | Description |
+| ------ | ------ | ------ |
+| entityConstructor | [DataEntityType](../interfaces/_entity_data_entity_base_.dataentitytype.md) |   |
 
-**Returns:** [RequestMethod](../modules/_services_http_service_.md#requestmethod)
+**Returns:** [EntityConfigBase](_entity_entity_config_base_.entityconfigbase.md)
+
+___
+<a id="getrelateditem"></a>
+
+###  getRelatedItem
+
+▸ **getRelatedItem**TSource,TResult(relationshipConstructor: *`Function`*, item: *[ModelBase](_models_model_base_.modelbase.md)*, query?: *[DataQuery](../interfaces/_dataset_data_query_.dataquery.md)*, dataOptions?: *[DataOptions](../interfaces/_dataset_data_options_.dataoptions.md)*): `Observable`<`TResult`>
+
+*Defined in [services/paris.ts:439](https://github.com/Microsoft/paris/blob/bec33ed/lib/services/paris.ts#L439)*
+
+Gets an item that's related to another item, as defined in a relationship.
+*__example__*: Get an item for another item const toDoListId = 1; const toDoList$:Observable = paris.getItemById(TodoList, toDoListId);
+
+const toDoListHistory$:Observable = toDoList$.pipe( mergeMap((toDoList:TodoList) => paris.getRelatedItem<TodoList, ToDoListHistory>(TodoListItemsRelationship, toDoList)) );
+
+toDoListHistory$.subscribe((toDoListHistory$:ToDoListHistory) => console.log(`History for TodoList #${toDoListId}:`, toDoListHistory));
+
+**Type parameters:**
+
+#### TSource :  [ModelBase](_models_model_base_.modelbase.md)
+#### TResult :  [ModelBase](_models_model_base_.modelbase.md)
+**Parameters:**
+
+| Param | Type | Default value | Description |
+| ------ | ------ | ------ | ------ |
+| relationshipConstructor | `Function` | - |  - |
+| item | [ModelBase](_models_model_base_.modelbase.md) | - |  - |
+| `Optional` query | [DataQuery](../interfaces/_dataset_data_query_.dataquery.md) | - |  - |
+| `Default value` dataOptions | [DataOptions](../interfaces/_dataset_data_options_.dataoptions.md) |  defaultDataOptions |  - |
+
+**Returns:** `Observable`<`TResult`>
+
+___
+<a id="getrelationshiprepository"></a>
+
+###  getRelationshipRepository
+
+▸ **getRelationshipRepository**T,U(relationshipConstructor: *`Function`*): [RelationshipRepository](_repository_relationship_repository_.relationshiprepository.md)<`T`, `U`>
+
+*Defined in [services/paris.ts:96](https://github.com/Microsoft/paris/blob/bec33ed/lib/services/paris.ts#L96)*
+
+Returns a [RelationshipRepository](_repository_relationship_repository_.relationshiprepository.md) for the specified relationship class.
+
+**Type parameters:**
+
+#### T :  [ModelBase](_models_model_base_.modelbase.md)
+#### U :  [ModelBase](_models_model_base_.modelbase.md)
+**Parameters:**
+
+| Param | Type | Description |
+| ------ | ------ | ------ |
+| relationshipConstructor | `Function` |  Class that has a @EntityRelationship decorator |
+
+**Returns:** [RelationshipRepository](_repository_relationship_repository_.relationshiprepository.md)<`T`, `U`>
+
+___
+<a id="getrepository"></a>
+
+###  getRepository
+
+▸ **getRepository**T(entityConstructor: *[DataEntityConstructor](../interfaces/_entity_data_entity_base_.dataentityconstructor.md)<`T`>*):  [Repository](_repository_repository_.repository.md)<`T`> &#124; `null`
+
+*Defined in [services/paris.ts:71](https://github.com/Microsoft/paris/blob/bec33ed/lib/services/paris.ts#L71)*
+
+Returns the [Repository](_repository_repository_.repository.md) for the specified class. If no Repository can be found, returns null.
+
+**Type parameters:**
+
+#### T :  [ModelBase](_models_model_base_.modelbase.md)
+**Parameters:**
+
+| Param | Type | Description |
+| ------ | ------ | ------ |
+| entityConstructor | [DataEntityConstructor](../interfaces/_entity_data_entity_base_.dataentityconstructor.md)<`T`> |  A class, should have a decorator of either @Entity or @ValueObject. |
+
+**Returns:**  [Repository](_repository_repository_.repository.md)<`T`> &#124; `null`
+
+___
+<a id="getvalue"></a>
+
+###  getValue
+
+▸ **getValue**T(entityConstructor: *[DataEntityConstructor](../interfaces/_entity_data_entity_base_.dataentityconstructor.md)<`T`>*, valueId: *`any`*): `T`
+
+*Defined in [services/paris.ts:460](https://github.com/Microsoft/paris/blob/bec33ed/lib/services/paris.ts#L460)*
+
+Gets an entity value by its ID. The value has to be defined in the Entity's values property
+*__example__*: Get the value with id === 'open' from Entity ToDoStatus const openStatusId = 'open'; const toDoStatus = paris.getValue(ToDoStatus, openStatusId);
+
+console.log("TodoItem 'open' status: ", toDoStatus);
+
+**Type parameters:**
+
+#### T :  [ModelBase](_models_model_base_.modelbase.md)
+**Parameters:**
+
+| Param | Type | Description |
+| ------ | ------ | ------ |
+| entityConstructor | [DataEntityConstructor](../interfaces/_entity_data_entity_base_.dataentityconstructor.md)<`T`> |  - |
+| valueId | `any` |  - |
+
+**Returns:** `T`
 
 ___
 <a id="query"></a>
 
 ###  query
 
-▸ **query**(query?: *[DataQuery](../interfaces/_dataset_data_query_.dataquery.md)*, dataOptions?: *[DataOptions](../interfaces/_dataset_data_options_.dataoptions.md)*): `Observable`<[DataSet](../interfaces/_dataset_dataset_.dataset.md)<`T`>>
+▸ **query**T(entityConstructor: *[DataEntityConstructor](../interfaces/_entity_data_entity_base_.dataentityconstructor.md)<`T`>*, query?: *[DataQuery](../interfaces/_dataset_data_query_.dataquery.md)*, dataOptions?: *[DataOptions](../interfaces/_dataset_data_options_.dataoptions.md)*): `Observable`<[DataSet](../interfaces/_dataset_dataset_.dataset.md)<`T`>>
 
-*Inherited from [ReadonlyRepository](_repository_readonly_repository_.readonlyrepository.md).[query](_repository_readonly_repository_.readonlyrepository.md#query)*
+*Defined in [services/paris.ts:128](https://github.com/Microsoft/paris/blob/bec33ed/lib/services/paris.ts#L128)*
 
-*Defined in repository/readonly-repository.ts:111*
-
-**Parameters:**
-
-| Param | Type | Default value |
-| ------ | ------ | ------ |
-| `Optional` query | [DataQuery](../interfaces/_dataset_data_query_.dataquery.md) | - |
-| `Default value` dataOptions | [DataOptions](../interfaces/_dataset_data_options_.dataoptions.md) |  defaultDataOptions |
-
-**Returns:** `Observable`<[DataSet](../interfaces/_dataset_dataset_.dataset.md)<`T`>>
-
-___
-<a id="queryitem"></a>
-
-###  queryItem
-
-▸ **queryItem**(query: *[DataQuery](../interfaces/_dataset_data_query_.dataquery.md)*, dataOptions?: *[DataOptions](../interfaces/_dataset_data_options_.dataoptions.md)*): `Observable`<`T`>
-
-*Inherited from [ReadonlyRepository](_repository_readonly_repository_.readonlyrepository.md).[queryItem](_repository_readonly_repository_.readonlyrepository.md#queryitem)*
-
-*Defined in repository/readonly-repository.ts:118*
-
-**Parameters:**
-
-| Param | Type | Default value |
-| ------ | ------ | ------ |
-| query | [DataQuery](../interfaces/_dataset_data_query_.dataquery.md) | - |
-| `Default value` dataOptions | [DataOptions](../interfaces/_dataset_data_options_.dataoptions.md) |  defaultDataOptions |
-
-**Returns:** `Observable`<`T`>
-
-___
-<a id="remove"></a>
-
-###  remove
-
-▸ **remove**(items: *`Array`<`T`>*, options?: *[HttpOptions](../interfaces/_services_http_service_.httpoptions.md)*): `Observable`<`Array`<`T`>>
-
-*Defined in repository/repository.ts:201*
-
-**Parameters:**
-
-| Param | Type |
-| ------ | ------ |
-| items | `Array`<`T`> |
-| `Optional` options | [HttpOptions](../interfaces/_services_http_service_.httpoptions.md) |
-
-**Returns:** `Observable`<`Array`<`T`>>
-
-___
-<a id="removeitem"></a>
-
-###  removeItem
-
-▸ **removeItem**(item: *`T`*, options?: *[HttpOptions](../interfaces/_services_http_service_.httpoptions.md)*): `Observable`<`T`>
-
-*Defined in repository/repository.ts:159*
-
-**Parameters:**
-
-| Param | Type |
-| ------ | ------ |
-| item | `T` |
-| `Optional` options | [HttpOptions](../interfaces/_services_http_service_.httpoptions.md) |
-
-**Returns:** `Observable`<`T`>
-
-___
-<a id="save"></a>
-
-###  save
-
-▸ **save**(item: *`T`*, options?: *[HttpOptions](../interfaces/_services_http_service_.httpoptions.md)*, serializationData?: *`any`*): `Observable`<`T`>
-
-*Defined in repository/repository.ts:51*
-
-Saves an entity to the server
-
-**Parameters:**
-
-| Param | Type | Description |
-| ------ | ------ | ------ |
-| item | `T` |  - |
-| `Optional` options | [HttpOptions](../interfaces/_services_http_service_.httpoptions.md) |
-| `Optional` serializationData | `any` |  Any data to pass to serialize or serializeItem |
-
-**Returns:** `Observable`<`T`>
-
-___
-<a id="saveitems"></a>
-
-###  saveItems
-
-▸ **saveItems**(items: *`Array`<`T`>*, options?: *[HttpOptions](../interfaces/_services_http_service_.httpoptions.md)*): `Observable`<`Array`<`T`>>
-
-*Defined in repository/repository.ts:94*
-
-Saves multiple items to the server, all at once
-
-**Parameters:**
-
-| Param | Type | Description |
-| ------ | ------ | ------ |
-| items | `Array`<`T`> |  - |
-| `Optional` options | [HttpOptions](../interfaces/_services_http_service_.httpoptions.md) |
-
-**Returns:** `Observable`<`Array`<`T`>>
-
-___
-<a id="serializeitem"></a>
-
-###  serializeItem
-
-▸ **serializeItem**(item: *`T`*, serializationData?: *`any`*): `TRawData`
-
-*Inherited from [ReadonlyRepository](_repository_readonly_repository_.readonlyrepository.md).[serializeItem](_repository_readonly_repository_.readonlyrepository.md#serializeitem)*
-
-*Defined in repository/readonly-repository.ts:224*
-
-Creates a JSON object that can be saved to server, with the reverse logic of getItemModelData
-
-**Parameters:**
-
-| Param | Type | Description |
-| ------ | ------ | ------ |
-| item | `T` |  - |
-| `Optional` serializationData | `any` |
-
-**Returns:** `TRawData`
-
-___
-<a id="setallitems"></a>
-
-### `<Protected>` setAllItems
-
-▸ **setAllItems**(): `Observable`<`Array`<`T`>>
-
-*Inherited from [ReadonlyRepository](_repository_readonly_repository_.readonlyrepository.md).[setAllItems](_repository_readonly_repository_.readonlyrepository.md#setallitems)*
-
-*Defined in repository/readonly-repository.ts:81*
-
-**Returns:** `Observable`<`Array`<`T`>>
-
-___
-<a id="getmodeldata"></a>
-
-### `<Static>` getModelData
-
-▸ **getModelData**T,TRawData(rawData: *`TRawData`*, entity: *[IEntityConfigBase](../interfaces/_entity_entity_config_base_.ientityconfigbase.md)*, config: *[ParisConfig](../interfaces/_config_paris_config_.parisconfig.md)*, paris: *[Paris](_services_paris_.paris.md)*, options?: *[DataOptions](../interfaces/_dataset_data_options_.dataoptions.md)*, query?: *[DataQuery](../interfaces/_dataset_data_query_.dataquery.md)*): `Observable`<`T`>
-
-*Inherited from [ReadonlyRepository](_repository_readonly_repository_.readonlyrepository.md).[getModelData](_repository_readonly_repository_.readonlyrepository.md#getmodeldata)*
-
-*Defined in repository/readonly-repository.ts:240*
-
-Populates the item dataset with any sub @model. For example, if an ID is found for a property whose type is an entity, the property's value will be an instance of that entity, for the ID, not the ID.
+Fetches multiple item data from backend
 
 **Type parameters:**
 
 #### T :  [ModelBase](_models_model_base_.modelbase.md)
-#### TRawData :  `any`
 **Parameters:**
 
 | Param | Type | Default value | Description |
 | ------ | ------ | ------ | ------ |
-| rawData | `TRawData` | - |  - |
-| entity | [IEntityConfigBase](../interfaces/_entity_entity_config_base_.ientityconfigbase.md) | - |  - |
-| config | [ParisConfig](../interfaces/_config_paris_config_.parisconfig.md) | - |  - |
-| paris | [Paris](_services_paris_.paris.md) | - |  - |
-| `Default value` options | [DataOptions](../interfaces/_dataset_data_options_.dataoptions.md) |  defaultDataOptions |  - |
-| `Optional` query | [DataQuery](../interfaces/_dataset_data_query_.dataquery.md) | - |
+| entityConstructor | [DataEntityConstructor](../interfaces/_entity_data_entity_base_.dataentityconstructor.md)<`T`> | - |  The [Entity](../modules/_entity_entity_decorator_.md#entity) class for which to fetch data |
+| `Optional` query | [DataQuery](../interfaces/_dataset_data_query_.dataquery.md) | - |  object with configuration for the backend API, such as page, page size, order, or any custom data required |
+| `Default value` dataOptions | [DataOptions](../interfaces/_dataset_data_options_.dataoptions.md) |  defaultDataOptions |  General options for the query. |
 
-**Returns:** `Observable`<`T`>
+**Returns:** `Observable`<[DataSet](../interfaces/_dataset_dataset_.dataset.md)<`T`>>
+An Observable of DataSet<T>
 
 ___
-<a id="serializeitem-1"></a>
+<a id="queryforitem"></a>
 
-### `<Static>` serializeItem
+###  queryForItem
 
-▸ **serializeItem**TRawData(item: *`__type`*, entity: *[IEntityConfigBase](../interfaces/_entity_entity_config_base_.ientityconfigbase.md)*, paris: *[Paris](_services_paris_.paris.md)*, serializationData?: *`any`*): `TRawData`
+▸ **queryForItem**TSource,TResult(relationshipConstructor: *`Function`*, item: *`TSource`*, query?: *[DataQuery](../interfaces/_dataset_data_query_.dataquery.md)*, dataOptions?: *[DataOptions](../interfaces/_dataset_data_options_.dataoptions.md)*): `Observable`<[DataSet](../interfaces/_dataset_dataset_.dataset.md)<`TResult`>>
 
-*Inherited from [ReadonlyRepository](_repository_readonly_repository_.readonlyrepository.md).[serializeItem](_repository_readonly_repository_.readonlyrepository.md#serializeitem-1)*
+*Defined in [services/paris.ts:410](https://github.com/Microsoft/paris/blob/bec33ed/lib/services/paris.ts#L410)*
 
-*Defined in repository/readonly-repository.ts:442*
+Query items in a relationship - fetches multiple items that relate to a specified item.
+*__example__*: Get all the TodoItem items in a TodoList const toDoListId = 1; const toDoList$:Observable = paris.getItemById(TodoList, toDoListId);
 
-Serializes an object value
+const toDoListItems$:Observable<DataSet\> = toDoList$.pipe( mergeMap((toDoList:TodoList) => paris.queryForItem<TodoList, Todo>(TodoListItemsRelationship, toDoList)) );
+
+toDoListItems$.subscribe((toDoListItems:DataSet) =\> console.log(`Items in TodoList #${toDoListId}:`, toDoListItems.items));
 
 **Type parameters:**
 
-#### TRawData :  `any`
+#### TSource :  [ModelBase](_models_model_base_.modelbase.md)
+#### TResult :  [ModelBase](_models_model_base_.modelbase.md)
 **Parameters:**
 
 | Param | Type | Description |
 | ------ | ------ | ------ |
-| item | `__type` |  - |
-| entity | [IEntityConfigBase](../interfaces/_entity_entity_config_base_.ientityconfigbase.md) |
-| paris | [Paris](_services_paris_.paris.md) |
-| `Optional` serializationData | `any` |
+| relationshipConstructor | `Function` |  - |
+| item | `TSource` |  - |
+| `Optional` query | [DataQuery](../interfaces/_dataset_data_query_.dataquery.md) |  - |
+| `Optional` dataOptions | [DataOptions](../interfaces/_dataset_data_options_.dataoptions.md) |  - |
 
-**Returns:** `TRawData`
-
-___
-<a id="validateitem"></a>
-
-### `<Static>` validateItem
-
-▸ **validateItem**(item: *`__type`*, entity: *[IEntityConfigBase](../interfaces/_entity_entity_config_base_.ientityconfigbase.md)*): `boolean`
-
-*Inherited from [ReadonlyRepository](_repository_readonly_repository_.readonlyrepository.md).[validateItem](_repository_readonly_repository_.readonlyrepository.md#validateitem)*
-
-*Defined in repository/readonly-repository.ts:426*
-
-Validates that the specified item is valid, according to the requirements of the entity (or value object) it belongs to. Meaning, that it can be used as data for creating an instance of T.
-
-**Parameters:**
-
-| Param | Type | Description |
-| ------ | ------ | ------ |
-| item | `__type` |  - |
-| entity | [IEntityConfigBase](../interfaces/_entity_entity_config_base_.ientityconfigbase.md) |  - |
-
-**Returns:** `boolean`
+**Returns:** `Observable`<[DataSet](../interfaces/_dataset_dataset_.dataset.md)<`TResult`>>
 
 ___
 
