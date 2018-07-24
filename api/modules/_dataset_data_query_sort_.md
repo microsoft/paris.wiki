@@ -26,7 +26,7 @@
 
 **ΤDataSetOptionsSort**: *`Array`<[DataQuerySortField](../interfaces/_dataset_data_query_sort_.dataquerysortfield.md)>*
 
-*Defined in [dataset/data-query-sort.ts:1](https://github.com/Microsoft/paris/blob/07738f6/lib/dataset/data-query-sort.ts#L1)*
+*Defined in [dataset/data-query-sort.ts:1](https://github.com/Microsoft/paris/blob/953918e/lib/dataset/data-query-sort.ts#L1)*
 
 ___
 

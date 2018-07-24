@@ -27,7 +27,7 @@
 
 *Inherited from [EntityEvent](_events_entity_event_.entityevent.md).[entity](_events_entity_event_.entityevent.md#entity)*
 
-*Defined in [events/entity.event.ts:4](https://github.com/Microsoft/paris/blob/07738f6/lib/events/entity.event.ts#L4)*
+*Defined in [events/entity.event.ts:4](https://github.com/Microsoft/paris/blob/953918e/lib/events/entity.event.ts#L4)*
 
 ___
 <a id="items"></a>
@@ -36,7 +36,7 @@ ___
 
 **● items**: *`Array`<`any`>*
 
-*Defined in [events/remove-entities.event.ts:4](https://github.com/Microsoft/paris/blob/07738f6/lib/events/remove-entities.event.ts#L4)*
+*Defined in [events/remove-entities.event.ts:4](https://github.com/Microsoft/paris/blob/953918e/lib/events/remove-entities.event.ts#L4)*
 
 ___
 

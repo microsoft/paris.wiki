@@ -42,7 +42,7 @@
 
 **● allItems$**: *`Observable`<`Array`<`T`>>*
 
-*Defined in [repository/repository.interface.ts:15](https://github.com/Microsoft/paris/blob/07738f6/lib/repository/repository.interface.ts#L15)*
+*Defined in [repository/repository.interface.ts:15](https://github.com/Microsoft/paris/blob/953918e/lib/repository/repository.interface.ts#L15)*
 
 ___
 <a id="createitem"></a>
@@ -51,7 +51,7 @@ ___
 
 **● createItem**: *`function`*
 
-*Defined in [repository/repository.interface.ts:10](https://github.com/Microsoft/paris/blob/07738f6/lib/repository/repository.interface.ts#L10)*
+*Defined in [repository/repository.interface.ts:10](https://github.com/Microsoft/paris/blob/953918e/lib/repository/repository.interface.ts#L10)*
 
 #### Type declaration
 ▸(itemData: *`any`*): `Observable`<`Readonly`<`T`>>
@@ -71,7 +71,7 @@ ___
 
 **● createNewItem**: *`function`*
 
-*Defined in [repository/repository.interface.ts:11](https://github.com/Microsoft/paris/blob/07738f6/lib/repository/repository.interface.ts#L11)*
+*Defined in [repository/repository.interface.ts:11](https://github.com/Microsoft/paris/blob/953918e/lib/repository/repository.interface.ts#L11)*
 
 #### Type declaration
 ▸(): `T`
@@ -85,7 +85,7 @@ ___
 
 **● endpointName**: *`string`*
 
-*Defined in [repository/repository.interface.ts:16](https://github.com/Microsoft/paris/blob/07738f6/lib/repository/repository.interface.ts#L16)*
+*Defined in [repository/repository.interface.ts:16](https://github.com/Microsoft/paris/blob/953918e/lib/repository/repository.interface.ts#L16)*
 
 ___
 <a id="entity"></a>
@@ -94,7 +94,7 @@ ___
 
 **● entity**: *[IEntityConfigBase](_entity_entity_config_base_.ientityconfigbase.md)*
 
-*Defined in [repository/repository.interface.ts:9](https://github.com/Microsoft/paris/blob/07738f6/lib/repository/repository.interface.ts#L9)*
+*Defined in [repository/repository.interface.ts:9](https://github.com/Microsoft/paris/blob/953918e/lib/repository/repository.interface.ts#L9)*
 
 ___
 <a id="getendpointurl"></a>
@@ -103,7 +103,7 @@ ___
 
 **● getEndpointUrl**: *`function`*
 
-*Defined in [repository/repository.interface.ts:17](https://github.com/Microsoft/paris/blob/07738f6/lib/repository/repository.interface.ts#L17)*
+*Defined in [repository/repository.interface.ts:17](https://github.com/Microsoft/paris/blob/953918e/lib/repository/repository.interface.ts#L17)*
 
 #### Type declaration
 ▸(query?: *[DataQuery](_dataset_data_query_.dataquery.md)*): `string`
@@ -123,7 +123,7 @@ ___
 
 **● getItemById**: *`function`*
 
-*Defined in [repository/repository.interface.ts:12](https://github.com/Microsoft/paris/blob/07738f6/lib/repository/repository.interface.ts#L12)*
+*Defined in [repository/repository.interface.ts:12](https://github.com/Microsoft/paris/blob/953918e/lib/repository/repository.interface.ts#L12)*
 
 #### Type declaration
 ▸(id: *`any`*, options?: *[DataOptions](_dataset_data_options_.dataoptions.md)*, params?: *`object`*): `Observable`<`T`>
@@ -145,7 +145,7 @@ ___
 
 **● query**: *`function`*
 
-*Defined in [repository/repository.interface.ts:13](https://github.com/Microsoft/paris/blob/07738f6/lib/repository/repository.interface.ts#L13)*
+*Defined in [repository/repository.interface.ts:13](https://github.com/Microsoft/paris/blob/953918e/lib/repository/repository.interface.ts#L13)*
 
 #### Type declaration
 ▸(options?: *[DataQuery](_dataset_data_query_.dataquery.md)*): `Observable`<[DataSet](_dataset_dataset_.dataset.md)<`T`>>
@@ -165,7 +165,7 @@ ___
 
 **● serializeItem**: *`function`*
 
-*Defined in [repository/repository.interface.ts:14](https://github.com/Microsoft/paris/blob/07738f6/lib/repository/repository.interface.ts#L14)*
+*Defined in [repository/repository.interface.ts:14](https://github.com/Microsoft/paris/blob/953918e/lib/repository/repository.interface.ts#L14)*
 
 #### Type declaration
 ▸(item: *`T`*, serializationData?: *`any`*): `Object`

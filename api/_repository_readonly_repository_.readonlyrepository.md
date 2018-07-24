@@ -73,7 +73,7 @@
 
 ⊕ **new ReadonlyRepository**(entity: *[IEntityConfigBase](../interfaces/_entity_entity_config_base_.ientityconfigbase.md)*, entityBackendConfig: *[EntityBackendConfig](../interfaces/_entity_entity_config_.entitybackendconfig.md)<`TEntity`, `TRawData`>*, config: *[ParisConfig](../interfaces/_config_paris_config_.parisconfig.md)*, entityConstructor: *[DataEntityConstructor](../interfaces/_entity_data_entity_base_.dataentityconstructor.md)<`TEntity`>*, dataStore: *[DataStoreService](_services_data_store_service_.datastoreservice.md)*, paris: *[Paris](_services_paris_.paris.md)*): [ReadonlyRepository](_repository_readonly_repository_.readonlyrepository.md)
 
-*Defined in [repository/readonly-repository.ts:31](https://github.com/Microsoft/paris/blob/07738f6/lib/repository/readonly-repository.ts#L31)*
+*Defined in [repository/readonly-repository.ts:31](https://github.com/Microsoft/paris/blob/953918e/lib/repository/readonly-repository.ts#L31)*
 
 **Parameters:**
 
@@ -98,7 +98,7 @@ ___
 
 **● _allItems$**: *`Observable`<`Array`<`TEntity`>>*
 
-*Defined in [repository/readonly-repository.ts:43](https://github.com/Microsoft/paris/blob/07738f6/lib/repository/readonly-repository.ts#L43)*
+*Defined in [repository/readonly-repository.ts:43](https://github.com/Microsoft/paris/blob/953918e/lib/repository/readonly-repository.ts#L43)*
 
 ___
 <a id="_allitemssubject_"></a>
@@ -107,7 +107,7 @@ ___
 
 **● _allItemsSubject$**: *`Subject`<`Array`<`TEntity`>>*
 
-*Defined in [repository/readonly-repository.ts:47](https://github.com/Microsoft/paris/blob/07738f6/lib/repository/readonly-repository.ts#L47)*
+*Defined in [repository/readonly-repository.ts:47](https://github.com/Microsoft/paris/blob/953918e/lib/repository/readonly-repository.ts#L47)*
 
 ___
 <a id="_allvalues"></a>
@@ -116,7 +116,7 @@ ___
 
 **● _allValues**: *`Array`<`TEntity`>*
 
-*Defined in [repository/readonly-repository.ts:44](https://github.com/Microsoft/paris/blob/07738f6/lib/repository/readonly-repository.ts#L44)*
+*Defined in [repository/readonly-repository.ts:44](https://github.com/Microsoft/paris/blob/953918e/lib/repository/readonly-repository.ts#L44)*
 
 ___
 <a id="_allvaluesmap"></a>
@@ -125,7 +125,7 @@ ___
 
 **● _allValuesMap**: *`Map`<`string`, `TEntity`>*
 
-*Defined in [repository/readonly-repository.ts:45](https://github.com/Microsoft/paris/blob/07738f6/lib/repository/readonly-repository.ts#L45)*
+*Defined in [repository/readonly-repository.ts:45](https://github.com/Microsoft/paris/blob/953918e/lib/repository/readonly-repository.ts#L45)*
 
 ___
 <a id="_cache"></a>
@@ -134,7 +134,7 @@ ___
 
 **● _cache**: *[DataCache](_services_cache_.datacache.md)<`TEntity`>*
 
-*Defined in [repository/readonly-repository.ts:46](https://github.com/Microsoft/paris/blob/07738f6/lib/repository/readonly-repository.ts#L46)*
+*Defined in [repository/readonly-repository.ts:46](https://github.com/Microsoft/paris/blob/953918e/lib/repository/readonly-repository.ts#L46)*
 
 ___
 <a id="_errorsubject_"></a>
@@ -143,7 +143,7 @@ ___
 
 **● _errorSubject$**: *`Subject`<[EntityErrorEvent](../interfaces/_events_entity_error_event_.entityerrorevent.md)>*
 
-*Defined in [repository/readonly-repository.ts:30](https://github.com/Microsoft/paris/blob/07738f6/lib/repository/readonly-repository.ts#L30)*
+*Defined in [repository/readonly-repository.ts:30](https://github.com/Microsoft/paris/blob/953918e/lib/repository/readonly-repository.ts#L30)*
 
 ___
 <a id="config"></a>
@@ -152,7 +152,7 @@ ___
 
 **● config**: *[ParisConfig](../interfaces/_config_paris_config_.parisconfig.md)*
 
-*Defined in [repository/readonly-repository.ts:35](https://github.com/Microsoft/paris/blob/07738f6/lib/repository/readonly-repository.ts#L35)*
+*Defined in [repository/readonly-repository.ts:35](https://github.com/Microsoft/paris/blob/953918e/lib/repository/readonly-repository.ts#L35)*
 
 ___
 <a id="datastore"></a>
@@ -161,7 +161,7 @@ ___
 
 **● dataStore**: *[DataStoreService](_services_data_store_service_.datastoreservice.md)*
 
-*Defined in [repository/readonly-repository.ts:37](https://github.com/Microsoft/paris/blob/07738f6/lib/repository/readonly-repository.ts#L37)*
+*Defined in [repository/readonly-repository.ts:37](https://github.com/Microsoft/paris/blob/953918e/lib/repository/readonly-repository.ts#L37)*
 
 ___
 <a id="entity"></a>
@@ -172,7 +172,7 @@ ___
 
 *Implementation of [IReadonlyRepository](../interfaces/_repository_repository_interface_.ireadonlyrepository.md).[entity](../interfaces/_repository_repository_interface_.ireadonlyrepository.md#entity)*
 
-*Defined in [repository/readonly-repository.ts:33](https://github.com/Microsoft/paris/blob/07738f6/lib/repository/readonly-repository.ts#L33)*
+*Defined in [repository/readonly-repository.ts:33](https://github.com/Microsoft/paris/blob/953918e/lib/repository/readonly-repository.ts#L33)*
 
 ___
 <a id="entitybackendconfig"></a>
@@ -181,7 +181,7 @@ ___
 
 **● entityBackendConfig**: *[EntityBackendConfig](../interfaces/_entity_entity_config_.entitybackendconfig.md)<`TEntity`, `TRawData`>*
 
-*Defined in [repository/readonly-repository.ts:34](https://github.com/Microsoft/paris/blob/07738f6/lib/repository/readonly-repository.ts#L34)*
+*Defined in [repository/readonly-repository.ts:34](https://github.com/Microsoft/paris/blob/953918e/lib/repository/readonly-repository.ts#L34)*
 
 ___
 <a id="entityconstructor"></a>
@@ -190,7 +190,7 @@ ___
 
 **● entityConstructor**: *[DataEntityConstructor](../interfaces/_entity_data_entity_base_.dataentityconstructor.md)<`TEntity`>*
 
-*Defined in [repository/readonly-repository.ts:36](https://github.com/Microsoft/paris/blob/07738f6/lib/repository/readonly-repository.ts#L36)*
+*Defined in [repository/readonly-repository.ts:36](https://github.com/Microsoft/paris/blob/953918e/lib/repository/readonly-repository.ts#L36)*
 
 ___
 <a id="error_"></a>
@@ -199,7 +199,7 @@ ___
 
 **● error$**: *`Observable`<[EntityErrorEvent](../interfaces/_events_entity_error_event_.entityerrorevent.md)>*
 
-*Defined in [repository/readonly-repository.ts:31](https://github.com/Microsoft/paris/blob/07738f6/lib/repository/readonly-repository.ts#L31)*
+*Defined in [repository/readonly-repository.ts:31](https://github.com/Microsoft/paris/blob/953918e/lib/repository/readonly-repository.ts#L31)*
 
 ___
 <a id="paris"></a>
@@ -208,7 +208,7 @@ ___
 
 **● paris**: *[Paris](_services_paris_.paris.md)*
 
-*Defined in [repository/readonly-repository.ts:38](https://github.com/Microsoft/paris/blob/07738f6/lib/repository/readonly-repository.ts#L38)*
+*Defined in [repository/readonly-repository.ts:38](https://github.com/Microsoft/paris/blob/953918e/lib/repository/readonly-repository.ts#L38)*
 
 ___
 
@@ -220,7 +220,7 @@ ___
 
 getallItems$(): `Observable`<`Array`<`TEntity`>>
 
-*Defined in [repository/readonly-repository.ts:56](https://github.com/Microsoft/paris/blob/07738f6/lib/repository/readonly-repository.ts#L56)*
+*Defined in [repository/readonly-repository.ts:56](https://github.com/Microsoft/paris/blob/953918e/lib/repository/readonly-repository.ts#L56)*
 
 **Returns:** `Observable`<`Array`<`TEntity`>>
 
@@ -231,7 +231,7 @@ ___
 
 getcache(): [DataCache](_services_cache_.datacache.md)<`TEntity`>
 
-*Defined in [repository/readonly-repository.ts:66](https://github.com/Microsoft/paris/blob/07738f6/lib/repository/readonly-repository.ts#L66)*
+*Defined in [repository/readonly-repository.ts:66](https://github.com/Microsoft/paris/blob/953918e/lib/repository/readonly-repository.ts#L66)*
 
 **Returns:** [DataCache](_services_cache_.datacache.md)<`TEntity`>
 
@@ -242,7 +242,7 @@ ___
 
 getendpointName(): `string`
 
-*Defined in [repository/readonly-repository.ts:74](https://github.com/Microsoft/paris/blob/07738f6/lib/repository/readonly-repository.ts#L74)*
+*Defined in [repository/readonly-repository.ts:74](https://github.com/Microsoft/paris/blob/953918e/lib/repository/readonly-repository.ts#L74)*
 
 **Returns:** `string`
 
@@ -256,7 +256,7 @@ ___
 
 ▸ **clearAllValues**(): `void`
 
-*Defined in [repository/readonly-repository.ts:161](https://github.com/Microsoft/paris/blob/07738f6/lib/repository/readonly-repository.ts#L161)*
+*Defined in [repository/readonly-repository.ts:161](https://github.com/Microsoft/paris/blob/953918e/lib/repository/readonly-repository.ts#L161)*
 
 **Returns:** `void`
 
@@ -267,7 +267,7 @@ ___
 
 ▸ **clearCache**(): `void`
 
-*Defined in [repository/readonly-repository.ts:157](https://github.com/Microsoft/paris/blob/07738f6/lib/repository/readonly-repository.ts#L157)*
+*Defined in [repository/readonly-repository.ts:157](https://github.com/Microsoft/paris/blob/953918e/lib/repository/readonly-repository.ts#L157)*
 
 **Returns:** `void`
 
@@ -278,7 +278,7 @@ ___
 
 ▸ **createItem**(rawData: *`TRawData`*, options?: *[DataOptions](../interfaces/_dataset_data_options_.dataoptions.md)*, query?: *[DataQuery](../interfaces/_dataset_data_query_.dataquery.md)*): `Observable`<`TEntity`>
 
-*Defined in [repository/readonly-repository.ts:108](https://github.com/Microsoft/paris/blob/07738f6/lib/repository/readonly-repository.ts#L108)*
+*Defined in [repository/readonly-repository.ts:108](https://github.com/Microsoft/paris/blob/953918e/lib/repository/readonly-repository.ts#L108)*
 
 **Parameters:**
 
@@ -297,7 +297,7 @@ ___
 
 ▸ **createNewItem**(): `TEntity`
 
-*Defined in [repository/readonly-repository.ts:96](https://github.com/Microsoft/paris/blob/07738f6/lib/repository/readonly-repository.ts#L96)*
+*Defined in [repository/readonly-repository.ts:96](https://github.com/Microsoft/paris/blob/953918e/lib/repository/readonly-repository.ts#L96)*
 
 **Returns:** `TEntity`
 
@@ -308,7 +308,7 @@ ___
 
 ▸ **emitEntityHttpErrorEvent**(err: *`AjaxError`*): `void`
 
-*Defined in [repository/readonly-repository.ts:487](https://github.com/Microsoft/paris/blob/07738f6/lib/repository/readonly-repository.ts#L487)*
+*Defined in [repository/readonly-repository.ts:487](https://github.com/Microsoft/paris/blob/953918e/lib/repository/readonly-repository.ts#L487)*
 
 **Parameters:**
 
@@ -325,7 +325,7 @@ ___
 
 ▸ **getBaseUrl**(query?: *[DataQuery](../interfaces/_dataset_data_query_.dataquery.md)*): `string`
 
-*Defined in [repository/readonly-repository.ts:49](https://github.com/Microsoft/paris/blob/07738f6/lib/repository/readonly-repository.ts#L49)*
+*Defined in [repository/readonly-repository.ts:49](https://github.com/Microsoft/paris/blob/953918e/lib/repository/readonly-repository.ts#L49)*
 
 **Parameters:**
 
@@ -342,7 +342,7 @@ ___
 
 ▸ **getEndpointUrl**(query?: *[DataQuery](../interfaces/_dataset_data_query_.dataquery.md)*): `string`
 
-*Defined in [repository/readonly-repository.ts:78](https://github.com/Microsoft/paris/blob/07738f6/lib/repository/readonly-repository.ts#L78)*
+*Defined in [repository/readonly-repository.ts:78](https://github.com/Microsoft/paris/blob/953918e/lib/repository/readonly-repository.ts#L78)*
 
 **Parameters:**
 
@@ -359,7 +359,7 @@ ___
 
 ▸ **getItemById**(itemId: * `string` &#124; `number`*, options?: *[DataOptions](../interfaces/_dataset_data_options_.dataoptions.md)*, params?: *`object`*): `Observable`<`TEntity`>
 
-*Defined in [repository/readonly-repository.ts:165](https://github.com/Microsoft/paris/blob/07738f6/lib/repository/readonly-repository.ts#L165)*
+*Defined in [repository/readonly-repository.ts:165](https://github.com/Microsoft/paris/blob/953918e/lib/repository/readonly-repository.ts#L165)*
 
 **Parameters:**
 
@@ -378,7 +378,7 @@ ___
 
 ▸ **query**(query?: *[DataQuery](../interfaces/_dataset_data_query_.dataquery.md)*, dataOptions?: *[DataOptions](../interfaces/_dataset_data_options_.dataoptions.md)*): `Observable`<[DataSet](../interfaces/_dataset_dataset_.dataset.md)<`TEntity`>>
 
-*Defined in [repository/readonly-repository.ts:112](https://github.com/Microsoft/paris/blob/07738f6/lib/repository/readonly-repository.ts#L112)*
+*Defined in [repository/readonly-repository.ts:112](https://github.com/Microsoft/paris/blob/953918e/lib/repository/readonly-repository.ts#L112)*
 
 **Parameters:**
 
@@ -396,7 +396,7 @@ ___
 
 ▸ **queryItem**(query: *[DataQuery](../interfaces/_dataset_data_query_.dataquery.md)*, dataOptions?: *[DataOptions](../interfaces/_dataset_data_options_.dataoptions.md)*): `Observable`<`TEntity`>
 
-*Defined in [repository/readonly-repository.ts:119](https://github.com/Microsoft/paris/blob/07738f6/lib/repository/readonly-repository.ts#L119)*
+*Defined in [repository/readonly-repository.ts:119](https://github.com/Microsoft/paris/blob/953918e/lib/repository/readonly-repository.ts#L119)*
 
 **Parameters:**
 
@@ -414,7 +414,7 @@ ___
 
 ▸ **serializeItem**(item: *`TEntity`*, serializationData?: *`any`*): `TRawData`
 
-*Defined in [repository/readonly-repository.ts:225](https://github.com/Microsoft/paris/blob/07738f6/lib/repository/readonly-repository.ts#L225)*
+*Defined in [repository/readonly-repository.ts:225](https://github.com/Microsoft/paris/blob/953918e/lib/repository/readonly-repository.ts#L225)*
 
 Creates a JSON object that can be saved to server, with the reverse logic of getItemModelData
 
@@ -434,7 +434,7 @@ ___
 
 ▸ **setAllItems**(): `Observable`<`Array`<`TEntity`>>
 
-*Defined in [repository/readonly-repository.ts:82](https://github.com/Microsoft/paris/blob/07738f6/lib/repository/readonly-repository.ts#L82)*
+*Defined in [repository/readonly-repository.ts:82](https://github.com/Microsoft/paris/blob/953918e/lib/repository/readonly-repository.ts#L82)*
 
 **Returns:** `Observable`<`Array`<`TEntity`>>
 
@@ -445,7 +445,7 @@ ___
 
 ▸ **getModelData**T,TRawData(rawData: *`TRawData`*, entity: *[IEntityConfigBase](../interfaces/_entity_entity_config_base_.ientityconfigbase.md)*, config: *[ParisConfig](../interfaces/_config_paris_config_.parisconfig.md)*, paris: *[Paris](_services_paris_.paris.md)*, options?: *[DataOptions](../interfaces/_dataset_data_options_.dataoptions.md)*, query?: *[DataQuery](../interfaces/_dataset_data_query_.dataquery.md)*): `Observable`<`T`>
 
-*Defined in [repository/readonly-repository.ts:241](https://github.com/Microsoft/paris/blob/07738f6/lib/repository/readonly-repository.ts#L241)*
+*Defined in [repository/readonly-repository.ts:241](https://github.com/Microsoft/paris/blob/953918e/lib/repository/readonly-repository.ts#L241)*
 
 Populates the item dataset with any sub @model. For example, if an ID is found for a property whose type is an entity, the property's value will be an instance of that entity, for the ID, not the ID.
 
@@ -473,7 +473,7 @@ ___
 
 ▸ **serializeItem**TRawData(item: *`__type`*, entity: *[IEntityConfigBase](../interfaces/_entity_entity_config_base_.ientityconfigbase.md)*, paris: *[Paris](_services_paris_.paris.md)*, serializationData?: *`any`*): `TRawData`
 
-*Defined in [repository/readonly-repository.ts:443](https://github.com/Microsoft/paris/blob/07738f6/lib/repository/readonly-repository.ts#L443)*
+*Defined in [repository/readonly-repository.ts:443](https://github.com/Microsoft/paris/blob/953918e/lib/repository/readonly-repository.ts#L443)*
 
 Serializes an object value
 
@@ -498,7 +498,7 @@ ___
 
 ▸ **validateItem**(item: *`__type`*, entity: *[IEntityConfigBase](../interfaces/_entity_entity_config_base_.ientityconfigbase.md)*): `boolean`
 
-*Defined in [repository/readonly-repository.ts:427](https://github.com/Microsoft/paris/blob/07738f6/lib/repository/readonly-repository.ts#L427)*
+*Defined in [repository/readonly-repository.ts:427](https://github.com/Microsoft/paris/blob/953918e/lib/repository/readonly-repository.ts#L427)*
 
 Validates that the specified item is valid, according to the requirements of the entity (or value object) it belongs to. Meaning, that it can be used as data for creating an instance of T.
 

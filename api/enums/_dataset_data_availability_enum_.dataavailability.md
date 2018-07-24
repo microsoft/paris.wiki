@@ -20,7 +20,7 @@
 
 **available**: 
 
-*Defined in [dataset/data-availability.enum.ts:4](https://github.com/Microsoft/paris/blob/07738f6/lib/dataset/data-availability.enum.ts#L4)*
+*Defined in [dataset/data-availability.enum.ts:4](https://github.com/Microsoft/paris/blob/953918e/lib/dataset/data-availability.enum.ts#L4)*
 
 ___
 <a id="deep"></a>
@@ -29,7 +29,7 @@ ___
 
 **deep**: 
 
-*Defined in [dataset/data-availability.enum.ts:2](https://github.com/Microsoft/paris/blob/07738f6/lib/dataset/data-availability.enum.ts#L2)*
+*Defined in [dataset/data-availability.enum.ts:2](https://github.com/Microsoft/paris/blob/953918e/lib/dataset/data-availability.enum.ts#L2)*
 
 ___
 <a id="flat"></a>
@@ -38,7 +38,7 @@ ___
 
 **flat**: 
 
-*Defined in [dataset/data-availability.enum.ts:3](https://github.com/Microsoft/paris/blob/07738f6/lib/dataset/data-availability.enum.ts#L3)*
+*Defined in [dataset/data-availability.enum.ts:3](https://github.com/Microsoft/paris/blob/953918e/lib/dataset/data-availability.enum.ts#L3)*
 
 ___
 

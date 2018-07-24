@@ -37,7 +37,7 @@
 
 *Overrides [ModelBase](_models_model_base_.modelbase.md).[constructor](_models_model_base_.modelbase.md#constructor)*
 
-*Defined in [models/entity-model.base.ts:8](https://github.com/Microsoft/paris/blob/07738f6/lib/models/entity-model.base.ts#L8)*
+*Defined in [models/entity-model.base.ts:8](https://github.com/Microsoft/paris/blob/953918e/lib/models/entity-model.base.ts#L8)*
 
 **Parameters:**
 
@@ -59,7 +59,7 @@ ___
 
 *Inherited from [ModelBase](_models_model_base_.modelbase.md).[$parent](_models_model_base_.modelbase.md#_parent)*
 
-*Defined in [models/model.base.ts:3](https://github.com/Microsoft/paris/blob/07738f6/lib/models/model.base.ts#L3)*
+*Defined in [models/model.base.ts:3](https://github.com/Microsoft/paris/blob/953918e/lib/models/model.base.ts#L3)*
 
 ___
 <a id="id"></a>
@@ -72,7 +72,7 @@ ___
 
 *Overrides [ModelBase](_models_model_base_.modelbase.md).[id](_models_model_base_.modelbase.md#id)*
 
-*Defined in [models/entity-model.base.ts:8](https://github.com/Microsoft/paris/blob/07738f6/lib/models/entity-model.base.ts#L8)*
+*Defined in [models/entity-model.base.ts:8](https://github.com/Microsoft/paris/blob/953918e/lib/models/entity-model.base.ts#L8)*
 
 ___
 <a id="text"></a>
@@ -81,7 +81,7 @@ ___
 
 **● text**: *`string`*
 
-*Defined in [mock/todo.entity.ts:13](https://github.com/Microsoft/paris/blob/07738f6/lib/mock/todo.entity.ts#L13)*
+*Defined in [mock/todo.entity.ts:13](https://github.com/Microsoft/paris/blob/953918e/lib/mock/todo.entity.ts#L13)*
 
 ___
 <a id="time"></a>
@@ -90,7 +90,7 @@ ___
 
 **● time**: *`Date`*
 
-*Defined in [mock/todo.entity.ts:16](https://github.com/Microsoft/paris/blob/07738f6/lib/mock/todo.entity.ts#L16)*
+*Defined in [mock/todo.entity.ts:16](https://github.com/Microsoft/paris/blob/953918e/lib/mock/todo.entity.ts#L16)*
 
 ___
 

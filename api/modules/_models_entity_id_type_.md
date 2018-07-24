@@ -19,7 +19,7 @@
 **ΤEntityId**: * `string` &#124; `number`
 *
 
-*Defined in [models/entity-id.type.ts:1](https://github.com/Microsoft/paris/blob/07738f6/lib/models/entity-id.type.ts#L1)*
+*Defined in [models/entity-id.type.ts:1](https://github.com/Microsoft/paris/blob/953918e/lib/models/entity-id.type.ts#L1)*
 
 ___
 

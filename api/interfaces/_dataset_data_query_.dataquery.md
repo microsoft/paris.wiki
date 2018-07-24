@@ -25,7 +25,7 @@
 
 **● page**: *`number`*
 
-*Defined in [dataset/data-query.ts:4](https://github.com/Microsoft/paris/blob/07738f6/lib/dataset/data-query.ts#L4)*
+*Defined in [dataset/data-query.ts:4](https://github.com/Microsoft/paris/blob/953918e/lib/dataset/data-query.ts#L4)*
 
 ___
 <a id="pagesize"></a>
@@ -34,7 +34,7 @@ ___
 
 **● pageSize**: *`number`*
 
-*Defined in [dataset/data-query.ts:5](https://github.com/Microsoft/paris/blob/07738f6/lib/dataset/data-query.ts#L5)*
+*Defined in [dataset/data-query.ts:5](https://github.com/Microsoft/paris/blob/953918e/lib/dataset/data-query.ts#L5)*
 
 ___
 <a id="sortby"></a>
@@ -43,7 +43,7 @@ ___
 
 **● sortBy**: *[DataSetOptionsSort](../modules/_dataset_data_query_sort_.md#datasetoptionssort)*
 
-*Defined in [dataset/data-query.ts:6](https://github.com/Microsoft/paris/blob/07738f6/lib/dataset/data-query.ts#L6)*
+*Defined in [dataset/data-query.ts:6](https://github.com/Microsoft/paris/blob/953918e/lib/dataset/data-query.ts#L6)*
 
 ___
 <a id="where"></a>
@@ -53,7 +53,7 @@ ___
 **● where**: * `object` &#124; `string`
 *
 
-*Defined in [dataset/data-query.ts:7](https://github.com/Microsoft/paris/blob/07738f6/lib/dataset/data-query.ts#L7)*
+*Defined in [dataset/data-query.ts:7](https://github.com/Microsoft/paris/blob/953918e/lib/dataset/data-query.ts#L7)*
 
 ___
 

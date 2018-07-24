@@ -29,7 +29,7 @@
 **ΤEntityConfigFunctionOrValue**: * `function` &#124; `string`
 *
 
-*Defined in [entity/entity.config.ts:154](https://github.com/Microsoft/paris/blob/07738f6/lib/entity/entity.config.ts#L154)*
+*Defined in [entity/entity.config.ts:154](https://github.com/Microsoft/paris/blob/953918e/lib/entity/entity.config.ts#L154)*
 
 ___
 

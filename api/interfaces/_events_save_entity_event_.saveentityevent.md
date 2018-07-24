@@ -29,7 +29,7 @@
 
 *Inherited from [EntityEvent](_events_entity_event_.entityevent.md).[entity](_events_entity_event_.entityevent.md#entity)*
 
-*Defined in [events/entity.event.ts:4](https://github.com/Microsoft/paris/blob/07738f6/lib/events/entity.event.ts#L4)*
+*Defined in [events/entity.event.ts:4](https://github.com/Microsoft/paris/blob/953918e/lib/events/entity.event.ts#L4)*
 
 ___
 <a id="isnew"></a>
@@ -38,7 +38,7 @@ ___
 
 **● isNew**: *`boolean`*
 
-*Defined in [events/save-entity.event.ts:6](https://github.com/Microsoft/paris/blob/07738f6/lib/events/save-entity.event.ts#L6)*
+*Defined in [events/save-entity.event.ts:6](https://github.com/Microsoft/paris/blob/953918e/lib/events/save-entity.event.ts#L6)*
 
 ___
 <a id="newvalue"></a>
@@ -47,7 +47,7 @@ ___
 
 **● newValue**: *`any`*
 
-*Defined in [events/save-entity.event.ts:4](https://github.com/Microsoft/paris/blob/07738f6/lib/events/save-entity.event.ts#L4)*
+*Defined in [events/save-entity.event.ts:4](https://github.com/Microsoft/paris/blob/953918e/lib/events/save-entity.event.ts#L4)*
 
 ___
 <a id="previousvalue"></a>
@@ -56,7 +56,7 @@ ___
 
 **● previousValue**: *`any`*
 
-*Defined in [events/save-entity.event.ts:5](https://github.com/Microsoft/paris/blob/07738f6/lib/events/save-entity.event.ts#L5)*
+*Defined in [events/save-entity.event.ts:5](https://github.com/Microsoft/paris/blob/953918e/lib/events/save-entity.event.ts#L5)*
 
 ___
 

@@ -23,7 +23,7 @@
 
 **● direction**: *[DataQuerySortDirection](../enums/_dataset_data_query_sort_.dataquerysortdirection.md)*
 
-*Defined in [dataset/data-query-sort.ts:5](https://github.com/Microsoft/paris/blob/07738f6/lib/dataset/data-query-sort.ts#L5)*
+*Defined in [dataset/data-query-sort.ts:5](https://github.com/Microsoft/paris/blob/953918e/lib/dataset/data-query-sort.ts#L5)*
 
 ___
 <a id="field"></a>
@@ -32,7 +32,7 @@ ___
 
 **● field**: *`string`*
 
-*Defined in [dataset/data-query-sort.ts:4](https://github.com/Microsoft/paris/blob/07738f6/lib/dataset/data-query-sort.ts#L4)*
+*Defined in [dataset/data-query-sort.ts:4](https://github.com/Microsoft/paris/blob/953918e/lib/dataset/data-query-sort.ts#L4)*
 
 ___
 

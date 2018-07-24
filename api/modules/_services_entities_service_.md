@@ -22,7 +22,7 @@
 
 **● entitiesService**: *[EntitiesService](../classes/_services_entities_service_.entitiesservice.md)* =  new EntitiesService()
 
-*Defined in [services/entities.service.ts:6](https://github.com/Microsoft/paris/blob/07738f6/lib/services/entities.service.ts#L6)*
+*Defined in [services/entities.service.ts:6](https://github.com/Microsoft/paris/blob/953918e/lib/services/entities.service.ts#L6)*
 
 ___
 

@@ -18,7 +18,7 @@
 
 **● expect**: *`ExpectStatic`* =  chai.expect
 
-*Defined in [services/paris.spec.ts:12](https://github.com/Microsoft/paris/blob/07738f6/lib/services/paris.spec.ts#L12)*
+*Defined in [services/paris.spec.ts:12](https://github.com/Microsoft/paris/blob/953918e/lib/services/paris.spec.ts#L12)*
 
 ___
 

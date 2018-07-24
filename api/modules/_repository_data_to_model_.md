@@ -20,7 +20,7 @@
 
 ▸ **modelArray**T,R(data: *`Array`<`any`>*, entityConstructor: *[DataEntityConstructor](../interfaces/_entity_data_entity_base_.dataentityconstructor.md)<`T`>*, paris: *[Paris](../classes/_services_paris_.paris.md)*, dataOptions?: *[DataOptions](../interfaces/_dataset_data_options_.dataoptions.md)*, query?: *[DataQuery](../interfaces/_dataset_data_query_.dataquery.md)*): `Observable`<`Array`<`T`>>
 
-*Defined in [repository/data-to-model.ts:35](https://github.com/Microsoft/paris/blob/07738f6/lib/repository/data-to-model.ts#L35)*
+*Defined in [repository/data-to-model.ts:35](https://github.com/Microsoft/paris/blob/953918e/lib/repository/data-to-model.ts#L35)*
 
 **Type parameters:**
 
@@ -45,7 +45,7 @@ ___
 
 ▸ **modelItem**T,R(entityConstructor: *[DataEntityConstructor](../interfaces/_entity_data_entity_base_.dataentityconstructor.md)<`T`>*, data: *`R`*, paris: *[Paris](../classes/_services_paris_.paris.md)*, dataOptions?: *[DataOptions](../interfaces/_dataset_data_options_.dataoptions.md)*, query?: *[DataQuery](../interfaces/_dataset_data_query_.dataquery.md)*): `Observable`<`T`>
 
-*Defined in [repository/data-to-model.ts:51](https://github.com/Microsoft/paris/blob/07738f6/lib/repository/data-to-model.ts#L51)*
+*Defined in [repository/data-to-model.ts:51](https://github.com/Microsoft/paris/blob/953918e/lib/repository/data-to-model.ts#L51)*
 
 **Type parameters:**
 
@@ -70,7 +70,7 @@ ___
 
 ▸ **rawDataToDataSet**T,R(rawDataSet: *`any`*, entityConstructor: *[DataEntityConstructor](../interfaces/_entity_data_entity_base_.dataentityconstructor.md)<`T`>*, allItemsProperty: *`string`*, paris: *[Paris](../classes/_services_paris_.paris.md)*, dataOptions?: *[DataOptions](../interfaces/_dataset_data_options_.dataoptions.md)*, query?: *[DataQuery](../interfaces/_dataset_data_query_.dataquery.md)*): `Observable`<[DataSet](../interfaces/_dataset_dataset_.dataset.md)<`T`>>
 
-*Defined in [repository/data-to-model.ts:11](https://github.com/Microsoft/paris/blob/07738f6/lib/repository/data-to-model.ts#L11)*
+*Defined in [repository/data-to-model.ts:11](https://github.com/Microsoft/paris/blob/953918e/lib/repository/data-to-model.ts#L11)*
 
 **Type parameters:**
 

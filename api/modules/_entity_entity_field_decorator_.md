@@ -18,7 +18,7 @@
 
 ▸ **EntityField**(fieldConfig?: *[FieldConfig](../interfaces/_entity_entity_field_config_.fieldconfig.md)*): `PropertyDecorator`
 
-*Defined in [entity/entity-field.decorator.ts:6](https://github.com/Microsoft/paris/blob/07738f6/lib/entity/entity-field.decorator.ts#L6)*
+*Defined in [entity/entity-field.decorator.ts:6](https://github.com/Microsoft/paris/blob/953918e/lib/entity/entity-field.decorator.ts#L6)*
 
 **Parameters:**
 

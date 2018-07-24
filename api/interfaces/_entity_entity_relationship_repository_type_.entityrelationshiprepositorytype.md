@@ -32,7 +32,7 @@
 
 *Inherited from [IEntityRelationshipRepositoryType](_entity_entity_relationship_repository_type_.ientityrelationshiprepositorytype.md).[allowedTypes](_entity_entity_relationship_repository_type_.ientityrelationshiprepositorytype.md#allowedtypes)*
 
-*Defined in [entity/entity-relationship-repository-type.ts:16](https://github.com/Microsoft/paris/blob/07738f6/lib/entity/entity-relationship-repository-type.ts#L16)*
+*Defined in [entity/entity-relationship-repository-type.ts:16](https://github.com/Microsoft/paris/blob/953918e/lib/entity/entity-relationship-repository-type.ts#L16)*
 
 ___
 <a id="dataentitytype"></a>
@@ -43,7 +43,7 @@ ___
 
 *Overrides [IEntityRelationshipRepositoryType](_entity_entity_relationship_repository_type_.ientityrelationshiprepositorytype.md).[dataEntityType](_entity_entity_relationship_repository_type_.ientityrelationshiprepositorytype.md#dataentitytype)*
 
-*Defined in [entity/entity-relationship-repository-type.ts:8](https://github.com/Microsoft/paris/blob/07738f6/lib/entity/entity-relationship-repository-type.ts#L8)*
+*Defined in [entity/entity-relationship-repository-type.ts:8](https://github.com/Microsoft/paris/blob/953918e/lib/entity/entity-relationship-repository-type.ts#L8)*
 
 ___
 <a id="relationshipconfig"></a>
@@ -54,7 +54,7 @@ ___
 
 *Overrides [IEntityRelationshipRepositoryType](_entity_entity_relationship_repository_type_.ientityrelationshiprepositorytype.md).[relationshipConfig](_entity_entity_relationship_repository_type_.ientityrelationshiprepositorytype.md#relationshipconfig)*
 
-*Defined in [entity/entity-relationship-repository-type.ts:9](https://github.com/Microsoft/paris/blob/07738f6/lib/entity/entity-relationship-repository-type.ts#L9)*
+*Defined in [entity/entity-relationship-repository-type.ts:9](https://github.com/Microsoft/paris/blob/953918e/lib/entity/entity-relationship-repository-type.ts#L9)*
 
 ___
 <a id="sourceentitytype"></a>
@@ -65,7 +65,7 @@ ___
 
 *Overrides [IEntityRelationshipRepositoryType](_entity_entity_relationship_repository_type_.ientityrelationshiprepositorytype.md).[sourceEntityType](_entity_entity_relationship_repository_type_.ientityrelationshiprepositorytype.md#sourceentitytype)*
 
-*Defined in [entity/entity-relationship-repository-type.ts:7](https://github.com/Microsoft/paris/blob/07738f6/lib/entity/entity-relationship-repository-type.ts#L7)*
+*Defined in [entity/entity-relationship-repository-type.ts:7](https://github.com/Microsoft/paris/blob/953918e/lib/entity/entity-relationship-repository-type.ts#L7)*
 
 ___
 

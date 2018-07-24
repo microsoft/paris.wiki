@@ -36,7 +36,7 @@
 
 *Overrides [DataEntityType](_entity_data_entity_base_.dataentitytype.md).[constructor](_entity_data_entity_base_.dataentitytype.md#constructor)*
 
-*Defined in [entity/data-entity.base.ts:6](https://github.com/Microsoft/paris/blob/07738f6/lib/entity/data-entity.base.ts#L6)*
+*Defined in [entity/data-entity.base.ts:6](https://github.com/Microsoft/paris/blob/953918e/lib/entity/data-entity.base.ts#L6)*
 
 **Parameters:**
 
@@ -59,7 +59,7 @@ ___
 
 *Inherited from [DataEntityType](_entity_data_entity_base_.dataentitytype.md).[entityConfig](_entity_data_entity_base_.dataentitytype.md#entityconfig)*
 
-*Defined in [entity/data-entity.base.ts:14](https://github.com/Microsoft/paris/blob/07738f6/lib/entity/data-entity.base.ts#L14)*
+*Defined in [entity/data-entity.base.ts:14](https://github.com/Microsoft/paris/blob/953918e/lib/entity/data-entity.base.ts#L14)*
 
 ___
 <a id="pluralname"></a>
@@ -70,7 +70,7 @@ ___
 
 *Inherited from [DataEntityType](_entity_data_entity_base_.dataentitytype.md).[pluralName](_entity_data_entity_base_.dataentitytype.md#pluralname)*
 
-*Defined in [entity/data-entity.base.ts:13](https://github.com/Microsoft/paris/blob/07738f6/lib/entity/data-entity.base.ts#L13)*
+*Defined in [entity/data-entity.base.ts:13](https://github.com/Microsoft/paris/blob/953918e/lib/entity/data-entity.base.ts#L13)*
 
 ___
 <a id="singularname"></a>
@@ -81,7 +81,7 @@ ___
 
 *Inherited from [DataEntityType](_entity_data_entity_base_.dataentitytype.md).[singularName](_entity_data_entity_base_.dataentitytype.md#singularname)*
 
-*Defined in [entity/data-entity.base.ts:12](https://github.com/Microsoft/paris/blob/07738f6/lib/entity/data-entity.base.ts#L12)*
+*Defined in [entity/data-entity.base.ts:12](https://github.com/Microsoft/paris/blob/953918e/lib/entity/data-entity.base.ts#L12)*
 
 ___
 <a id="valueobjectconfig"></a>
@@ -92,7 +92,7 @@ ___
 
 *Inherited from [DataEntityType](_entity_data_entity_base_.dataentitytype.md).[valueObjectConfig](_entity_data_entity_base_.dataentitytype.md#valueobjectconfig)*
 
-*Defined in [entity/data-entity.base.ts:15](https://github.com/Microsoft/paris/blob/07738f6/lib/entity/data-entity.base.ts#L15)*
+*Defined in [entity/data-entity.base.ts:15](https://github.com/Microsoft/paris/blob/953918e/lib/entity/data-entity.base.ts#L15)*
 
 ___
 

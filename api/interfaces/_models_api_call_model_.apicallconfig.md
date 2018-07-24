@@ -41,7 +41,7 @@
 
 *Inherited from [ApiCallBackendConfigInterface](_models_api_call_backend_config_interface_.apicallbackendconfiginterface.md).[baseUrl](_models_api_call_backend_config_interface_.apicallbackendconfiginterface.md#baseurl)*
 
-*Defined in [models/api-call-backend-config.interface.ts:9](https://github.com/Microsoft/paris/blob/07738f6/lib/models/api-call-backend-config.interface.ts#L9)*
+*Defined in [models/api-call-backend-config.interface.ts:9](https://github.com/Microsoft/paris/blob/953918e/lib/models/api-call-backend-config.interface.ts#L9)*
 
 ___
 <a id="cache"></a>
@@ -53,7 +53,7 @@ ___
 
 *Inherited from [ApiCallBackendConfigInterface](_models_api_call_backend_config_interface_.apicallbackendconfiginterface.md).[cache](_models_api_call_backend_config_interface_.apicallbackendconfiginterface.md#cache)*
 
-*Defined in [models/api-call-backend-config.interface.ts:8](https://github.com/Microsoft/paris/blob/07738f6/lib/models/api-call-backend-config.interface.ts#L8)*
+*Defined in [models/api-call-backend-config.interface.ts:8](https://github.com/Microsoft/paris/blob/953918e/lib/models/api-call-backend-config.interface.ts#L8)*
 
 ___
 <a id="endpoint"></a>
@@ -64,7 +64,7 @@ ___
 
 *Inherited from [ApiCallBackendConfigInterface](_models_api_call_backend_config_interface_.apicallbackendconfiginterface.md).[endpoint](_models_api_call_backend_config_interface_.apicallbackendconfiginterface.md#endpoint)*
 
-*Defined in [models/api-call-backend-config.interface.ts:7](https://github.com/Microsoft/paris/blob/07738f6/lib/models/api-call-backend-config.interface.ts#L7)*
+*Defined in [models/api-call-backend-config.interface.ts:7](https://github.com/Microsoft/paris/blob/953918e/lib/models/api-call-backend-config.interface.ts#L7)*
 
 ___
 <a id="fixeddata"></a>
@@ -75,7 +75,7 @@ ___
 
 *Inherited from [ApiCallBackendConfigInterface](_models_api_call_backend_config_interface_.apicallbackendconfiginterface.md).[fixedData](_models_api_call_backend_config_interface_.apicallbackendconfiginterface.md#fixeddata)*
 
-*Defined in [models/api-call-backend-config.interface.ts:10](https://github.com/Microsoft/paris/blob/07738f6/lib/models/api-call-backend-config.interface.ts#L10)*
+*Defined in [models/api-call-backend-config.interface.ts:10](https://github.com/Microsoft/paris/blob/953918e/lib/models/api-call-backend-config.interface.ts#L10)*
 
 #### Type declaration
 
@@ -88,7 +88,7 @@ ___
 
 **● method**: *[RequestMethod](../modules/_services_http_service_.md#requestmethod)*
 
-*Defined in [models/api-call.model.ts:17](https://github.com/Microsoft/paris/blob/07738f6/lib/models/api-call.model.ts#L17)*
+*Defined in [models/api-call.model.ts:17](https://github.com/Microsoft/paris/blob/953918e/lib/models/api-call.model.ts#L17)*
 
 ___
 <a id="name"></a>
@@ -97,7 +97,7 @@ ___
 
 **● name**: *`string`*
 
-*Defined in [models/api-call.model.ts:14](https://github.com/Microsoft/paris/blob/07738f6/lib/models/api-call.model.ts#L14)*
+*Defined in [models/api-call.model.ts:14](https://github.com/Microsoft/paris/blob/953918e/lib/models/api-call.model.ts#L14)*
 
 ___
 <a id="parse"></a>
@@ -106,7 +106,7 @@ ___
 
 **● parse**: *`function`*
 
-*Defined in [models/api-call.model.ts:16](https://github.com/Microsoft/paris/blob/07738f6/lib/models/api-call.model.ts#L16)*
+*Defined in [models/api-call.model.ts:16](https://github.com/Microsoft/paris/blob/953918e/lib/models/api-call.model.ts#L16)*
 
 #### Type declaration
 ▸(data?: *`any`*, input?: *`TInput`*): `TResult`
@@ -129,7 +129,7 @@ ___
 
 *Inherited from [ApiCallBackendConfigInterface](_models_api_call_backend_config_interface_.apicallbackendconfiginterface.md).[parseData](_models_api_call_backend_config_interface_.apicallbackendconfiginterface.md#parsedata)*
 
-*Defined in [models/api-call-backend-config.interface.ts:12](https://github.com/Microsoft/paris/blob/07738f6/lib/models/api-call-backend-config.interface.ts#L12)*
+*Defined in [models/api-call-backend-config.interface.ts:12](https://github.com/Microsoft/paris/blob/953918e/lib/models/api-call-backend-config.interface.ts#L12)*
 
 #### Type declaration
 ▸(data: *`TRawData`*, config?: *[ParisConfig](_config_paris_config_.parisconfig.md)*, query?: *[DataQuery](_dataset_data_query_.dataquery.md)*): `TResult`
@@ -151,7 +151,7 @@ ___
 
 **● parseQuery**: *`function`*
 
-*Defined in [models/api-call.model.ts:15](https://github.com/Microsoft/paris/blob/07738f6/lib/models/api-call.model.ts#L15)*
+*Defined in [models/api-call.model.ts:15](https://github.com/Microsoft/paris/blob/953918e/lib/models/api-call.model.ts#L15)*
 
 #### Type declaration
 ▸(input: *`TInput`*): [HttpOptions](_services_http_service_.httpoptions.md)
@@ -173,7 +173,7 @@ ___
 
 *Inherited from [ApiCallBackendConfigInterface](_models_api_call_backend_config_interface_.apicallbackendconfiginterface.md).[separateArrayParams](_models_api_call_backend_config_interface_.apicallbackendconfiginterface.md#separatearrayparams)*
 
-*Defined in [models/api-call-backend-config.interface.ts:11](https://github.com/Microsoft/paris/blob/07738f6/lib/models/api-call-backend-config.interface.ts#L11)*
+*Defined in [models/api-call-backend-config.interface.ts:11](https://github.com/Microsoft/paris/blob/953918e/lib/models/api-call-backend-config.interface.ts#L11)*
 
 ___
 <a id="timeout"></a>
@@ -182,7 +182,7 @@ ___
 
 **● timeout**: *`number`*
 
-*Defined in [models/api-call.model.ts:18](https://github.com/Microsoft/paris/blob/07738f6/lib/models/api-call.model.ts#L18)*
+*Defined in [models/api-call.model.ts:18](https://github.com/Microsoft/paris/blob/953918e/lib/models/api-call.model.ts#L18)*
 
 ___
 <a id="type"></a>
@@ -191,14 +191,14 @@ ___
 
 **● type**: *`object`*
 
-*Defined in [models/api-call.model.ts:19](https://github.com/Microsoft/paris/blob/07738f6/lib/models/api-call.model.ts#L19)*
+*Defined in [models/api-call.model.ts:19](https://github.com/Microsoft/paris/blob/953918e/lib/models/api-call.model.ts#L19)*
 
 #### Type declaration
 
  constructor : function
 ⊕ **new __type**(): `TResult`
 
-*Defined in [models/api-call.model.ts:19](https://github.com/Microsoft/paris/blob/07738f6/lib/models/api-call.model.ts#L19)*
+*Defined in [models/api-call.model.ts:19](https://github.com/Microsoft/paris/blob/953918e/lib/models/api-call.model.ts#L19)*
 
 **Returns:** `TResult`
 

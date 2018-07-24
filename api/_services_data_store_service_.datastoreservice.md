@@ -29,7 +29,7 @@
 
 ⊕ **new DataStoreService**(config: *[ParisConfig](../interfaces/_config_paris_config_.parisconfig.md)*): [DataStoreService](_services_data_store_service_.datastoreservice.md)
 
-*Defined in [services/data-store.service.ts:8](https://github.com/Microsoft/paris/blob/07738f6/lib/services/data-store.service.ts#L8)*
+*Defined in [services/data-store.service.ts:8](https://github.com/Microsoft/paris/blob/953918e/lib/services/data-store.service.ts#L8)*
 
 **Parameters:**
 
@@ -49,7 +49,7 @@ ___
 
 ▸ **delete**(endpoint: *`string`*, data?: *[HttpOptions](../interfaces/_services_http_service_.httpoptions.md)*, baseUrl?: *`string`*, httpConfig?: *`AjaxRequest`*): `Observable`<`any`>
 
-*Defined in [services/data-store.service.ts:20](https://github.com/Microsoft/paris/blob/07738f6/lib/services/data-store.service.ts#L20)*
+*Defined in [services/data-store.service.ts:20](https://github.com/Microsoft/paris/blob/953918e/lib/services/data-store.service.ts#L20)*
 
 **Parameters:**
 
@@ -69,7 +69,7 @@ ___
 
 ▸ **get**T(endpoint: *`string`*, data?: *[HttpOptions](../interfaces/_services_http_service_.httpoptions.md)*, baseUrl?: *`string`*, httpConfig?: *`AjaxRequest`*): `Observable`<`T`>
 
-*Defined in [services/data-store.service.ts:12](https://github.com/Microsoft/paris/blob/07738f6/lib/services/data-store.service.ts#L12)*
+*Defined in [services/data-store.service.ts:12](https://github.com/Microsoft/paris/blob/953918e/lib/services/data-store.service.ts#L12)*
 
 **Type parameters:**
 
@@ -92,7 +92,7 @@ ___
 
 ▸ **request**T(method: *[RequestMethod](../modules/_services_http_service_.md#requestmethod)*, endpoint: *`string`*, data?: *[HttpOptions](../interfaces/_services_http_service_.httpoptions.md)*, baseUrl?: *`string`*, httpConfig?: *`AjaxRequest`*): `Observable`<`T`>
 
-*Defined in [services/data-store.service.ts:24](https://github.com/Microsoft/paris/blob/07738f6/lib/services/data-store.service.ts#L24)*
+*Defined in [services/data-store.service.ts:24](https://github.com/Microsoft/paris/blob/953918e/lib/services/data-store.service.ts#L24)*
 
 **Type parameters:**
 
@@ -116,7 +116,7 @@ ___
 
 ▸ **save**T(endpoint: *`string`*, method?: *[RequestMethod](../modules/_services_http_service_.md#requestmethod)*, data?: *[HttpOptions](../interfaces/_services_http_service_.httpoptions.md)*, baseUrl?: *`string`*, httpConfig?: *`AjaxRequest`*): `Observable`<`T`>
 
-*Defined in [services/data-store.service.ts:16](https://github.com/Microsoft/paris/blob/07738f6/lib/services/data-store.service.ts#L16)*
+*Defined in [services/data-store.service.ts:16](https://github.com/Microsoft/paris/blob/953918e/lib/services/data-store.service.ts#L16)*
 
 **Type parameters:**
 

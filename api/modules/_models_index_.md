@@ -18,7 +18,7 @@
 
 **ΤIndex**: *`object`*
 
-*Defined in [models/index.ts:1](https://github.com/Microsoft/paris/blob/07738f6/lib/models/index.ts#L1)*
+*Defined in [models/index.ts:1](https://github.com/Microsoft/paris/blob/953918e/lib/models/index.ts#L1)*
 
 #### Type declaration
 

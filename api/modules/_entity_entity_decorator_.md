@@ -18,7 +18,7 @@
 
 ▸ **Entity**TEntity,TRawData,TId(config: *[EntityConfig](../interfaces/_entity_entity_config_.entityconfig.md)<`TEntity`, `TRawData`>*): `(Anonymous function)`
 
-*Defined in [entity/entity.decorator.ts:8](https://github.com/Microsoft/paris/blob/07738f6/lib/entity/entity.decorator.ts#L8)*
+*Defined in [entity/entity.decorator.ts:8](https://github.com/Microsoft/paris/blob/953918e/lib/entity/entity.decorator.ts#L8)*
 
 **Type parameters:**
 

@@ -18,7 +18,7 @@
 
 ▸ **queryToHttpOptions**(query?: *[DataQuery](../interfaces/_dataset_data_query_.dataquery.md)*): [HttpOptions](../interfaces/_services_http_service_.httpoptions.md)
 
-*Defined in [dataset/query-to-http.ts:5](https://github.com/Microsoft/paris/blob/07738f6/lib/dataset/query-to-http.ts#L5)*
+*Defined in [dataset/query-to-http.ts:5](https://github.com/Microsoft/paris/blob/953918e/lib/dataset/query-to-http.ts#L5)*
 
 **Parameters:**
 

@@ -18,7 +18,7 @@
 
 ▸ **EntityRelationship**(entityRelationshipConfig: *[EntityRelationshipConfig](../interfaces/_entity_entity_relationship_.entityrelationshipconfig.md)*): `(Anonymous function)`
 
-*Defined in [entity/entity-relationship.decorator.ts:4](https://github.com/Microsoft/paris/blob/07738f6/lib/entity/entity-relationship.decorator.ts#L4)*
+*Defined in [entity/entity-relationship.decorator.ts:4](https://github.com/Microsoft/paris/blob/953918e/lib/entity/entity-relationship.decorator.ts#L4)*
 
 **Parameters:**
 

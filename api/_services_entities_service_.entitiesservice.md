@@ -37,7 +37,7 @@
 
 *Inherited from [EntitiesServiceBase](_services_entities_service_base_.entitiesservicebase.md).[_allEntities](_services_entities_service_base_.entitiesservicebase.md#_allentities)*
 
-*Defined in [services/entities.service.base.ts:8](https://github.com/Microsoft/paris/blob/07738f6/lib/services/entities.service.base.ts#L8)*
+*Defined in [services/entities.service.base.ts:8](https://github.com/Microsoft/paris/blob/953918e/lib/services/entities.service.base.ts#L8)*
 
 ___
 <a id="_allentitiesbyname"></a>
@@ -48,7 +48,7 @@ ___
 
 *Inherited from [EntitiesServiceBase](_services_entities_service_base_.entitiesservicebase.md).[_allEntitiesByName](_services_entities_service_base_.entitiesservicebase.md#_allentitiesbyname)*
 
-*Defined in [services/entities.service.base.ts:9](https://github.com/Microsoft/paris/blob/07738f6/lib/services/entities.service.base.ts#L9)*
+*Defined in [services/entities.service.base.ts:9](https://github.com/Microsoft/paris/blob/953918e/lib/services/entities.service.base.ts#L9)*
 
 ___
 
@@ -62,7 +62,7 @@ getallEntities(): `Array`<[ModelEntity](_entity_entity_config_.modelentity.md)>
 
 *Inherited from [EntitiesServiceBase](_services_entities_service_base_.entitiesservicebase.md).[allEntities](_services_entities_service_base_.entitiesservicebase.md#allentities)*
 
-*Defined in [services/entities.service.base.ts:11](https://github.com/Microsoft/paris/blob/07738f6/lib/services/entities.service.base.ts#L11)*
+*Defined in [services/entities.service.base.ts:11](https://github.com/Microsoft/paris/blob/953918e/lib/services/entities.service.base.ts#L11)*
 
 **Returns:** `Array`<[ModelEntity](_entity_entity_config_.modelentity.md)>
 
@@ -78,7 +78,7 @@ ___
 
 *Inherited from [EntitiesServiceBase](_services_entities_service_base_.entitiesservicebase.md).[addEntity](_services_entities_service_base_.entitiesservicebase.md#addentity)*
 
-*Defined in [services/entities.service.base.ts:23](https://github.com/Microsoft/paris/blob/07738f6/lib/services/entities.service.base.ts#L23)*
+*Defined in [services/entities.service.base.ts:23](https://github.com/Microsoft/paris/blob/953918e/lib/services/entities.service.base.ts#L23)*
 
 **Parameters:**
 
@@ -98,7 +98,7 @@ ___
 
 *Inherited from [EntitiesServiceBase](_services_entities_service_base_.entitiesservicebase.md).[getEntityByName](_services_entities_service_base_.entitiesservicebase.md#getentitybyname)*
 
-*Defined in [services/entities.service.base.ts:19](https://github.com/Microsoft/paris/blob/07738f6/lib/services/entities.service.base.ts#L19)*
+*Defined in [services/entities.service.base.ts:19](https://github.com/Microsoft/paris/blob/953918e/lib/services/entities.service.base.ts#L19)*
 
 **Parameters:**
 
@@ -117,7 +117,7 @@ ___
 
 *Inherited from [EntitiesServiceBase](_services_entities_service_base_.entitiesservicebase.md).[getEntityByType](_services_entities_service_base_.entitiesservicebase.md#getentitybytype)*
 
-*Defined in [services/entities.service.base.ts:15](https://github.com/Microsoft/paris/blob/07738f6/lib/services/entities.service.base.ts#L15)*
+*Defined in [services/entities.service.base.ts:15](https://github.com/Microsoft/paris/blob/953918e/lib/services/entities.service.base.ts#L15)*
 
 **Parameters:**
 

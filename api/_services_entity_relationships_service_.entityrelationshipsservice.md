@@ -27,7 +27,7 @@
 
 **● relationships**: *`Map`<[DataEntityType](../interfaces/_entity_data_entity_base_.dataentitytype.md), `Map`<[DataEntityType](../interfaces/_entity_data_entity_base_.dataentitytype.md), [EntityRelationshipConfig](../interfaces/_entity_entity_relationship_.entityrelationshipconfig.md)>>* =  new Map
 
-*Defined in [services/entity-relationships.service.ts:5](https://github.com/Microsoft/paris/blob/07738f6/lib/services/entity-relationships.service.ts#L5)*
+*Defined in [services/entity-relationships.service.ts:5](https://github.com/Microsoft/paris/blob/953918e/lib/services/entity-relationships.service.ts#L5)*
 
 ___
 
@@ -39,7 +39,7 @@ ___
 
 ▸ **addRelationship**(relationship: *[EntityRelationshipConfig](../interfaces/_entity_entity_relationship_.entityrelationshipconfig.md)*): `void`
 
-*Defined in [services/entity-relationships.service.ts:7](https://github.com/Microsoft/paris/blob/07738f6/lib/services/entity-relationships.service.ts#L7)*
+*Defined in [services/entity-relationships.service.ts:7](https://github.com/Microsoft/paris/blob/953918e/lib/services/entity-relationships.service.ts#L7)*
 
 **Parameters:**
 
@@ -56,7 +56,7 @@ ___
 
 ▸ **getRelationship**(sourceDataType: *[DataEntityType](../interfaces/_entity_data_entity_base_.dataentitytype.md)*, dataType: *[DataEntityType](../interfaces/_entity_data_entity_base_.dataentitytype.md)*): [EntityRelationshipConfig](../interfaces/_entity_entity_relationship_.entityrelationshipconfig.md)
 
-*Defined in [services/entity-relationships.service.ts:23](https://github.com/Microsoft/paris/blob/07738f6/lib/services/entity-relationships.service.ts#L23)*
+*Defined in [services/entity-relationships.service.ts:23](https://github.com/Microsoft/paris/blob/953918e/lib/services/entity-relationships.service.ts#L23)*
 
 **Parameters:**
 

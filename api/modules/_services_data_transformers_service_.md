@@ -38,7 +38,7 @@
 	}
 ]
 
-*Defined in [services/data-transformers.service.ts:1](https://github.com/Microsoft/paris/blob/07738f6/lib/services/data-transformers.service.ts#L1)*
+*Defined in [services/data-transformers.service.ts:1](https://github.com/Microsoft/paris/blob/953918e/lib/services/data-transformers.service.ts#L1)*
 
 ___
 <a id="transformersmap"></a>
@@ -47,7 +47,7 @@ ___
 
 **● transformersMap**: *`Map`<`Function`, [DataTransformer](../interfaces/_services_data_transformers_service_.datatransformer.md)>* =  new Map
 
-*Defined in [services/data-transformers.service.ts:14](https://github.com/Microsoft/paris/blob/07738f6/lib/services/data-transformers.service.ts#L14)*
+*Defined in [services/data-transformers.service.ts:14](https://github.com/Microsoft/paris/blob/953918e/lib/services/data-transformers.service.ts#L14)*
 
 ___
 

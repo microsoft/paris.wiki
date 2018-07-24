@@ -27,7 +27,7 @@
 
 **● fields**: *`Map`<[DataEntityType](../interfaces/_entity_data_entity_base_.dataentitytype.md), [EntityFields](../modules/_entity_entity_fields_.md#entityfields)>* =  new Map
 
-*Defined in [services/entity-fields.service.ts:6](https://github.com/Microsoft/paris/blob/07738f6/lib/services/entity-fields.service.ts#L6)*
+*Defined in [services/entity-fields.service.ts:6](https://github.com/Microsoft/paris/blob/953918e/lib/services/entity-fields.service.ts#L6)*
 
 ___
 
@@ -39,7 +39,7 @@ ___
 
 ▸ **addField**(dataEntityType: *[DataEntityType](../interfaces/_entity_data_entity_base_.dataentitytype.md)*, field: *[Field](../interfaces/_entity_entity_field_.field.md)*): `void`
 
-*Defined in [services/entity-fields.service.ts:8](https://github.com/Microsoft/paris/blob/07738f6/lib/services/entity-fields.service.ts#L8)*
+*Defined in [services/entity-fields.service.ts:8](https://github.com/Microsoft/paris/blob/953918e/lib/services/entity-fields.service.ts#L8)*
 
 **Parameters:**
 
@@ -57,7 +57,7 @@ ___
 
 ▸ **getDataTypeFields**(dataEntityType: *[DataEntityType](../interfaces/_entity_data_entity_base_.dataentitytype.md)*): [EntityFields](../modules/_entity_entity_fields_.md#entityfields)
 
-*Defined in [services/entity-fields.service.ts:16](https://github.com/Microsoft/paris/blob/07738f6/lib/services/entity-fields.service.ts#L16)*
+*Defined in [services/entity-fields.service.ts:16](https://github.com/Microsoft/paris/blob/953918e/lib/services/entity-fields.service.ts#L16)*
 
 **Parameters:**
 

@@ -18,7 +18,7 @@
 
 ▸ **ValueObject**(config: *[IEntityConfigBase](../interfaces/_entity_entity_config_base_.ientityconfigbase.md)*): `(Anonymous function)`
 
-*Defined in [entity/value-object.decorator.ts:5](https://github.com/Microsoft/paris/blob/07738f6/lib/entity/value-object.decorator.ts#L5)*
+*Defined in [entity/value-object.decorator.ts:5](https://github.com/Microsoft/paris/blob/953918e/lib/entity/value-object.decorator.ts#L5)*
 
 **Parameters:**
 

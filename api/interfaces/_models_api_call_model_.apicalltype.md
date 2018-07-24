@@ -29,7 +29,7 @@
 
 ⊕ **new ApiCallType**(config?: *[ApiCallConfig](_models_api_call_model_.apicallconfig.md)<`TResult`, `TInput`>*): [ApiCallModel](../classes/_models_api_call_model_.apicallmodel.md)<`TResult`, `TInput`>
 
-*Defined in [models/api-call.model.ts:8](https://github.com/Microsoft/paris/blob/07738f6/lib/models/api-call.model.ts#L8)*
+*Defined in [models/api-call.model.ts:8](https://github.com/Microsoft/paris/blob/953918e/lib/models/api-call.model.ts#L8)*
 
 **Parameters:**
 
@@ -49,7 +49,7 @@ ___
 
 **● config**: *[ApiCallConfig](_models_api_call_model_.apicallconfig.md)<`TResult`, `TInput`>*
 
-*Defined in [models/api-call.model.ts:10](https://github.com/Microsoft/paris/blob/07738f6/lib/models/api-call.model.ts#L10)*
+*Defined in [models/api-call.model.ts:10](https://github.com/Microsoft/paris/blob/953918e/lib/models/api-call.model.ts#L10)*
 
 ___
 

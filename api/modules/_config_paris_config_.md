@@ -22,7 +22,7 @@
 
 **defaultConfig**: *`object`*
 
-*Defined in [config/paris-config.ts:11](https://github.com/Microsoft/paris/blob/07738f6/lib/config/paris-config.ts#L11)*
+*Defined in [config/paris-config.ts:11](https://github.com/Microsoft/paris/blob/953918e/lib/config/paris-config.ts#L11)*
 
 <a id="defaultconfig.allitemsproperty"></a>
 
@@ -30,7 +30,7 @@
 
 **● allItemsProperty**: *`string`* = "items"
 
-*Defined in [config/paris-config.ts:12](https://github.com/Microsoft/paris/blob/07738f6/lib/config/paris-config.ts#L12)*
+*Defined in [config/paris-config.ts:12](https://github.com/Microsoft/paris/blob/953918e/lib/config/paris-config.ts#L12)*
 
 ___
 <a id="defaultconfig.entityidproperty"></a>
@@ -39,7 +39,7 @@ ___
 
 **● entityIdProperty**: *`string`* = "id"
 
-*Defined in [config/paris-config.ts:13](https://github.com/Microsoft/paris/blob/07738f6/lib/config/paris-config.ts#L13)*
+*Defined in [config/paris-config.ts:13](https://github.com/Microsoft/paris/blob/953918e/lib/config/paris-config.ts#L13)*
 
 ___
 

@@ -22,7 +22,7 @@
 
 **ΤModelPropertyValue**: *`object`*
 
-*Defined in [repository/readonly-repository.ts:496](https://github.com/Microsoft/paris/blob/07738f6/lib/repository/readonly-repository.ts#L496)*
+*Defined in [repository/readonly-repository.ts:496](https://github.com/Microsoft/paris/blob/953918e/lib/repository/readonly-repository.ts#L496)*
 
 #### Type declaration
 

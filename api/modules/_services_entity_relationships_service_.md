@@ -22,7 +22,7 @@
 
 **● entityRelationshipsService**: *[EntityRelationshipsService](../classes/_services_entity_relationships_service_.entityrelationshipsservice.md)* =  new EntityRelationshipsService
 
-*Defined in [services/entity-relationships.service.ts:32](https://github.com/Microsoft/paris/blob/07738f6/lib/services/entity-relationships.service.ts#L32)*
+*Defined in [services/entity-relationships.service.ts:32](https://github.com/Microsoft/paris/blob/953918e/lib/services/entity-relationships.service.ts#L32)*
 
 ___
 

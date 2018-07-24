@@ -25,7 +25,7 @@
 
 **● config**: *[ApiCallConfig](../interfaces/_models_api_call_model_.apicallconfig.md)<`TResult`, `TInput`>*
 
-*Defined in [models/api-call.model.ts:5](https://github.com/Microsoft/paris/blob/07738f6/lib/models/api-call.model.ts#L5)*
+*Defined in [models/api-call.model.ts:5](https://github.com/Microsoft/paris/blob/953918e/lib/models/api-call.model.ts#L5)*
 
 ___
 

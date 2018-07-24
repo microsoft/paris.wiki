@@ -22,7 +22,7 @@
 
 **defaultDataOptions**: *`object`*
 
-*Defined in [dataset/data.options.ts:8](https://github.com/Microsoft/paris/blob/07738f6/lib/dataset/data.options.ts#L8)*
+*Defined in [dataset/data.options.ts:8](https://github.com/Microsoft/paris/blob/953918e/lib/dataset/data.options.ts#L8)*
 
 <a id="defaultdataoptions.allowcache"></a>
 
@@ -30,7 +30,7 @@
 
 **● allowCache**: *`true`* = true
 
-*Defined in [dataset/data.options.ts:9](https://github.com/Microsoft/paris/blob/07738f6/lib/dataset/data.options.ts#L9)*
+*Defined in [dataset/data.options.ts:9](https://github.com/Microsoft/paris/blob/953918e/lib/dataset/data.options.ts#L9)*
 
 ___
 <a id="defaultdataoptions.availability"></a>
@@ -39,7 +39,7 @@ ___
 
 **● availability**: *[deep](../enums/_dataset_data_availability_enum_.dataavailability.md#deep)* =  DataAvailability.deep
 
-*Defined in [dataset/data.options.ts:10](https://github.com/Microsoft/paris/blob/07738f6/lib/dataset/data.options.ts#L10)*
+*Defined in [dataset/data.options.ts:10](https://github.com/Microsoft/paris/blob/953918e/lib/dataset/data.options.ts#L10)*
 
 ___
 

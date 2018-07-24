@@ -18,7 +18,7 @@
 
 ▸ **ApiCall**(config: *[ApiCallConfig](../interfaces/_models_api_call_model_.apicallconfig.md)*): `(Anonymous function)`
 
-*Defined in [entity/api-call.decorator.ts:3](https://github.com/Microsoft/paris/blob/07738f6/lib/entity/api-call.decorator.ts#L3)*
+*Defined in [entity/api-call.decorator.ts:3](https://github.com/Microsoft/paris/blob/953918e/lib/entity/api-call.decorator.ts#L3)*
 
 **Parameters:**
 

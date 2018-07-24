@@ -32,7 +32,7 @@
 **ΤRequestMethod**: * "GET" &#124; "POST" &#124; "PUT" &#124; "PATCH" &#124; "DELETE"
 *
 
-*Defined in [services/http.service.ts:6](https://github.com/Microsoft/paris/blob/07738f6/lib/services/http.service.ts#L6)*
+*Defined in [services/http.service.ts:6](https://github.com/Microsoft/paris/blob/953918e/lib/services/http.service.ts#L6)*
 
 ___
 <a id="urlparams"></a>
@@ -41,7 +41,7 @@ ___
 
 **ΤUrlParams**: *`object`*
 
-*Defined in [services/http.service.ts:108](https://github.com/Microsoft/paris/blob/07738f6/lib/services/http.service.ts#L108)*
+*Defined in [services/http.service.ts:108](https://github.com/Microsoft/paris/blob/953918e/lib/services/http.service.ts#L108)*
 
 #### Type declaration
 
@@ -57,7 +57,7 @@ ___
 
 **● DEFAULT_TIMEOUT**: *`60000`* = 60000
 
-*Defined in [services/http.service.ts:7](https://github.com/Microsoft/paris/blob/07738f6/lib/services/http.service.ts#L7)*
+*Defined in [services/http.service.ts:7](https://github.com/Microsoft/paris/blob/953918e/lib/services/http.service.ts#L7)*
 
 ___
 

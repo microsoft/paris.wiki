@@ -19,7 +19,7 @@
 
 **getItem**: 
 
-*Defined in [entity/entity-config.base.ts:93](https://github.com/Microsoft/paris/blob/07738f6/lib/entity/entity-config.base.ts#L93)*
+*Defined in [entity/entity-config.base.ts:93](https://github.com/Microsoft/paris/blob/953918e/lib/entity/entity-config.base.ts#L93)*
 
 ___
 <a id="query"></a>
@@ -28,7 +28,7 @@ ___
 
 **query**: 
 
-*Defined in [entity/entity-config.base.ts:94](https://github.com/Microsoft/paris/blob/07738f6/lib/entity/entity-config.base.ts#L94)*
+*Defined in [entity/entity-config.base.ts:94](https://github.com/Microsoft/paris/blob/953918e/lib/entity/entity-config.base.ts#L94)*
 
 ___
 

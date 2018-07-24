@@ -23,7 +23,7 @@
 
 **● items**: *`Array`<`any`>*
 
-*Defined in [repository/repository.ts:256](https://github.com/Microsoft/paris/blob/07738f6/lib/repository/repository.ts#L256)*
+*Defined in [repository/repository.ts:256](https://github.com/Microsoft/paris/blob/953918e/lib/repository/repository.ts#L256)*
 
 ___
 <a id="method"></a>
@@ -33,7 +33,7 @@ ___
 **● method**: * "POST" &#124; "PUT"
 *
 
-*Defined in [repository/repository.ts:255](https://github.com/Microsoft/paris/blob/07738f6/lib/repository/repository.ts#L255)*
+*Defined in [repository/repository.ts:255](https://github.com/Microsoft/paris/blob/953918e/lib/repository/repository.ts#L255)*
 
 ___
 

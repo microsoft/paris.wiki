@@ -30,7 +30,7 @@
 
 **● DEFAULT_VALUE_ID**: *"__default"* = "__default"
 
-*Defined in [entity/entity-config.base.ts:10](https://github.com/Microsoft/paris/blob/07738f6/lib/entity/entity-config.base.ts#L10)*
+*Defined in [entity/entity-config.base.ts:10](https://github.com/Microsoft/paris/blob/953918e/lib/entity/entity-config.base.ts#L10)*
 
 ___
 

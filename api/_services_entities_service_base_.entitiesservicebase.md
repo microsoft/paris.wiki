@@ -39,7 +39,7 @@
 
 **● _allEntities**: *`Map`<[DataEntityType](../interfaces/_entity_data_entity_base_.dataentitytype.md), `T`>* =  new Map
 
-*Defined in [services/entities.service.base.ts:8](https://github.com/Microsoft/paris/blob/07738f6/lib/services/entities.service.base.ts#L8)*
+*Defined in [services/entities.service.base.ts:8](https://github.com/Microsoft/paris/blob/953918e/lib/services/entities.service.base.ts#L8)*
 
 ___
 <a id="_allentitiesbyname"></a>
@@ -48,7 +48,7 @@ ___
 
 **● _allEntitiesByName**: *`Map`<`string`, `T`>* =  new Map
 
-*Defined in [services/entities.service.base.ts:9](https://github.com/Microsoft/paris/blob/07738f6/lib/services/entities.service.base.ts#L9)*
+*Defined in [services/entities.service.base.ts:9](https://github.com/Microsoft/paris/blob/953918e/lib/services/entities.service.base.ts#L9)*
 
 ___
 
@@ -60,7 +60,7 @@ ___
 
 getallEntities(): `Array`<`T`>
 
-*Defined in [services/entities.service.base.ts:11](https://github.com/Microsoft/paris/blob/07738f6/lib/services/entities.service.base.ts#L11)*
+*Defined in [services/entities.service.base.ts:11](https://github.com/Microsoft/paris/blob/953918e/lib/services/entities.service.base.ts#L11)*
 
 **Returns:** `Array`<`T`>
 
@@ -74,7 +74,7 @@ ___
 
 ▸ **addEntity**(dataEntityType: *[DataEntityType](../interfaces/_entity_data_entity_base_.dataentitytype.md)*, entity: *`T`*): `T`
 
-*Defined in [services/entities.service.base.ts:23](https://github.com/Microsoft/paris/blob/07738f6/lib/services/entities.service.base.ts#L23)*
+*Defined in [services/entities.service.base.ts:23](https://github.com/Microsoft/paris/blob/953918e/lib/services/entities.service.base.ts#L23)*
 
 **Parameters:**
 
@@ -92,7 +92,7 @@ ___
 
 ▸ **getEntityByName**(entitySingularName: *`string`*): `T`
 
-*Defined in [services/entities.service.base.ts:19](https://github.com/Microsoft/paris/blob/07738f6/lib/services/entities.service.base.ts#L19)*
+*Defined in [services/entities.service.base.ts:19](https://github.com/Microsoft/paris/blob/953918e/lib/services/entities.service.base.ts#L19)*
 
 **Parameters:**
 
@@ -109,7 +109,7 @@ ___
 
 ▸ **getEntityByType**(dataEntityType: *[DataEntityType](../interfaces/_entity_data_entity_base_.dataentitytype.md)*): `T`
 
-*Defined in [services/entities.service.base.ts:15](https://github.com/Microsoft/paris/blob/07738f6/lib/services/entities.service.base.ts#L15)*
+*Defined in [services/entities.service.base.ts:15](https://github.com/Microsoft/paris/blob/953918e/lib/services/entities.service.base.ts#L15)*
 
 **Parameters:**
 

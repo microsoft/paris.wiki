@@ -26,7 +26,7 @@
 
 **● DEFAULT_RELATIONSHIP_TYPES**: *[RelationshipType](../enums/_models_relationship_type_enum_.relationshiptype.md)[]* =  [RelationshipType.OneToMany, RelationshipType.OneToOne]
 
-*Defined in [repository/relationship-repository.ts:18](https://github.com/Microsoft/paris/blob/07738f6/lib/repository/relationship-repository.ts#L18)*
+*Defined in [repository/relationship-repository.ts:18](https://github.com/Microsoft/paris/blob/953918e/lib/repository/relationship-repository.ts#L18)*
 
 ___
 

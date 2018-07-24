@@ -22,7 +22,7 @@
 
 **● entityFieldsService**: *[EntityFieldsService](../classes/_services_entity_fields_service_.entityfieldsservice.md)* =  new EntityFieldsService
 
-*Defined in [services/entity-fields.service.ts:21](https://github.com/Microsoft/paris/blob/07738f6/lib/services/entity-fields.service.ts#L21)*
+*Defined in [services/entity-fields.service.ts:21](https://github.com/Microsoft/paris/blob/953918e/lib/services/entity-fields.service.ts#L21)*
 
 ___
 

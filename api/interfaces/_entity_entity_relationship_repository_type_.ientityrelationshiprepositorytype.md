@@ -27,7 +27,7 @@
 
 **● allowedTypes**: *`Array`<[RelationshipType](../enums/_models_relationship_type_enum_.relationshiptype.md)>*
 
-*Defined in [entity/entity-relationship-repository-type.ts:16](https://github.com/Microsoft/paris/blob/07738f6/lib/entity/entity-relationship-repository-type.ts#L16)*
+*Defined in [entity/entity-relationship-repository-type.ts:16](https://github.com/Microsoft/paris/blob/953918e/lib/entity/entity-relationship-repository-type.ts#L16)*
 
 ___
 <a id="dataentitytype"></a>
@@ -36,7 +36,7 @@ ___
 
 **● dataEntityType**: *[DataEntityType](_entity_data_entity_base_.dataentitytype.md)*
 
-*Defined in [entity/entity-relationship-repository-type.ts:14](https://github.com/Microsoft/paris/blob/07738f6/lib/entity/entity-relationship-repository-type.ts#L14)*
+*Defined in [entity/entity-relationship-repository-type.ts:14](https://github.com/Microsoft/paris/blob/953918e/lib/entity/entity-relationship-repository-type.ts#L14)*
 
 ___
 <a id="relationshipconfig"></a>
@@ -45,7 +45,7 @@ ___
 
 **● relationshipConfig**: *[EntityRelationshipConfig](_entity_entity_relationship_.entityrelationshipconfig.md)*
 
-*Defined in [entity/entity-relationship-repository-type.ts:15](https://github.com/Microsoft/paris/blob/07738f6/lib/entity/entity-relationship-repository-type.ts#L15)*
+*Defined in [entity/entity-relationship-repository-type.ts:15](https://github.com/Microsoft/paris/blob/953918e/lib/entity/entity-relationship-repository-type.ts#L15)*
 
 ___
 <a id="sourceentitytype"></a>
@@ -54,7 +54,7 @@ ___
 
 **● sourceEntityType**: *[DataEntityType](_entity_data_entity_base_.dataentitytype.md)*
 
-*Defined in [entity/entity-relationship-repository-type.ts:13](https://github.com/Microsoft/paris/blob/07738f6/lib/entity/entity-relationship-repository-type.ts#L13)*
+*Defined in [entity/entity-relationship-repository-type.ts:13](https://github.com/Microsoft/paris/blob/953918e/lib/entity/entity-relationship-repository-type.ts#L13)*
 
 ___
 

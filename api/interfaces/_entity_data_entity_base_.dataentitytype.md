@@ -34,7 +34,7 @@
 
 ⊕ **new DataEntityType**(data?: *[EntityModelConfigBase](_models_entity_config_base_interface_.entitymodelconfigbase.md)*, rawData?: *`any`*): `TEntity`
 
-*Defined in [entity/data-entity.base.ts:10](https://github.com/Microsoft/paris/blob/07738f6/lib/entity/data-entity.base.ts#L10)*
+*Defined in [entity/data-entity.base.ts:10](https://github.com/Microsoft/paris/blob/953918e/lib/entity/data-entity.base.ts#L10)*
 
 **Parameters:**
 
@@ -55,7 +55,7 @@ ___
 
 **● entityConfig**: *[ModelEntity](../classes/_entity_entity_config_.modelentity.md)<`TEntity`, `TRawData`>*
 
-*Defined in [entity/data-entity.base.ts:14](https://github.com/Microsoft/paris/blob/07738f6/lib/entity/data-entity.base.ts#L14)*
+*Defined in [entity/data-entity.base.ts:14](https://github.com/Microsoft/paris/blob/953918e/lib/entity/data-entity.base.ts#L14)*
 
 ___
 <a id="pluralname"></a>
@@ -64,7 +64,7 @@ ___
 
 **● pluralName**: *`string`*
 
-*Defined in [entity/data-entity.base.ts:13](https://github.com/Microsoft/paris/blob/07738f6/lib/entity/data-entity.base.ts#L13)*
+*Defined in [entity/data-entity.base.ts:13](https://github.com/Microsoft/paris/blob/953918e/lib/entity/data-entity.base.ts#L13)*
 
 ___
 <a id="singularname"></a>
@@ -73,7 +73,7 @@ ___
 
 **● singularName**: *`string`*
 
-*Defined in [entity/data-entity.base.ts:12](https://github.com/Microsoft/paris/blob/07738f6/lib/entity/data-entity.base.ts#L12)*
+*Defined in [entity/data-entity.base.ts:12](https://github.com/Microsoft/paris/blob/953918e/lib/entity/data-entity.base.ts#L12)*
 
 ___
 <a id="valueobjectconfig"></a>
@@ -82,7 +82,7 @@ ___
 
 **● valueObjectConfig**: *[EntityConfigBase](../classes/_entity_entity_config_base_.entityconfigbase.md)*
 
-*Defined in [entity/data-entity.base.ts:15](https://github.com/Microsoft/paris/blob/07738f6/lib/entity/data-entity.base.ts#L15)*
+*Defined in [entity/data-entity.base.ts:15](https://github.com/Microsoft/paris/blob/953918e/lib/entity/data-entity.base.ts#L15)*
 
 ___
 

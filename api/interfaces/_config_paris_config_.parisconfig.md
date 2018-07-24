@@ -26,7 +26,7 @@
 
 **● allItemsProperty**: *`string`*
 
-*Defined in [config/paris-config.ts:5](https://github.com/Microsoft/paris/blob/07738f6/lib/config/paris-config.ts#L5)*
+*Defined in [config/paris-config.ts:5](https://github.com/Microsoft/paris/blob/953918e/lib/config/paris-config.ts#L5)*
 
 ___
 <a id="apiroot"></a>
@@ -35,7 +35,7 @@ ___
 
 **● apiRoot**: *`string`*
 
-*Defined in [config/paris-config.ts:4](https://github.com/Microsoft/paris/blob/07738f6/lib/config/paris-config.ts#L4)*
+*Defined in [config/paris-config.ts:4](https://github.com/Microsoft/paris/blob/953918e/lib/config/paris-config.ts#L4)*
 
 ___
 <a id="data"></a>
@@ -44,7 +44,7 @@ ___
 
 **● data**: *`any`*
 
-*Defined in [config/paris-config.ts:7](https://github.com/Microsoft/paris/blob/07738f6/lib/config/paris-config.ts#L7)*
+*Defined in [config/paris-config.ts:7](https://github.com/Microsoft/paris/blob/953918e/lib/config/paris-config.ts#L7)*
 
 ___
 <a id="entityidproperty"></a>
@@ -53,7 +53,7 @@ ___
 
 **● entityIdProperty**: *`string`*
 
-*Defined in [config/paris-config.ts:6](https://github.com/Microsoft/paris/blob/07738f6/lib/config/paris-config.ts#L6)*
+*Defined in [config/paris-config.ts:6](https://github.com/Microsoft/paris/blob/953918e/lib/config/paris-config.ts#L6)*
 
 ___
 <a id="http"></a>
@@ -62,7 +62,7 @@ ___
 
 **● http**: *`AjaxRequest`*
 
-*Defined in [config/paris-config.ts:8](https://github.com/Microsoft/paris/blob/07738f6/lib/config/paris-config.ts#L8)*
+*Defined in [config/paris-config.ts:8](https://github.com/Microsoft/paris/blob/953918e/lib/config/paris-config.ts#L8)*
 
 ___
 

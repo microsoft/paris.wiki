@@ -27,7 +27,7 @@
 **ΤEntityFieldConfigFunctionOrValue**: * `function` &#124; `string`
 *
 
-*Defined in [entity/entity-field.config.ts:141](https://github.com/Microsoft/paris/blob/07738f6/lib/entity/entity-field.config.ts#L141)*
+*Defined in [entity/entity-field.config.ts:141](https://github.com/Microsoft/paris/blob/953918e/lib/entity/entity-field.config.ts#L141)*
 
 ___
 
@@ -39,7 +39,7 @@ ___
 
 **● FIELD_DATA_SELF**: *"__self"* = "__self"
 
-*Defined in [entity/entity-field.config.ts:140](https://github.com/Microsoft/paris/blob/07738f6/lib/entity/entity-field.config.ts#L140)*
+*Defined in [entity/entity-field.config.ts:140](https://github.com/Microsoft/paris/blob/953918e/lib/entity/entity-field.config.ts#L140)*
 
 ___
 

@@ -23,7 +23,7 @@
 
 **● allowCache**: *`boolean`*
 
-*Defined in [dataset/data.options.ts:4](https://github.com/Microsoft/paris/blob/07738f6/lib/dataset/data.options.ts#L4)*
+*Defined in [dataset/data.options.ts:4](https://github.com/Microsoft/paris/blob/953918e/lib/dataset/data.options.ts#L4)*
 
 ___
 <a id="availability"></a>
@@ -32,7 +32,7 @@ ___
 
 **● availability**: *[DataAvailability](../enums/_dataset_data_availability_enum_.dataavailability.md)*
 
-*Defined in [dataset/data.options.ts:5](https://github.com/Microsoft/paris/blob/07738f6/lib/dataset/data.options.ts#L5)*
+*Defined in [dataset/data.options.ts:5](https://github.com/Microsoft/paris/blob/953918e/lib/dataset/data.options.ts#L5)*
 
 ___
 
