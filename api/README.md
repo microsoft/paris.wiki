@@ -392,7 +392,7 @@ ___
 
 ###  Entity
 
-▸ **Entity**TEntity,TRawData,TId(config: *[EntityConfig](interfaces/entityconfig.md)<`TEntity`, `TRawData`>*): `(Anonymous function)`
+▸ **Entity**<TEntity,TRawData,TId>(config: *[EntityConfig](interfaces/entityconfig.md)<`TEntity`, `TRawData`>*): `(Anonymous function)`
 
 *Defined in [entity/entity.decorator.ts:8](https://github.com/Microsoft/paris/blob/d161fde/lib/entity/entity.decorator.ts#L8)*
 
@@ -467,7 +467,7 @@ ___
 
 ###  modelArray
 
-▸ **modelArray**T,R(data: *`Array`<`any`>*, entityConstructor: *[DataEntityConstructor](interfaces/dataentityconstructor.md)<`T`>*, paris: *[Paris](classes/paris.md)*, dataOptions?: *[DataOptions](interfaces/dataoptions.md)*, query?: *[DataQuery](interfaces/dataquery.md)*): `Observable`<`Array`<`T`>>
+▸ **modelArray**<T,R>(data: *`Array`<`any`>*, entityConstructor: *[DataEntityConstructor](interfaces/dataentityconstructor.md)<`T`>*, paris: *[Paris](classes/paris.md)*, dataOptions?: *[DataOptions](interfaces/dataoptions.md)*, query?: *[DataQuery](interfaces/dataquery.md)*): `Observable`<`Array`<`T`>>
 
 *Defined in [repository/data-to-model.ts:35](https://github.com/Microsoft/paris/blob/d161fde/lib/repository/data-to-model.ts#L35)*
 
@@ -492,7 +492,7 @@ ___
 
 ###  modelItem
 
-▸ **modelItem**T,R(entityConstructor: *[DataEntityConstructor](interfaces/dataentityconstructor.md)<`T`>*, data: *`R`*, paris: *[Paris](classes/paris.md)*, dataOptions?: *[DataOptions](interfaces/dataoptions.md)*, query?: *[DataQuery](interfaces/dataquery.md)*): `Observable`<`T`>
+▸ **modelItem**<T,R>(entityConstructor: *[DataEntityConstructor](interfaces/dataentityconstructor.md)<`T`>*, data: *`R`*, paris: *[Paris](classes/paris.md)*, dataOptions?: *[DataOptions](interfaces/dataoptions.md)*, query?: *[DataQuery](interfaces/dataquery.md)*): `Observable`<`T`>
 
 *Defined in [repository/data-to-model.ts:51](https://github.com/Microsoft/paris/blob/d161fde/lib/repository/data-to-model.ts#L51)*
 
@@ -534,7 +534,7 @@ ___
 
 ###  rawDataToDataSet
 
-▸ **rawDataToDataSet**T,R(rawDataSet: *`any`*, entityConstructor: *[DataEntityConstructor](interfaces/dataentityconstructor.md)<`T`>*, allItemsProperty: *`string`*, paris: *[Paris](classes/paris.md)*, dataOptions?: *[DataOptions](interfaces/dataoptions.md)*, query?: *[DataQuery](interfaces/dataquery.md)*): `Observable`<[DataSet](interfaces/dataset.md)<`T`>>
+▸ **rawDataToDataSet**<T,R>(rawDataSet: *`any`*, entityConstructor: *[DataEntityConstructor](interfaces/dataentityconstructor.md)<`T`>*, allItemsProperty: *`string`*, paris: *[Paris](classes/paris.md)*, dataOptions?: *[DataOptions](interfaces/dataoptions.md)*, query?: *[DataQuery](interfaces/dataquery.md)*): `Observable`<[DataSet](interfaces/dataset.md)<`T`>>
 
 *Defined in [repository/data-to-model.ts:11](https://github.com/Microsoft/paris/blob/d161fde/lib/repository/data-to-model.ts#L11)*
 

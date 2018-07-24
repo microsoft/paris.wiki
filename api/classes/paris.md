@@ -116,7 +116,7 @@ ___
 
 ###  apiCall
 
-▸ **apiCall**TResult,TInput(apiCallType: *[ApiCallType](../interfaces/apicalltype.md)<`TResult`, `TInput`>*, input?: *`TInput`*, dataOptions?: *[DataOptions](../interfaces/dataoptions.md)*): `Observable`<`TResult`>
+▸ **apiCall**<TResult,TInput>(apiCallType: *[ApiCallType](../interfaces/apicalltype.md)<`TResult`, `TInput`>*, input?: *`TInput`*, dataOptions?: *[DataOptions](../interfaces/dataoptions.md)*): `Observable`<`TResult`>
 
 *Defined in [services/paris.ts:143](https://github.com/Microsoft/paris/blob/d161fde/lib/services/paris.ts#L143)*
 
@@ -142,7 +142,7 @@ ___
 
 ###  callQuery
 
-▸ **callQuery**T(entityConstructor: *[DataEntityConstructor](../interfaces/dataentityconstructor.md)<`T`>*, backendConfig: *[EntityBackendConfig](../interfaces/entitybackendconfig.md)*, query?: *[DataQuery](../interfaces/dataquery.md)*, dataOptions?: *[DataOptions](../interfaces/dataoptions.md)*): `Observable`<[DataSet](../interfaces/dataset.md)<`T`>>
+▸ **callQuery**<T>(entityConstructor: *[DataEntityConstructor](../interfaces/dataentityconstructor.md)<`T`>*, backendConfig: *[EntityBackendConfig](../interfaces/entitybackendconfig.md)*, query?: *[DataQuery](../interfaces/dataquery.md)*, dataOptions?: *[DataOptions](../interfaces/dataoptions.md)*): `Observable`<[DataSet](../interfaces/dataset.md)<`T`>>
 
 *Defined in [services/paris.ts:319](https://github.com/Microsoft/paris/blob/d161fde/lib/services/paris.ts#L319)*
 
@@ -167,7 +167,7 @@ ___
 
 ###  createItem
 
-▸ **createItem**T,TRawData(entityConstructor: *[DataEntityConstructor](../interfaces/dataentityconstructor.md)<`T`>*, data: *`TRawData`*, dataOptions?: *[DataOptions](../interfaces/dataoptions.md)*, query?: *[DataQuery](../interfaces/dataquery.md)*): `Observable`<`T`>
+▸ **createItem**<T,TRawData>(entityConstructor: *[DataEntityConstructor](../interfaces/dataentityconstructor.md)<`T`>*, data: *`TRawData`*, dataOptions?: *[DataOptions](../interfaces/dataoptions.md)*, query?: *[DataQuery](../interfaces/dataquery.md)*): `Observable`<`T`>
 
 *Defined in [services/paris.ts:364](https://github.com/Microsoft/paris/blob/d161fde/lib/services/paris.ts#L364)*
 
@@ -193,7 +193,7 @@ ___
 
 ###  getItemById
 
-▸ **getItemById**T(entityConstructor: *[DataEntityConstructor](../interfaces/dataentityconstructor.md)<`T`>*, itemId: * `string` &#124; `number`*, options?: *[DataOptions](../interfaces/dataoptions.md)*, params?: *`object`*): `Observable`<`T`>
+▸ **getItemById**<T>(entityConstructor: *[DataEntityConstructor](../interfaces/dataentityconstructor.md)<`T`>*, itemId: * `string` &#124; `number`*, options?: *[DataOptions](../interfaces/dataoptions.md)*, params?: *`object`*): `Observable`<`T`>
 
 *Defined in [services/paris.ts:381](https://github.com/Microsoft/paris/blob/d161fde/lib/services/paris.ts#L381)*
 
@@ -238,7 +238,7 @@ ___
 
 ###  getRelatedItem
 
-▸ **getRelatedItem**TSource,TResult(relationshipConstructor: *`Function`*, item: *[ModelBase](modelbase.md)*, query?: *[DataQuery](../interfaces/dataquery.md)*, dataOptions?: *[DataOptions](../interfaces/dataoptions.md)*): `Observable`<`TResult`>
+▸ **getRelatedItem**<TSource,TResult>(relationshipConstructor: *`Function`*, item: *[ModelBase](modelbase.md)*, query?: *[DataQuery](../interfaces/dataquery.md)*, dataOptions?: *[DataOptions](../interfaces/dataoptions.md)*): `Observable`<`TResult`>
 
 *Defined in [services/paris.ts:439](https://github.com/Microsoft/paris/blob/d161fde/lib/services/paris.ts#L439)*
 
@@ -269,7 +269,7 @@ ___
 
 ###  getRelationshipRepository
 
-▸ **getRelationshipRepository**T,U(relationshipConstructor: *`Function`*): [RelationshipRepository](relationshiprepository.md)<`T`, `U`>
+▸ **getRelationshipRepository**<T,U>(relationshipConstructor: *`Function`*): [RelationshipRepository](relationshiprepository.md)<`T`, `U`>
 
 *Defined in [services/paris.ts:96](https://github.com/Microsoft/paris/blob/d161fde/lib/services/paris.ts#L96)*
 
@@ -292,7 +292,7 @@ ___
 
 ###  getRepository
 
-▸ **getRepository**T(entityConstructor: *[DataEntityConstructor](../interfaces/dataentityconstructor.md)<`T`>*):  [Repository](repository.md)<`T`> &#124; `null`
+▸ **getRepository**<T>(entityConstructor: *[DataEntityConstructor](../interfaces/dataentityconstructor.md)<`T`>*):  [Repository](repository.md)<`T`> &#124; `null`
 
 *Defined in [services/paris.ts:71](https://github.com/Microsoft/paris/blob/d161fde/lib/services/paris.ts#L71)*
 
@@ -314,7 +314,7 @@ ___
 
 ###  getValue
 
-▸ **getValue**T(entityConstructor: *[DataEntityConstructor](../interfaces/dataentityconstructor.md)<`T`>*, valueId: *`any`*): `T`
+▸ **getValue**<T>(entityConstructor: *[DataEntityConstructor](../interfaces/dataentityconstructor.md)<`T`>*, valueId: *`any`*): `T`
 
 *Defined in [services/paris.ts:460](https://github.com/Microsoft/paris/blob/d161fde/lib/services/paris.ts#L460)*
 
@@ -340,7 +340,7 @@ ___
 
 ###  query
 
-▸ **query**T(entityConstructor: *[DataEntityConstructor](../interfaces/dataentityconstructor.md)<`T`>*, query?: *[DataQuery](../interfaces/dataquery.md)*, dataOptions?: *[DataOptions](../interfaces/dataoptions.md)*): `Observable`<[DataSet](../interfaces/dataset.md)<`T`>>
+▸ **query**<T>(entityConstructor: *[DataEntityConstructor](../interfaces/dataentityconstructor.md)<`T`>*, query?: *[DataQuery](../interfaces/dataquery.md)*, dataOptions?: *[DataOptions](../interfaces/dataoptions.md)*): `Observable`<[DataSet](../interfaces/dataset.md)<`T`>>
 
 *Defined in [services/paris.ts:128](https://github.com/Microsoft/paris/blob/d161fde/lib/services/paris.ts#L128)*
 
@@ -365,7 +365,7 @@ ___
 
 ###  queryForItem
 
-▸ **queryForItem**TSource,TResult(relationshipConstructor: *`Function`*, item: *`TSource`*, query?: *[DataQuery](../interfaces/dataquery.md)*, dataOptions?: *[DataOptions](../interfaces/dataoptions.md)*): `Observable`<[DataSet](../interfaces/dataset.md)<`TResult`>>
+▸ **queryForItem**<TSource,TResult>(relationshipConstructor: *`Function`*, item: *`TSource`*, query?: *[DataQuery](../interfaces/dataquery.md)*, dataOptions?: *[DataOptions](../interfaces/dataoptions.md)*): `Observable`<[DataSet](../interfaces/dataset.md)<`TResult`>>
 
 *Defined in [services/paris.ts:410](https://github.com/Microsoft/paris/blob/d161fde/lib/services/paris.ts#L410)*
 

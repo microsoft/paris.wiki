@@ -483,7 +483,7 @@ ___
 
 ### `<Static>` getModelData
 
-▸ **getModelData**T,TRawData(rawData: *`TRawData`*, entity: *[IEntityConfigBase](../interfaces/ientityconfigbase.md)*, config: *[ParisConfig](../interfaces/parisconfig.md)*, paris: *[Paris](paris.md)*, options?: *[DataOptions](../interfaces/dataoptions.md)*, query?: *[DataQuery](../interfaces/dataquery.md)*): `Observable`<`T`>
+▸ **getModelData**<T,TRawData>(rawData: *`TRawData`*, entity: *[IEntityConfigBase](../interfaces/ientityconfigbase.md)*, config: *[ParisConfig](../interfaces/parisconfig.md)*, paris: *[Paris](paris.md)*, options?: *[DataOptions](../interfaces/dataoptions.md)*, query?: *[DataQuery](../interfaces/dataquery.md)*): `Observable`<`T`>
 
 *Inherited from [ReadonlyRepository](readonlyrepository.md).[getModelData](readonlyrepository.md#getmodeldata)*
 
@@ -513,7 +513,7 @@ ___
 
 ### `<Static>` serializeItem
 
-▸ **serializeItem**TRawData(item: *`__type`*, entity: *[IEntityConfigBase](../interfaces/ientityconfigbase.md)*, paris: *[Paris](paris.md)*, serializationData?: *`any`*): `TRawData`
+▸ **serializeItem**<TRawData>(item: *`__type`*, entity: *[IEntityConfigBase](../interfaces/ientityconfigbase.md)*, paris: *[Paris](paris.md)*, serializationData?: *`any`*): `TRawData`
 
 *Inherited from [ReadonlyRepository](readonlyrepository.md).[serializeItem](readonlyrepository.md#serializeitem-1)*
 

@@ -178,7 +178,7 @@ ___
 
 ### `<Static>` request
 
-▸ **request**T(method: *[RequestMethod](../#requestmethod)*, url: *`string`*, options?: *[HttpOptions](../interfaces/httpoptions.md)*, httpConfig?: *`AjaxRequest`*): `Observable`<`any`>
+▸ **request**<T>(method: *[RequestMethod](../#requestmethod)*, url: *`string`*, options?: *[HttpOptions](../interfaces/httpoptions.md)*, httpConfig?: *`AjaxRequest`*): `Observable`<`any`>
 
 *Defined in [services/http.service.ts:30](https://github.com/Microsoft/paris/blob/d161fde/lib/services/http.service.ts#L30)*
 

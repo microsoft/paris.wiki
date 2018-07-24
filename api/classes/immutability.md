@@ -21,7 +21,7 @@
 
 ### `<Static>` freeze
 
-▸ **freeze**T(obj: *`T`*, excluded?: *`Set`<`any`>*): `Readonly`<`T`>
+▸ **freeze**<T>(obj: *`T`*, excluded?: *`Set`<`any`>*): `Readonly`<`T`>
 
 *Defined in [services/immutability.ts:10](https://github.com/Microsoft/paris/blob/d161fde/lib/services/immutability.ts#L10)*
 
@@ -44,7 +44,7 @@ ___
 
 ### `<Static>` unfreeze
 
-▸ **unfreeze**T(obj: *`Readonly`<`T`>*): `T`
+▸ **unfreeze**<T>(obj: *`Readonly`<`T`>*): `T`
 
 *Defined in [services/immutability.ts:25](https://github.com/Microsoft/paris/blob/d161fde/lib/services/immutability.ts#L25)*
 

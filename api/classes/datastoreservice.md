@@ -67,7 +67,7 @@ ___
 
 ###  get
 
-▸ **get**T(endpoint: *`string`*, data?: *[HttpOptions](../interfaces/httpoptions.md)*, baseUrl?: *`string`*, httpConfig?: *`AjaxRequest`*): `Observable`<`T`>
+▸ **get**<T>(endpoint: *`string`*, data?: *[HttpOptions](../interfaces/httpoptions.md)*, baseUrl?: *`string`*, httpConfig?: *`AjaxRequest`*): `Observable`<`T`>
 
 *Defined in [services/data-store.service.ts:12](https://github.com/Microsoft/paris/blob/d161fde/lib/services/data-store.service.ts#L12)*
 
@@ -90,7 +90,7 @@ ___
 
 ###  request
 
-▸ **request**T(method: *[RequestMethod](../#requestmethod)*, endpoint: *`string`*, data?: *[HttpOptions](../interfaces/httpoptions.md)*, baseUrl?: *`string`*, httpConfig?: *`AjaxRequest`*): `Observable`<`T`>
+▸ **request**<T>(method: *[RequestMethod](../#requestmethod)*, endpoint: *`string`*, data?: *[HttpOptions](../interfaces/httpoptions.md)*, baseUrl?: *`string`*, httpConfig?: *`AjaxRequest`*): `Observable`<`T`>
 
 *Defined in [services/data-store.service.ts:24](https://github.com/Microsoft/paris/blob/d161fde/lib/services/data-store.service.ts#L24)*
 
@@ -114,7 +114,7 @@ ___
 
 ###  save
 
-▸ **save**T(endpoint: *`string`*, method?: *[RequestMethod](../#requestmethod)*, data?: *[HttpOptions](../interfaces/httpoptions.md)*, baseUrl?: *`string`*, httpConfig?: *`AjaxRequest`*): `Observable`<`T`>
+▸ **save**<T>(endpoint: *`string`*, method?: *[RequestMethod](../#requestmethod)*, data?: *[HttpOptions](../interfaces/httpoptions.md)*, baseUrl?: *`string`*, httpConfig?: *`AjaxRequest`*): `Observable`<`T`>
 
 *Defined in [services/data-store.service.ts:16](https://github.com/Microsoft/paris/blob/d161fde/lib/services/data-store.service.ts#L16)*
 

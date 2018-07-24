@@ -318,7 +318,7 @@ ___
 
 ### `<Static>` getModelData
 
-▸ **getModelData**T,TRawData(rawData: *`TRawData`*, entity: *[IEntityConfigBase](../interfaces/ientityconfigbase.md)*, config: *[ParisConfig](../interfaces/parisconfig.md)*, paris: *[Paris](paris.md)*, options?: *[DataOptions](../interfaces/dataoptions.md)*, query?: *[DataQuery](../interfaces/dataquery.md)*): `Observable`<`T`>
+▸ **getModelData**<T,TRawData>(rawData: *`TRawData`*, entity: *[IEntityConfigBase](../interfaces/ientityconfigbase.md)*, config: *[ParisConfig](../interfaces/parisconfig.md)*, paris: *[Paris](paris.md)*, options?: *[DataOptions](../interfaces/dataoptions.md)*, query?: *[DataQuery](../interfaces/dataquery.md)*): `Observable`<`T`>
 
 *Defined in [repository/readonly-repository.ts:310](https://github.com/Microsoft/paris/blob/d161fde/lib/repository/readonly-repository.ts#L310)*
 
@@ -346,7 +346,7 @@ ___
 
 ### `<Static>` serializeItem
 
-▸ **serializeItem**TRawData(item: *`__type`*, entity: *[IEntityConfigBase](../interfaces/ientityconfigbase.md)*, paris: *[Paris](paris.md)*, serializationData?: *`any`*): `TRawData`
+▸ **serializeItem**<TRawData>(item: *`__type`*, entity: *[IEntityConfigBase](../interfaces/ientityconfigbase.md)*, paris: *[Paris](paris.md)*, serializationData?: *`any`*): `TRawData`
 
 *Defined in [repository/readonly-repository.ts:512](https://github.com/Microsoft/paris/blob/d161fde/lib/repository/readonly-repository.ts#L512)*
 
