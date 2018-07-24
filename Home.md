@@ -250,3 +250,10 @@ This array is modeled into an array of *UserType*s and cached by Paris. Now that
 The `lastLogin` property is also modeled, but since this is a native data type (`Date`), it's just parsed into a Date object.
 
 Finally, the User aggregate root is returned by the Observable.
+
+
+
+## 
+
+Check the [Source Typescript models](https://microsoft.github.io/paris/) for a detailed look under the hood.
+
