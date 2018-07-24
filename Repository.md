@@ -1,6 +1,6 @@
 [wcdportal.paris](../README.md) > ["repository/repository"](../modules/_repository_repository_.md) > [Repository](../classes/_repository_repository_.repository.md)
 
-# Class: Repository
+# Class: Repository_old
 
 ## Type parameters
 #### T :  [ModelBase](_models_model_base_.modelbase.md)
