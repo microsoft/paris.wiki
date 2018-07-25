@@ -6,6 +6,7 @@
 - [Full API reference](https://github.com/Microsoft/paris/wiki/API-Reference)
 - [API abstraction](https://github.com/Microsoft/paris/wiki/API-Abstraction)
 - [API standardization](https://github.com/Microsoft/paris/wiki/API-Standardization)
+- [Caching](https://github.com/Microsoft/paris/wiki/Caching)
 
 ***
 
