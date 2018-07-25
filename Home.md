@@ -1,3 +1,8 @@
+## quick links
+
+⋅⋅* [Basic usage](https://github.com/Microsoft/paris/wiki/Basic-usage)
+
+
 ## Overview
 
 Large, multi-team projects, require a high level of collaboration and standardization, without which development can be significantly slowed down.
