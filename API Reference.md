@@ -1,0 +1,1 @@
+Check the [Source Typescript models](https://microsoft.github.io/paris/) for a detailed look under the hood.

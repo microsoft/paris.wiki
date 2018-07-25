@@ -253,7 +253,4 @@ Finally, the User aggregate root is returned by the Observable.
 
 
 
-## 
-
-Check the [Source Typescript models](https://microsoft.github.io/paris/) for a detailed look under the hood.
 
