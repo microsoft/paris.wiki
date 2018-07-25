@@ -2,6 +2,7 @@
 
 - [Basic usage](https://github.com/Microsoft/paris/wiki/Basic-usage)
 - [Models](https://github.com/Microsoft/paris/wiki/Models)
+- [Aggregate roots: Models and sub-models](https://github.com/Microsoft/paris/wiki/Aggregate-roots:-Models-and-sub-models)
 
 ***
 
