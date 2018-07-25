@@ -1,3 +1,5 @@
+![logo](https://github.com/Microsoft/paris/blob/master/logo.png)
+
 ## Overview
 
 Large, multi-team projects, require a high level of collaboration and standardization, without which development can be significantly slowed down.
