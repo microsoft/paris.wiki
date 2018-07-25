@@ -1,7 +1,7 @@
 ## Quick links
 
-- ### [Basic usage](https://github.com/Microsoft/paris/wiki/Basic-usage)
-- ### [Models](https://github.com/Microsoft/paris/wiki/Models)
+- #### [Basic usage](https://github.com/Microsoft/paris/wiki/Basic-usage)
+- #### [Models](https://github.com/Microsoft/paris/wiki/Models)
 
 ***
 
