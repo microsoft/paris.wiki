@@ -77,6 +77,8 @@ To continue the example above, fetching all todo items for the example Todo app 
 But in order to abstract that, so developers don't have to look up the API URL (and any parameters, if required, such as page, order, filter, etc), we create a service method and wrap the HTTP call:
 
 ```typescript
+// Example WITHOUT Paris!
+
 class TodoService{
     getTodoItems():Promise<TodoItem[]> {
         return fetch('/api/todo')
