@@ -1,5 +1,3 @@
-# Paris
-
 <!-- TOC -->
 
 -	[Overview](#overview)
