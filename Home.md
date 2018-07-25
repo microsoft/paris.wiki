@@ -66,6 +66,7 @@ paris.getItemById(TodoItem, 1)
 
 The idea is that as long as you define the data with its API, Paris creates everything required to fetch (or save, or delete) that data and return it as class instances, rather than raw JSON.
 
+[See more options for configuring an Entity](https://microsoft.github.io/paris/interfaces/entityconfig.html)
 
 ## API standardization
 
@@ -172,6 +173,7 @@ The resulting model will have the following properties:
 }
 ```
 
+[See more options for configuring Entity fields](https://microsoft.github.io/paris/interfaces/fieldconfig.html)
 
 ## Aggregate roots
 
