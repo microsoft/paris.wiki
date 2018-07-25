@@ -1,6 +1,6 @@
 ## quick links
 
-⋅⋅* [Basic usage](https://github.com/Microsoft/paris/wiki/Basic-usage)
+- #[Basic usage](https://github.com/Microsoft/paris/wiki/Basic-usage)
 
 
 ## Overview
