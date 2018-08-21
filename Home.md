@@ -2,7 +2,6 @@
 
 - [Basic usage](https://github.com/Microsoft/paris/wiki/Basic-usage)
 - [Models](https://github.com/Microsoft/paris/wiki/Models)
-- [Aggregate roots: Models and sub-models](https://github.com/Microsoft/paris/wiki/Aggregate-roots:-Models-and-sub-models)
 - [API abstraction](https://github.com/Microsoft/paris/wiki/API-Abstraction)
 - [API standardization](https://github.com/Microsoft/paris/wiki/API-Standardization)
 - [Caching](https://github.com/Microsoft/paris/wiki/Caching)
